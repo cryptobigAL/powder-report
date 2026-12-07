@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 16:49",
+ "generated": "2026-12-07 16:53",
  "areas": [
   {
    "area": {
@@ -231,16 +231,174 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-fc1e8854-474c-4002-8b5f-a875de5ac29b",
+     "key": "gs-11140",
      "name": "Lofer",
      "alt": 622.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 3.8,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "hs": 2,
+     "d24": 0,
+     "d48": 0,
+     "d72": 1,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       5
+      ],
+      [
+       "2026-11-28",
+       3
+      ],
+      [
+       "2026-11-29",
+       2
+      ],
+      [
+       "2026-11-30",
+       2
+      ],
+      [
+       "2026-12-01",
+       1
+      ],
+      [
+       "2026-12-02",
+       1
+      ],
+      [
+       "2026-12-03",
+       1
+      ],
+      [
+       "2026-12-04",
+       1
+      ],
+      [
+       "2026-12-05",
+       2
+      ],
+      [
+       "2026-12-06",
+       2
+      ],
+      [
+       "2026-12-07",
+       2
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "zwoelferhorn",
+    "name": "Zwölferhorn / St. Gilgen",
+    "region": "Salzkammergut",
+    "lat": 47.743,
+    "lon": 13.354,
+    "top": 1522
+   },
+   "main": {
+    "key": "sbg-108417",
+    "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
+    "alt": 1485.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 0.0,
+    "hs": 19,
+    "d24": 1,
+    "d48": 2,
+    "d72": 2,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      19
+     ]
+    ],
+    "time": "07.12. 16:20",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-108417",
+     "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
+     "alt": 1485.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 0.0,
+     "hs": 19,
+     "d24": 1,
+     "d48": 2,
+     "d72": 2,
      "new7": 0,
      "hist": [
       [
@@ -297,11 +455,157 @@
       ],
       [
        "2026-12-07",
-       null
+       19
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:20",
+     "stale": false
+    },
+    {
+     "key": "sbg-110737",
+     "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
+     "alt": 1039.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 10.0,
+     "hs": 4,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       4
+      ]
+     ],
+     "time": "07.12. 16:10",
+     "stale": false
+    },
+    {
+     "key": "gs-11153",
+     "name": "Mondsee",
+     "alt": 481.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 12.0,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       6
+      ],
+      [
+       "2026-11-28",
+       3
+      ],
+      [
+       "2026-11-29",
+       1
+      ],
+      [
+       "2026-11-30",
+       1
+      ],
+      [
+       "2026-12-01",
+       0
+      ],
+      [
+       "2026-12-02",
+       0
+      ],
+      [
+       "2026-12-03",
+       0
+      ],
+      [
+       "2026-12-04",
+       0
+      ],
+      [
+       "2026-12-05",
+       0
+      ],
+      [
+       "2026-12-06",
+       0
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
     }
    ]
   },
@@ -389,79 +693,6 @@
    },
    "stations": [
     {
-     "key": "LWD Steiermark-eb17b039-e466-4a3c-bc40-7f7e844a1548",
-     "name": "Wlv Lauskopf Schneemessfeld",
-     "alt": 2116.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 4.3,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
      "key": "sbg-615406",
      "name": "Lauskopf Schneestation (1887m) – Lauskopf Windstation",
      "alt": 1887.0,
@@ -535,16 +766,16 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-734d5104-f3c4-4c5f-b6b6-b4b3e2543163",
-     "name": "Bischofshofen",
-     "alt": 550.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 11.4,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "key": "sbg-983534",
+     "name": "Hasseck Schneestation (1990m) – Hasseck Windstation",
+     "alt": 1990.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 13.8,
+     "hs": 11,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
      "new7": 0,
      "hist": [
       [
@@ -601,11 +832,84 @@
       ],
       [
        "2026-12-07",
-       null
+       11
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:10",
+     "stale": false
+    },
+    {
+     "key": "gs-11141",
+     "name": "Bischofshofen",
+     "alt": 550.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 11.4,
+     "hs": 7,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       1
+      ],
+      [
+       "2026-11-26",
+       1
+      ],
+      [
+       "2026-11-27",
+       9
+      ],
+      [
+       "2026-11-28",
+       6
+      ],
+      [
+       "2026-11-29",
+       5
+      ],
+      [
+       "2026-11-30",
+       5
+      ],
+      [
+       "2026-12-01",
+       5
+      ],
+      [
+       "2026-12-02",
+       5
+      ],
+      [
+       "2026-12-03",
+       5
+      ],
+      [
+       "2026-12-04",
+       5
+      ],
+      [
+       "2026-12-05",
+       6
+      ],
+      [
+       "2026-12-06",
+       6
+      ],
+      [
+       "2026-12-07",
+       6
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
     }
    ]
   },
@@ -1070,16 +1374,16 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-662d95cc-fb34-4402-bf52-ae7cd1010136",
-     "name": "Schlossalm Bergstation",
-     "alt": 2059.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 5.9,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "key": "sbg-109786",
+     "name": "Feuersang Hauptmessfeld (2033m) – Feuersang Wind",
+     "alt": 2033.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 5.1,
+     "hs": 15,
+     "d24": 0,
+     "d48": 0,
+     "d72": 1,
      "new7": 0,
      "hist": [
       [
@@ -1136,11 +1440,11 @@
       ],
       [
        "2026-12-07",
-       null
+       15
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:10",
+     "stale": false
     },
     {
      "key": "sbg-109816",
@@ -1374,150 +1678,150 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-c5f3fcb4-364c-4ea7-9ad2-24a0574f24e2",
+     "key": "gs-8989044",
      "name": "Hahnenkamm/Sonnenrast",
      "alt": 1667.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 2.4,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
+     "hs": 20,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 2,
      "hist": [
       [
        "2026-11-24",
-       null
+       13
       ],
       [
        "2026-11-25",
-       null
+       12
       ],
       [
        "2026-11-26",
-       null
+       16
       ],
       [
        "2026-11-27",
-       null
+       23
       ],
       [
        "2026-11-28",
-       null
+       22
       ],
       [
        "2026-11-29",
-       null
+       21
       ],
       [
        "2026-11-30",
-       null
+       20
       ],
       [
        "2026-12-01",
-       null
+       22
       ],
       [
        "2026-12-02",
-       null
+       21
       ],
       [
        "2026-12-03",
-       null
+       21
       ],
       [
        "2026-12-04",
-       null
+       20
       ],
       [
        "2026-12-05",
-       null
+       20
       ],
       [
        "2026-12-06",
-       null
+       20
       ],
       [
        "2026-12-07",
-       null
+       20
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:50",
+     "stale": false
     },
     {
-     "key": "LWD Steiermark-0b882db0-fca5-4d2c-bcc7-903f703a5527",
+     "key": "gs-11279",
      "name": "Kitzbuehel",
      "alt": 772.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 2.1,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
+     "hs": 3,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 2,
      "hist": [
       [
        "2026-11-24",
-       null
+       0
       ],
       [
        "2026-11-25",
-       null
+       0
       ],
       [
        "2026-11-26",
-       null
+       4
       ],
       [
        "2026-11-27",
-       null
+       8
       ],
       [
        "2026-11-28",
-       null
+       7
       ],
       [
        "2026-11-29",
-       null
+       6
       ],
       [
        "2026-11-30",
-       null
+       5
       ],
       [
        "2026-12-01",
-       null
+       3
       ],
       [
        "2026-12-02",
-       null
+       2
       ],
       [
        "2026-12-03",
-       null
+       2
       ],
       [
        "2026-12-04",
-       null
+       3
       ],
       [
        "2026-12-05",
-       null
+       3
       ],
       [
        "2026-12-06",
-       null
+       3
       ],
       [
        "2026-12-07",
-       null
+       4
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:50",
+     "stale": false
     }
    ]
   },
@@ -1909,79 +2213,6 @@
    },
    "stations": [
     {
-     "key": "LWD Steiermark-7ea4ccdc-41cc-43a2-bdfc-58749c06d68f",
-     "name": "Schmittenhoehe",
-     "alt": 1956.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 0.2,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
      "key": "sbg-107049",
      "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
      "alt": 1870.0,
@@ -2055,16 +2286,16 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-bb820016-d95c-4a19-80c5-f1c3d4ef8828",
-     "name": "Schmittenhoehe Schneemessfeld",
-     "alt": 1677.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 0.8,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "key": "sbg-615416",
+     "name": "Gadenstätt  Schneestation (1708m) – Gadenstätt Windstation",
+     "alt": 1708.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 6.0,
+     "hs": 18,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
      "new7": 0,
      "hist": [
       [
@@ -2121,11 +2352,84 @@
       ],
       [
        "2026-12-07",
-       null
+       18
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:20",
+     "stale": false
+    },
+    {
+     "key": "sbg-109621",
+     "name": "Saalbach (GeoSphere Austria)",
+     "alt": 975.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 9.4,
+     "hs": 4,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       4
+      ]
+     ],
+     "time": "07.12. 16:00",
+     "stale": false
     }
    ]
   },
@@ -2663,16 +2967,247 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-77bd8965-3f28-43be-b358-6ea4edcadfed",
+     "key": "gs-11339",
      "name": "Hochfilzen",
      "alt": 962.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 5.5,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "hs": 6,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       3
+      ],
+      [
+       "2026-11-27",
+       12
+      ],
+      [
+       "2026-11-28",
+       9
+      ],
+      [
+       "2026-11-29",
+       8
+      ],
+      [
+       "2026-11-30",
+       7
+      ],
+      [
+       "2026-12-01",
+       7
+      ],
+      [
+       "2026-12-02",
+       7
+      ],
+      [
+       "2026-12-03",
+       6
+      ],
+      [
+       "2026-12-04",
+       6
+      ],
+      [
+       "2026-12-05",
+       6
+      ],
+      [
+       "2026-12-06",
+       6
+      ],
+      [
+       "2026-12-07",
+       6
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "skiwelt",
+    "name": "SkiWelt Wilder Kaiser",
+    "region": "Tirol",
+    "lat": 47.49,
+    "lon": 12.24,
+    "top": 1950
+   },
+   "main": {
+    "key": "gs-8989044",
+    "name": "Hahnenkamm/Sonnenrast",
+    "alt": 1667.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 12.7,
+    "hs": 20,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 2,
+    "hist": [
+     [
+      "2026-11-24",
+      13
+     ],
+     [
+      "2026-11-25",
+      12
+     ],
+     [
+      "2026-11-26",
+      16
+     ],
+     [
+      "2026-11-27",
+      23
+     ],
+     [
+      "2026-11-28",
+      22
+     ],
+     [
+      "2026-11-29",
+      21
+     ],
+     [
+      "2026-11-30",
+      20
+     ],
+     [
+      "2026-12-01",
+      22
+     ],
+     [
+      "2026-12-02",
+      21
+     ],
+     [
+      "2026-12-03",
+      21
+     ],
+     [
+      "2026-12-04",
+      20
+     ],
+     [
+      "2026-12-05",
+      20
+     ],
+     [
+      "2026-12-06",
+      20
+     ],
+     [
+      "2026-12-07",
+      20
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-8989044",
+     "name": "Hahnenkamm/Sonnenrast",
+     "alt": 1667.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 12.7,
+     "hs": 20,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 2,
+     "hist": [
+      [
+       "2026-11-24",
+       13
+      ],
+      [
+       "2026-11-25",
+       12
+      ],
+      [
+       "2026-11-26",
+       16
+      ],
+      [
+       "2026-11-27",
+       23
+      ],
+      [
+       "2026-11-28",
+       22
+      ],
+      [
+       "2026-11-29",
+       21
+      ],
+      [
+       "2026-11-30",
+       20
+      ],
+      [
+       "2026-12-01",
+       22
+      ],
+      [
+       "2026-12-02",
+       21
+      ],
+      [
+       "2026-12-03",
+       21
+      ],
+      [
+       "2026-12-04",
+       20
+      ],
+      [
+       "2026-12-05",
+       20
+      ],
+      [
+       "2026-12-06",
+       20
+      ],
+      [
+       "2026-12-07",
+       20
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-43dd7dc6-62ae-b649-09f9-877cdd59adf6",
+     "name": "Norderbergalm",
+     "alt": 1405.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 13.8,
+     "hs": 13,
+     "d24": 0,
+     "d48": 0,
+     "d72": -1,
      "new7": 0,
      "hist": [
       [
@@ -2729,11 +3264,546 @@
       ],
       [
        "2026-12-07",
-       null
+       13
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:00",
+     "stale": false
+    },
+    {
+     "key": "gs-11069",
+     "name": "Soell",
+     "alt": 697.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 3.3,
+     "hs": 2,
+     "d24": 2,
+     "d48": 2,
+     "d72": 2,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       1
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       4
+      ],
+      [
+       "2026-11-29",
+       3
+      ],
+      [
+       "2026-11-30",
+       3
+      ],
+      [
+       "2026-12-01",
+       0
+      ],
+      [
+       "2026-12-02",
+       0
+      ],
+      [
+       "2026-12-03",
+       0
+      ],
+      [
+       "2026-12-04",
+       0
+      ],
+      [
+       "2026-12-05",
+       0
+      ],
+      [
+       "2026-12-06",
+       0
+      ],
+      [
+       "2026-12-07",
+       1
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "krippenstein",
+    "name": "Dachstein Krippenstein",
+    "region": "Salzkammergut",
+    "lat": 47.525,
+    "lon": 13.69,
+    "top": 2100
+   },
+   "main": {
+    "key": "gs-11268",
+    "name": "Dachstein-Schladminger Gletscher",
+    "alt": 2520.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 7.1,
+    "hs": 18,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      7
+     ],
+     [
+      "2026-11-25",
+      7
+     ],
+     [
+      "2026-11-26",
+      13
+     ],
+     [
+      "2026-11-27",
+      14
+     ],
+     [
+      "2026-11-28",
+      14
+     ],
+     [
+      "2026-11-29",
+      14
+     ],
+     [
+      "2026-11-30",
+      18
+     ],
+     [
+      "2026-12-01",
+      18
+     ],
+     [
+      "2026-12-02",
+      18
+     ],
+     [
+      "2026-12-03",
+      18
+     ],
+     [
+      "2026-12-04",
+      18
+     ],
+     [
+      "2026-12-05",
+      18
+     ],
+     [
+      "2026-12-06",
+      18
+     ],
+     [
+      "2026-12-07",
+      18
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11268",
+     "name": "Dachstein-Schladminger Gletscher",
+     "alt": 2520.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 7.1,
+     "hs": 18,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       7
+      ],
+      [
+       "2026-11-25",
+       7
+      ],
+      [
+       "2026-11-26",
+       13
+      ],
+      [
+       "2026-11-27",
+       14
+      ],
+      [
+       "2026-11-28",
+       14
+      ],
+      [
+       "2026-11-29",
+       14
+      ],
+      [
+       "2026-11-30",
+       18
+      ],
+      [
+       "2026-12-01",
+       18
+      ],
+      [
+       "2026-12-02",
+       18
+      ],
+      [
+       "2026-12-03",
+       18
+      ],
+      [
+       "2026-12-04",
+       18
+      ],
+      [
+       "2026-12-05",
+       18
+      ],
+      [
+       "2026-12-06",
+       18
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    },
+    {
+     "key": "gs-11351",
+     "name": "Ramsau/Dachstein",
+     "alt": 1207.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 11.9,
+     "hs": 9,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       1
+      ],
+      [
+       "2026-11-27",
+       14
+      ],
+      [
+       "2026-11-28",
+       12
+      ],
+      [
+       "2026-11-29",
+       11
+      ],
+      [
+       "2026-11-30",
+       10
+      ],
+      [
+       "2026-12-01",
+       9
+      ],
+      [
+       "2026-12-02",
+       9
+      ],
+      [
+       "2026-12-03",
+       9
+      ],
+      [
+       "2026-12-04",
+       9
+      ],
+      [
+       "2026-12-05",
+       9
+      ],
+      [
+       "2026-12-06",
+       9
+      ],
+      [
+       "2026-12-07",
+       9
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "dachsteinwest",
+    "name": "Dachstein West (Gosau/Russbach)",
+    "region": "Salzkammergut",
+    "lat": 47.56,
+    "lon": 13.47,
+    "top": 1600
+   },
+   "main": {
+    "key": "gs-11268",
+    "name": "Dachstein-Schladminger Gletscher",
+    "alt": 2520.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 15.5,
+    "hs": 18,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      7
+     ],
+     [
+      "2026-11-25",
+      7
+     ],
+     [
+      "2026-11-26",
+      13
+     ],
+     [
+      "2026-11-27",
+      14
+     ],
+     [
+      "2026-11-28",
+      14
+     ],
+     [
+      "2026-11-29",
+      14
+     ],
+     [
+      "2026-11-30",
+      18
+     ],
+     [
+      "2026-12-01",
+      18
+     ],
+     [
+      "2026-12-02",
+      18
+     ],
+     [
+      "2026-12-03",
+      18
+     ],
+     [
+      "2026-12-04",
+      18
+     ],
+     [
+      "2026-12-05",
+      18
+     ],
+     [
+      "2026-12-06",
+      18
+     ],
+     [
+      "2026-12-07",
+      18
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11369",
+     "name": "Abtenau",
+     "alt": 709.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 9.5,
+     "hs": 4,
+     "d24": 0,
+     "d48": 0,
+     "d72": 1,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       2
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       6
+      ],
+      [
+       "2026-11-29",
+       5
+      ],
+      [
+       "2026-11-30",
+       5
+      ],
+      [
+       "2026-12-01",
+       3
+      ],
+      [
+       "2026-12-02",
+       3
+      ],
+      [
+       "2026-12-03",
+       3
+      ],
+      [
+       "2026-12-04",
+       3
+      ],
+      [
+       "2026-12-05",
+       4
+      ],
+      [
+       "2026-12-06",
+       4
+      ],
+      [
+       "2026-12-07",
+       4
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    },
+    {
+     "key": "gs-11268",
+     "name": "Dachstein-Schladminger Gletscher",
+     "alt": 2520.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 15.5,
+     "hs": 18,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       7
+      ],
+      [
+       "2026-11-25",
+       7
+      ],
+      [
+       "2026-11-26",
+       13
+      ],
+      [
+       "2026-11-27",
+       14
+      ],
+      [
+       "2026-11-28",
+       14
+      ],
+      [
+       "2026-11-29",
+       14
+      ],
+      [
+       "2026-11-30",
+       18
+      ],
+      [
+       "2026-12-01",
+       18
+      ],
+      [
+       "2026-12-02",
+       18
+      ],
+      [
+       "2026-12-03",
+       18
+      ],
+      [
+       "2026-12-04",
+       18
+      ],
+      [
+       "2026-12-05",
+       18
+      ],
+      [
+       "2026-12-06",
+       18
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
     }
    ]
   },
@@ -2894,16 +3964,16 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-ac942cd5-1a6e-422b-88de-636a3215829d",
-     "name": "Duerrnbachhorn",
-     "alt": 1580.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 6.5,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
+     "key": "sbg-110843",
+     "name": "Vorderhorn",
+     "alt": 1895.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 12.3,
+     "hs": 11,
+     "d24": 1,
+     "d48": 1,
+     "d72": 3,
      "new7": 0,
      "hist": [
       [
@@ -2960,19 +4030,323 @@
       ],
       [
        "2026-12-07",
-       null
+       11
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:20",
+     "stale": false
     },
     {
-     "key": "LWD Steiermark-d353a8fb-863d-4a29-b738-8af7b89951e9",
+     "key": "gs-11327",
      "name": "Kirchdorf/Tirol",
      "alt": 637.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 10.0,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       4
+      ],
+      [
+       "2026-11-28",
+       1
+      ],
+      [
+       "2026-11-29",
+       1
+      ],
+      [
+       "2026-11-30",
+       1
+      ],
+      [
+       "2026-12-01",
+       0
+      ],
+      [
+       "2026-12-02",
+       0
+      ],
+      [
+       "2026-12-03",
+       0
+      ],
+      [
+       "2026-12-04",
+       0
+      ],
+      [
+       "2026-12-05",
+       0
+      ],
+      [
+       "2026-12-06",
+       0
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "snowspace",
+    "name": "Flachau / Wagrain / Zauchensee",
+    "region": "Salzburg",
+    "lat": 47.32,
+    "lon": 13.42,
+    "top": 2190
+   },
+   "main": {
+    "key": "sbg-107621",
+    "name": "Gamskogelhütte Schneestation (1860m) – Tauernkar",
+    "alt": 1860.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 4.6,
+    "hs": 14,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      14
+     ]
+    ],
+    "time": "07.12. 16:20",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-107621",
+     "name": "Gamskogelhütte Schneestation (1860m) – Tauernkar",
+     "alt": 1860.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 4.6,
+     "hs": 14,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       14
+      ]
+     ],
+     "time": "07.12. 16:20",
+     "stale": false
+    },
+    {
+     "key": "sbg-107989",
+     "name": "Obertauern - Seekar (2180m) – Obertauern - Seekar Windstation",
+     "alt": 2180.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 11.1,
+     "hs": 74,
+     "d24": 0,
+     "d48": 2,
+     "d72": 2,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       74
+      ]
+     ],
+     "time": "07.12. 16:20",
+     "stale": false
+    },
+    {
+     "key": "sbg-1725181",
+     "name": "Strimskogel 1 Laserscanner Wyssen",
+     "alt": 2017.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 3.8,
      "hs": 0,
      "d24": null,
      "d48": null,
@@ -3033,11 +4407,11 @@
       ],
       [
        "2026-12-07",
-       null
+       0
       ]
      ],
-     "time": "24.08. 13:50",
-     "stale": true
+     "time": "07.12. 16:00",
+     "stale": false
     }
    ]
   },
@@ -3347,241 +4721,326 @@
   },
   {
    "area": {
-    "id": "snowspace",
-    "name": "Flachau / Wagrain / Zauchensee",
-    "region": "Salzburg",
-    "lat": 47.32,
-    "lon": 13.42,
-    "top": 2190
+    "id": "tauplitz",
+    "name": "Tauplitz",
+    "region": "Salzkammergut",
+    "lat": 47.57,
+    "lon": 14.0,
+    "top": 2000
    },
    "main": {
-    "key": "sbg-1725181",
-    "name": "Strimskogel 1 Laserscanner Wyssen",
-    "alt": 2017.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 3.8,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
+    "key": "gs-11360",
+    "name": "Irdning/Gumpenstein",
+    "alt": 697.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 11.2,
+    "hs": 2,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 1,
     "hist": [
      [
       "2026-11-24",
-      null
+      0
      ],
      [
       "2026-11-25",
-      null
+      0
      ],
      [
       "2026-11-26",
-      null
+      0
      ],
      [
       "2026-11-27",
-      null
+      4
      ],
      [
       "2026-11-28",
-      null
+      3
      ],
      [
       "2026-11-29",
-      null
+      2
      ],
      [
       "2026-11-30",
-      null
+      2
      ],
      [
       "2026-12-01",
-      null
+      1
      ],
      [
       "2026-12-02",
-      null
+      1
      ],
      [
       "2026-12-03",
-      null
+      2
      ],
      [
       "2026-12-04",
-      null
+      2
      ],
      [
       "2026-12-05",
-      null
+      2
      ],
      [
       "2026-12-06",
-      null
+      2
      ],
      [
       "2026-12-07",
-      0
+      2
      ]
     ],
-    "time": "07.12. 16:00",
+    "time": "07.12. 16:50",
     "stale": false
    },
    "stations": [
     {
-     "key": "sbg-1725181",
-     "name": "Strimskogel 1 Laserscanner Wyssen",
-     "alt": 2017.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 3.8,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
+     "key": "gs-11360",
+     "name": "Irdning/Gumpenstein",
+     "alt": 697.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 11.2,
+     "hs": 2,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
      "hist": [
       [
        "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
        0
-      ]
-     ],
-     "time": "07.12. 16:00",
-     "stale": false
-    },
-    {
-     "key": "sbg-1725143",
-     "name": "Benzeck 3",
-     "alt": 1967.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 6.2,
-     "hs": 12,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
       ],
       [
        "2026-11-25",
-       null
+       0
       ],
       [
        "2026-11-26",
-       null
+       0
       ],
       [
        "2026-11-27",
-       null
+       4
       ],
       [
        "2026-11-28",
-       null
+       3
       ],
       [
        "2026-11-29",
-       null
+       2
       ],
       [
        "2026-11-30",
-       null
+       2
       ],
       [
        "2026-12-01",
-       null
+       1
       ],
       [
        "2026-12-02",
-       null
+       1
       ],
       [
        "2026-12-03",
-       null
+       2
       ],
       [
        "2026-12-04",
-       null
+       2
       ],
       [
        "2026-12-05",
-       null
+       2
       ],
       [
        "2026-12-06",
-       null
+       2
       ],
       [
        "2026-12-07",
-       12
+       2
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "katrin",
+    "name": "Katrin / Bad Ischl",
+    "region": "Salzkammergut",
+    "lat": 47.69,
+    "lon": 13.62,
+    "top": 1400
+   },
+   "main": {
+    "key": "gs-11361",
+    "name": "Bad Ischl",
+    "alt": 507.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 2.7,
+    "hs": 1,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 1,
+    "hist": [
+     [
+      "2026-11-24",
+      0
+     ],
+     [
+      "2026-11-25",
+      1
+     ],
+     [
+      "2026-11-26",
+      2
+     ],
+     [
+      "2026-11-27",
+      8
+     ],
+     [
+      "2026-11-28",
+      5
+     ],
+     [
+      "2026-11-29",
+      3
+     ],
+     [
+      "2026-11-30",
+      2
+     ],
+     [
+      "2026-12-01",
+      1
+     ],
+     [
+      "2026-12-02",
+      2
+     ],
+     [
+      "2026-12-03",
+      2
+     ],
+     [
+      "2026-12-04",
+      2
+     ],
+     [
+      "2026-12-05",
+      1
+     ],
+     [
+      "2026-12-06",
+      1
+     ],
+     [
+      "2026-12-07",
+      1
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11361",
+     "name": "Bad Ischl",
+     "alt": 507.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 2.7,
+     "hs": 1,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       1
+      ],
+      [
+       "2026-11-26",
+       2
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       5
+      ],
+      [
+       "2026-11-29",
+       3
+      ],
+      [
+       "2026-11-30",
+       2
+      ],
+      [
+       "2026-12-01",
+       1
+      ],
+      [
+       "2026-12-02",
+       2
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       1
+      ],
+      [
+       "2026-12-06",
+       1
+      ],
+      [
+       "2026-12-07",
+       1
+      ]
+     ],
+     "time": "07.12. 16:50",
      "stale": false
     },
     {
-     "key": "sbg-107621",
-     "name": "Gamskogelhütte Schneestation (1860m) – Tauernkar",
-     "alt": 1860.0,
+     "key": "sbg-110737",
+     "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
+     "alt": 1039.0,
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 4.6,
-     "hs": 14,
+     "dist": 16.2,
+     "hs": 4,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -3641,10 +5100,399 @@
       ],
       [
        "2026-12-07",
-       14
+       4
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 16:10",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "loser",
+    "name": "Loser / Altaussee",
+    "region": "Salzkammergut",
+    "lat": 47.66,
+    "lon": 13.77,
+    "top": 1800
+   },
+   "main": {
+    "key": "gs-11361",
+    "name": "Bad Ischl",
+    "alt": 507.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 10.5,
+    "hs": 1,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 1,
+    "hist": [
+     [
+      "2026-11-24",
+      0
+     ],
+     [
+      "2026-11-25",
+      1
+     ],
+     [
+      "2026-11-26",
+      2
+     ],
+     [
+      "2026-11-27",
+      8
+     ],
+     [
+      "2026-11-28",
+      5
+     ],
+     [
+      "2026-11-29",
+      3
+     ],
+     [
+      "2026-11-30",
+      2
+     ],
+     [
+      "2026-12-01",
+      1
+     ],
+     [
+      "2026-12-02",
+      2
+     ],
+     [
+      "2026-12-03",
+      2
+     ],
+     [
+      "2026-12-04",
+      2
+     ],
+     [
+      "2026-12-05",
+      1
+     ],
+     [
+      "2026-12-06",
+      1
+     ],
+     [
+      "2026-12-07",
+      1
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11361",
+     "name": "Bad Ischl",
+     "alt": 507.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 10.5,
+     "hs": 1,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       1
+      ],
+      [
+       "2026-11-26",
+       2
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       5
+      ],
+      [
+       "2026-11-29",
+       3
+      ],
+      [
+       "2026-11-30",
+       2
+      ],
+      [
+       "2026-12-01",
+       1
+      ],
+      [
+       "2026-12-02",
+       2
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       1
+      ],
+      [
+       "2026-12-06",
+       1
+      ],
+      [
+       "2026-12-07",
+       1
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "feuerkogel",
+    "name": "Feuerkogel / Ebensee",
+    "region": "Salzkammergut",
+    "lat": 47.815,
+    "lon": 13.725,
+    "top": 1625
+   },
+   "main": {
+    "key": "gs-11254",
+    "name": "Altmuenster",
+    "alt": 438.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 8.0,
+    "hs": 0,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      0
+     ],
+     [
+      "2026-11-25",
+      0
+     ],
+     [
+      "2026-11-26",
+      0
+     ],
+     [
+      "2026-11-27",
+      8
+     ],
+     [
+      "2026-11-28",
+      4
+     ],
+     [
+      "2026-11-29",
+      2
+     ],
+     [
+      "2026-11-30",
+      1
+     ],
+     [
+      "2026-12-01",
+      0
+     ],
+     [
+      "2026-12-02",
+      0
+     ],
+     [
+      "2026-12-03",
+      0
+     ],
+     [
+      "2026-12-04",
+      0
+     ],
+     [
+      "2026-12-05",
+      0
+     ],
+     [
+      "2026-12-06",
+      0
+     ],
+     [
+      "2026-12-07",
+      0
+     ]
+    ],
+    "time": "07.12. 16:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11254",
+     "name": "Altmuenster",
+     "alt": 438.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 8.0,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       4
+      ],
+      [
+       "2026-11-29",
+       2
+      ],
+      [
+       "2026-11-30",
+       1
+      ],
+      [
+       "2026-12-01",
+       0
+      ],
+      [
+       "2026-12-02",
+       0
+      ],
+      [
+       "2026-12-03",
+       0
+      ],
+      [
+       "2026-12-04",
+       0
+      ],
+      [
+       "2026-12-05",
+       0
+      ],
+      [
+       "2026-12-06",
+       0
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 16:50",
+     "stale": false
+    },
+    {
+     "key": "gs-11361",
+     "name": "Bad Ischl",
+     "alt": 507.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 13.4,
+     "hs": 1,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       1
+      ],
+      [
+       "2026-11-26",
+       2
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       5
+      ],
+      [
+       "2026-11-29",
+       3
+      ],
+      [
+       "2026-11-30",
+       2
+      ],
+      [
+       "2026-12-01",
+       1
+      ],
+      [
+       "2026-12-02",
+       2
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       1
+      ],
+      [
+       "2026-12-06",
+       1
+      ],
+      [
+       "2026-12-07",
+       1
+      ]
+     ],
+     "time": "07.12. 16:50",
      "stale": false
     }
    ]
@@ -3879,2205 +5727,77 @@
      "stale": false
     },
     {
-     "key": "LWD Steiermark-9d466393-f63a-4462-a49b-240d8f20191c",
+     "key": "gs-11125",
      "name": "Alpbach",
      "alt": 929.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 4.6,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "skiwelt",
-    "name": "SkiWelt Wilder Kaiser",
-    "region": "Tirol",
-    "lat": 47.49,
-    "lon": 12.24,
-    "top": 1950
-   },
-   "main": {
-    "key": "LWD Tirol-43dd7dc6-62ae-b649-09f9-877cdd59adf6",
-    "name": "Norderbergalm",
-    "alt": 1405.0,
-    "source": "LWD Tirol",
-    "link": "https://lawinen.report/weather/stations",
-    "dist": 13.8,
-    "hs": 13,
-    "d24": 0,
-    "d48": 0,
-    "d72": -1,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      13
-     ]
-    ],
-    "time": "07.12. 16:00",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-c5f3fcb4-364c-4ea7-9ad2-24a0574f24e2",
-     "name": "Hahnenkamm/Sonnenrast",
-     "alt": 1667.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 12.7,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Tirol-43dd7dc6-62ae-b649-09f9-877cdd59adf6",
-     "name": "Norderbergalm",
-     "alt": 1405.0,
-     "source": "LWD Tirol",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 13.8,
-     "hs": 13,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 4.5,
+     "hs": 3,
      "d24": 0,
      "d48": 0,
-     "d72": -1,
-     "new7": 0,
+     "d72": 1,
+     "new7": 1,
      "hist": [
       [
        "2026-11-24",
-       null
+       0
       ],
       [
        "2026-11-25",
-       null
+       0
       ],
       [
        "2026-11-26",
-       null
+       2
       ],
       [
        "2026-11-27",
-       null
+       10
       ],
       [
        "2026-11-28",
-       null
+       8
       ],
       [
        "2026-11-29",
-       null
+       7
       ],
       [
        "2026-11-30",
-       null
+       6
       ],
       [
        "2026-12-01",
-       null
+       6
       ],
       [
        "2026-12-02",
-       null
+       2
       ],
       [
        "2026-12-03",
-       null
+       2
       ],
       [
        "2026-12-04",
-       null
+       2
       ],
       [
        "2026-12-05",
-       null
+       3
       ],
       [
        "2026-12-06",
-       null
+       3
       ],
       [
        "2026-12-07",
-       13
+       3
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 16:50",
      "stale": false
-    },
-    {
-     "key": "LWD Steiermark-9f9a90b1-3f8f-4640-91e7-b1e8e79c3fba",
-     "name": "Soell",
-     "alt": 697.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 3.3,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "feuerkogel",
-    "name": "Feuerkogel / Ebensee",
-    "region": "Salzkammergut",
-    "lat": 47.815,
-    "lon": 13.725,
-    "top": 1625
-   },
-   "main": {
-    "key": "LWD Steiermark-3dd0e023-46c8-488c-8a8a-08f757bd47e3",
-    "name": "Altmuenster",
-    "alt": 438.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 8.0,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-3dd0e023-46c8-488c-8a8a-08f757bd47e3",
-     "name": "Altmuenster",
-     "alt": 438.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 8.0,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-a821d861-880b-41cf-8b0d-2ad66cc24301",
-     "name": "Bad Ischl",
-     "alt": 507.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 13.4,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-71210d4b-b281-44d2-958f-2840ad029533",
-     "name": "Katrin - Bad Ischl",
-     "alt": 1420.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 17.8,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "krippenstein",
-    "name": "Dachstein Krippenstein",
-    "region": "Salzkammergut",
-    "lat": 47.525,
-    "lon": 13.69,
-    "top": 2100
-   },
-   "main": {
-    "key": "LWD Steiermark-e01cd094-d7ad-4d89-a0d1-2232c2039adf",
-    "name": "Dachstein Schladminger Gletscher",
-    "alt": 2520.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 7.1,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-e01cd094-d7ad-4d89-a0d1-2232c2039adf",
-     "name": "Dachstein Schladminger Gletscher",
-     "alt": 2520.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 7.1,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-b8924c7f-a563-450e-82e8-c747fa82dbf1",
-     "name": "Krippenstein - Obertraun",
-     "alt": 1963.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 0.6,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-007c5098-385f-4fad-975a-26c524e59f0c",
-     "name": "Schoenberg - Obertraun",
-     "alt": 1350.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 2.2,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "dachsteinwest",
-    "name": "Dachstein West (Gosau/Russbach)",
-    "region": "Salzkammergut",
-    "lat": 47.56,
-    "lon": 13.47,
-    "top": 1600
-   },
-   "main": {
-    "key": "LWD Steiermark-0f858233-ff06-45a9-aa1c-32eded2cf4f1",
-    "name": "Toerleckbahn - Gosau",
-    "alt": 1365.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 3.1,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-0f858233-ff06-45a9-aa1c-32eded2cf4f1",
-     "name": "Toerleckbahn - Gosau",
-     "alt": 1365.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 3.1,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-834a9e59-060b-4291-8474-9a6806e49d7f",
-     "name": "Sattelalm - Hallstatt",
-     "alt": 1630.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 11.2,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-3a9afc4b-0c2b-4678-85cd-76f991d7dc16",
-     "name": "Abtenau",
-     "alt": 709.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 9.5,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "katrin",
-    "name": "Katrin / Bad Ischl",
-    "region": "Salzkammergut",
-    "lat": 47.69,
-    "lon": 13.62,
-    "top": 1400
-   },
-   "main": {
-    "key": "LWD Steiermark-71210d4b-b281-44d2-958f-2840ad029533",
-    "name": "Katrin - Bad Ischl",
-    "alt": 1420.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 2.8,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-71210d4b-b281-44d2-958f-2840ad029533",
-     "name": "Katrin - Bad Ischl",
-     "alt": 1420.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 2.8,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-834a9e59-060b-4291-8474-9a6806e49d7f",
-     "name": "Sattelalm - Hallstatt",
-     "alt": 1630.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 12.4,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-a821d861-880b-41cf-8b0d-2ad66cc24301",
-     "name": "Bad Ischl",
-     "alt": 507.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 2.7,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "loser",
-    "name": "Loser / Altaussee",
-    "region": "Salzkammergut",
-    "lat": 47.66,
-    "lon": 13.77,
-    "top": 1800
-   },
-   "main": {
-    "key": "LWD Steiermark-2086e892-c1d6-451c-9f4b-471a4c3e5487",
-    "name": "Grundlsee Ahornkogel Schneemessstation",
-    "alt": 1640.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 4.4,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-2086e892-c1d6-451c-9f4b-471a4c3e5487",
-     "name": "Grundlsee Ahornkogel Schneemessstation",
-     "alt": 1640.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 4.4,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-99fbfdba-66ac-431f-a915-dbff3809a887",
-     "name": "Altaussee Loser Schneemessstation",
-     "alt": 1573.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 1.1,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-16d91d4b-0848-42e6-9d5c-b0af6ad3bb66",
-     "name": "Bad Aussee Sarstein Schneemessstation",
-     "alt": 1545.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 9.0,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "tauplitz",
-    "name": "Tauplitz",
-    "region": "Salzkammergut",
-    "lat": 47.57,
-    "lon": 14.0,
-    "top": 2000
-   },
-   "main": {
-    "key": "LWD Steiermark-a1670a6b-2907-4e5e-92e1-07ccd911f520",
-    "name": "Grimming Multereck Schneemessstation",
-    "alt": 2153.0,
-    "source": "LWD Steiermark",
-    "link": "https://www.lawine-steiermark.at",
-    "dist": 5.0,
-    "hs": 0,
-    "d24": null,
-    "d48": null,
-    "d72": null,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      null
-     ]
-    ],
-    "time": "24.08. 13:50",
-    "stale": true
-   },
-   "stations": [
-    {
-     "key": "LWD Steiermark-a1670a6b-2907-4e5e-92e1-07ccd911f520",
-     "name": "Grimming Multereck Schneemessstation",
-     "alt": 2153.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 5.0,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-ec629419-42d9-441a-a7e9-c758b9aafdde",
-     "name": "Tauplitzalm Lawinenstein",
-     "alt": 1959.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 4.6,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
-    },
-    {
-     "key": "LWD Steiermark-4963f8f4-72cd-43bd-b84a-8fd1d9bb39c4",
-     "name": "Tauplitzalm Großsee Schneemessstation",
-     "alt": 1571.0,
-     "source": "LWD Steiermark",
-     "link": "https://www.lawine-steiermark.at",
-     "dist": 3.2,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ]
-     ],
-     "time": "24.08. 13:50",
-     "stale": true
     }
    ]
   }
@@ -6085,13 +5805,11 @@
  "log": [
   "LWD Salzburg Stationen mit Schneehöhe: 70",
   "LWD Tirol Stationen mit Schneehöhe im Gebiet: 36",
-  "LWD Steiermark Stationen mit Schneehöhe im Gebiet: 101",
-  "LWD OÖ: 21 Stationen im XML, 0 mit Schneehöhe",
-  "LWD OÖ Tags: ['AspectPosition', 'ElevationPosition', 'MetaData', 'ObsPoint', 'Operation', 'Person', 'Site', 'WeatherStation', 'app:LAWIS', 'app:comments', 'app:country', 'app:day', 'app:day3', 'app:dir', 'app:email', 'app:imgName', 'app:imgSrc', 'app:location', 'app:month', 'app:region', 'app:server', 'app:stationNr', 'app:status', 'app:subregion', 'app:telNr', 'app:terrain', 'app:week', 'app:winter', 'contactPerson', 'customData', 'dateTimeReport', 'gml:Point', 'gml:pos', 'locRef', 'metaDataProperty', 'name', 'obsPointSubType', 'pointLocation', 'position', 'srcRef', 'validAspect', 'validElevation']",
   "GeoSphere Schnee-Parameter: SCHNEE | verfügbar: ['DD', 'DDX', 'FF', 'FFAM', 'FFX', 'FFN_2', 'GLOW', 'P', 'RF', 'PGPM', 'PMAX', 'PMIN', 'PRED', 'RFAM', 'RFMAX', 'RFMIN', 'RR', 'RR1', 'RR10', 'RR2', 'RR3', 'RR4', 'RR5', 'RR6', 'RR7', 'RR8', 'RR9', 'RRM', 'RRM1', 'RRM10', 'RRM2', 'RRM3', 'RRM4', 'RRM5', 'RRM6', 'RRM7', 'RRM8', 'RRM9', 'SCHNEE', 'SO', 'TB1', 'TB2', 'TB3', 'TL', 'TLAM', 'TLMAX', 'TLMIN', 'TP', 'TPAM', 'TS', 'TSMAX', 'TSMIN', 'ZEITX']",
   "GeoSphere Stationen im Gebiet: 63",
   "GeoSphere Stationen mit Schneehöhe: 33",
-  "Stationen nach Abgleich: 171 von 240"
+  "Aktuelle Stationen (<36 h): 139 von 139",
+  "Stationen nach Abgleich: 134 von 139"
  ],
  "all_stations": [
   {
@@ -6123,13 +5841,6 @@
    "d24": 0
   },
   {
-   "name": "Wlv Marchkarlawine Schneemessfeld",
-   "alt": 2650.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Glatzbach",
    "alt": 2600.0,
    "source": "LWD Tirol",
@@ -6151,18 +5862,11 @@
    "d24": 0
   },
   {
-   "name": "Dachstein Schladminger Gletscher",
+   "name": "Dachstein-Schladminger Gletscher",
    "alt": 2520.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Gamsfeld",
-   "alt": 2520.0,
-   "source": "LWD Steiermark",
-   "hs": 2,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 18,
+   "d24": 0
   },
   {
    "name": "Alpincenter Schneemessfeld (2510m) – Alpincenter",
@@ -6177,13 +5881,6 @@
    "source": "LWD Tirol",
    "hs": 28,
    "d24": 0
-  },
-  {
-   "name": "Krimmler Achental/Steinkar",
-   "alt": 2420.0,
-   "source": "LWD Steiermark",
-   "hs": 1,
-   "d24": null
   },
   {
    "name": "Mankei Wirt (2267m) – Fuscher Törl",
@@ -6205,13 +5902,6 @@
    "source": "LWD Salzburg",
    "hs": 10,
    "d24": 6
-  },
-  {
-   "name": "Sportgastein/Bockartsee",
-   "alt": 2243.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Plattkopf",
@@ -6256,20 +5946,6 @@
    "d24": 0
   },
   {
-   "name": "Grimming Multereck Schneemessstation",
-   "alt": 2153.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Hohe Rams",
-   "alt": 2151.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Zepperkar Schneestation (2150m) – Kendlspitze Windstation",
    "alt": 2150.0,
    "source": "LWD Salzburg",
@@ -6298,13 +5974,6 @@
    "d24": -1
   },
   {
-   "name": "Wlv Lauskopf Schneemessfeld",
-   "alt": 2116.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Feuersang Messfeld2 (2113m) – Feuersang Wind",
    "alt": 2113.0,
    "source": "LWD Salzburg",
@@ -6317,13 +5986,6 @@
    "source": "LWD Salzburg",
    "hs": 8,
    "d24": 0
-  },
-  {
-   "name": "Neukirchen/Wildkogel Windstation",
-   "alt": 2094.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Goldried Kessel",
@@ -6345,13 +6007,6 @@
    "source": "LWD Tirol",
    "hs": 23,
    "d24": 0
-  },
-  {
-   "name": "Schlossalm Bergstation",
-   "alt": 2059.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Neukirchen - Wildkogel",
@@ -6424,27 +6079,6 @@
    "d24": null
   },
   {
-   "name": "Krippenstein - Obertraun",
-   "alt": 1963.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Tauplitzalm Lawinenstein",
-   "alt": 1959.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Schmittenhoehe",
-   "alt": 1956.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Schlossalm Schnee (1952m) – Schlossalm Wind",
    "alt": 1952.0,
    "source": "LWD Salzburg",
@@ -6468,9 +6102,9 @@
   {
    "name": "Koelnbreinsperre",
    "alt": 1916.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 15,
+   "d24": 0
   },
   {
    "name": "Vorderhorn",
@@ -6534,13 +6168,6 @@
    "source": "LWD Salzburg",
    "hs": 7,
    "d24": 1
-  },
-  {
-   "name": "Hoesskogel - Hinterstoder",
-   "alt": 1850.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Brandberg Kolmhaus",
@@ -6613,13 +6240,6 @@
    "d24": 0
   },
   {
-   "name": "Hauser Kaibling Schneemessstation",
-   "alt": 1782.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Hochhörndl (1769m) – Reckmoos",
    "alt": 1769.0,
    "source": "LWD Salzburg",
@@ -6639,13 +6259,6 @@
    "source": "LWD Salzburg",
    "hs": 18,
    "d24": 0
-  },
-  {
-   "name": "Frauenkar - Spital am Pyhrn",
-   "alt": 1750.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Obertauern Pass",
@@ -6683,39 +6296,11 @@
    "d24": 1
   },
   {
-   "name": "Planneralm Loipe Schneemessstation",
-   "alt": 1707.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Landeggalm",
    "alt": 1705.0,
    "source": "LWD Tirol",
    "hs": 17,
    "d24": 0
-  },
-  {
-   "name": "Aineck/Tal",
-   "alt": 1690.0,
-   "source": "LWD Steiermark",
-   "hs": 1,
-   "d24": null
-  },
-  {
-   "name": "Galsterberg Bottinghaus Schneemessstation",
-   "alt": 1686.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Schmittenhoehe Schneemessfeld",
-   "alt": 1677.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Loassattel",
@@ -6732,18 +6317,11 @@
    "d24": 0
   },
   {
-   "name": "Schneibsteinhaus",
-   "alt": 1670.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Hahnenkamm/Sonnenrast",
    "alt": 1667.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 20,
+   "d24": 0
   },
   {
    "name": "Gottschallalm Schneestation (1665m) – Scheckkopf Windstation",
@@ -6767,25 +6345,11 @@
    "d24": 4
   },
   {
-   "name": "Grundlsee Ahornkogel Schneemessstation",
-   "alt": 1640.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Katschberg (Passhöhe GeoSphere Austria)",
    "alt": 1635.0,
    "source": "LWD Salzburg",
    "hs": 19,
    "d24": 0
-  },
-  {
-   "name": "Sattelalm - Hallstatt",
-   "alt": 1630.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Biedereralm Schneestation (1617m) – Steinwändhorn Windstation",
@@ -6795,13 +6359,6 @@
    "d24": 1
   },
   {
-   "name": "Wartsteinhuette Schneestation",
-   "alt": 1615.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Steinernes Meer In der Eul (1610m) – Hirsch Gipfel",
    "alt": 1610.0,
    "source": "LWD Salzburg",
@@ -6809,46 +6366,11 @@
    "d24": 0
   },
   {
-   "name": "Kasberg - Gruenau im Almtal",
-   "alt": 1600.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Loferer Alm (1590m) – Schönbühel (GeoSphere Austria)",
    "alt": 1590.0,
    "source": "LWD Salzburg",
    "hs": 18,
    "d24": 0
-  },
-  {
-   "name": "Duerrnbachhorn",
-   "alt": 1580.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Wendelstein",
-   "alt": 1580.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Altaussee Loser Schneemessstation",
-   "alt": 1573.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Tauplitzalm Großsee Schneemessstation",
-   "alt": 1571.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Wasserfallboden",
@@ -6863,13 +6385,6 @@
    "source": "LWD Salzburg",
    "hs": 28,
    "d24": 7
-  },
-  {
-   "name": "Bad Aussee Sarstein Schneemessstation",
-   "alt": 1545.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Aineckstubn (1532m) – Aineck - Gipfel",
@@ -6900,25 +6415,11 @@
    "d24": 1
   },
   {
-   "name": "Kampenwand Schneestation",
-   "alt": 1450.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Kühroint",
    "alt": 1420.0,
    "source": "LWD Salzburg",
    "hs": 12,
    "d24": 0
-  },
-  {
-   "name": "Katrin - Bad Ischl",
-   "alt": 1420.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
   },
   {
    "name": "Durlaßboden",
@@ -6942,25 +6443,11 @@
    "d24": 0
   },
   {
-   "name": "Toerleckbahn - Gosau",
-   "alt": 1365.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Kals",
    "alt": 1352.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Schoenberg - Obertraun",
-   "alt": 1350.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 6,
+   "d24": 0
   },
   {
    "name": "Ackernalm",
@@ -6971,10 +6458,10 @@
   },
   {
    "name": "Stolzalpe",
-   "alt": 1289.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "alt": 1291.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 0
   },
   {
    "name": "Gaudeamushütte",
@@ -6998,25 +6485,18 @@
    "d24": 1
   },
   {
-   "name": "Kogleralm - St. Pankraz",
-   "alt": 1240.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Ramsau am Dachstein",
-   "alt": 1206.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "name": "Ramsau/Dachstein",
+   "alt": 1207.0,
+   "source": "GeoSphere",
+   "hs": 9,
+   "d24": 0
   },
   {
    "name": "Mallnitz-Bad",
    "alt": 1197.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 8,
+   "d24": 0
   },
   {
    "name": "Brentenjoch",
@@ -7033,25 +6513,18 @@
    "d24": 2
   },
   {
-   "name": "Spitzingsee Feuerwehrhaus",
-   "alt": 1100.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
    "name": "Doellach",
    "alt": 1071.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
   },
   {
    "name": "St.Michael/Lungau",
    "alt": 1052.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 11,
+   "d24": 0
   },
   {
    "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
@@ -7070,9 +6543,9 @@
   {
    "name": "Krimml",
    "alt": 1009.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 7,
+   "d24": 1
   },
   {
    "name": "Kleinarl (999,7m)",
@@ -7098,30 +6571,23 @@
   {
    "name": "Hochfilzen",
    "alt": 962.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 6,
+   "d24": 0
   },
   {
    "name": "Achenkirch Campingplatz",
    "alt": 931.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Salzberg - Hallstatt",
-   "alt": 930.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 5,
+   "d24": 1
   },
   {
    "name": "Alpbach",
    "alt": 929.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
   },
   {
    "name": "Brandenberg",
@@ -7147,9 +6613,9 @@
   {
    "name": "Radstadt-Tandalier",
    "alt": 835.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 0
   },
   {
    "name": "Hinterseeau",
@@ -7168,44 +6634,37 @@
   {
    "name": "Mittersill",
    "alt": 783.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
   },
   {
    "name": "Kitzbuehel",
    "alt": 772.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
-  },
-  {
-   "name": "Grundlsee Gössl",
-   "alt": 710.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
   },
   {
    "name": "Abtenau",
    "alt": 709.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 4,
+   "d24": 0
   },
   {
    "name": "Irdning/Gumpenstein",
    "alt": 697.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 0
   },
   {
    "name": "Soell",
    "alt": 697.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 2
   },
   {
    "name": "Walchsee-Kaiserwinkl",
@@ -7217,79 +6676,79 @@
   {
    "name": "Mayrhofen",
    "alt": 640.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Kirchdorf/Tirol",
    "alt": 637.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Lofer",
    "alt": 622.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 0
   },
   {
    "name": "Koessen",
    "alt": 588.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Bischofshofen",
    "alt": 550.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 7,
+   "d24": 1
   },
   {
    "name": "Jenbach",
    "alt": 529.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 1
   },
   {
    "name": "Bad Ischl",
    "alt": 507.0,
-   "source": "LWD Steiermark",
-   "hs": 0,
-   "d24": null
+   "source": "GeoSphere",
+   "hs": 1,
+   "d24": 0
   },
   {
    "name": "Kufstein",
    "alt": 490.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Mondsee",
    "alt": 481.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Altmuenster",
    "alt": 438.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   },
   {
    "name": "Salzburg-Flughafen",
    "alt": 430.0,
-   "source": "LWD Steiermark",
+   "source": "GeoSphere",
    "hs": 0,
-   "d24": null
+   "d24": 0
   }
  ]
 }
