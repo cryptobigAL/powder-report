@@ -14,7 +14,6 @@ BBOX = dict(lat_min=46.95, lat_max=47.95, lon_min=11.70, lon_max=14.30)
 GS = "https://dataset.api.hub.geosphere.at/v1/station"
 LWD_GEOJSON = [  # (url, quelle, link)
     ("https://static.avalanche.report/weather_stations/stations.geojson", "LWD Tirol", "https://lawinen.report/weather/stations"),
-    ("https://static.lawinen-warnung.eu/weather_stations/stations.geojson", "LWD Steiermark", "https://www.lawine-steiermark.at"),
 ]
 SBG_JS = "https://www.salzburg.gv.at/lawine/Station.js"
 OOE_XML = "https://www.bogner-lehner.eu/content/stationen/weatherStationOoe.xml"
@@ -317,7 +316,8 @@ def assign(areas, stations):
             if dist <= 18:
                 cands.append((dist, key, s))
         berg = [c for c in cands if (c[2]["alt"] or 0) >= 1300 and (c[2]["alt"] or 0) <= a["top"] + 500 and c[0] <= 14]
-        berg.sort(key=lambda c: (c[0] > 8, -(c[2]["alt"] or 0), c[0]))
+        no_d24 = lambda st: st["source"] != "GeoSphere" and st.get("hsd24") is None
+        berg.sort(key=lambda c: (no_d24(c[2]), c[0] > 8, -(c[2]["alt"] or 0), c[0]))
         rest = sorted(cands, key=lambda c: c[0])
         chosen, seen = [], set()
         for c in berg[:2] + rest:
@@ -371,7 +371,7 @@ if __name__ == "__main__":
     with open(os.path.join(ROOT, "skigebiete.json"), encoding="utf-8") as fh:
         AREAS = json.load(fh)
     stations = {}
-    for fn in (lwd_salzburg, lwd_geojson, lwd_ooe, geosphere):
+    for fn in (lwd_salzburg, lwd_geojson, geosphere):
         try:
             stations.update(fn())
         except Exception as e:  # noqa
@@ -379,7 +379,13 @@ if __name__ == "__main__":
     if not stations:
         log("Keine Stationsdaten erhalten – Abbruch ohne Überschreiben.")
         sys.exit(1)
-    stations = dedupe(stations)
+    fresh = {}
+    for k, s in stations.items():
+        t = s.get("time") or (s["series"][-1][0] if s.get("series") else None)
+        if t and NOW - t < timedelta(hours=36):
+            fresh[k] = s
+    log("Aktuelle Stationen (<36 h):", len(fresh), "von", len(stations))
+    stations = dedupe(fresh)
     ROWS = update_daily(load_daily(), stations)
     save_daily(ROWS)
     write_outputs(build(AREAS, stations, ROWS), stations)
