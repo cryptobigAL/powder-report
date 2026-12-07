@@ -1,0 +1,530 @@
+datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
+2026-11-23,gs-11069,GeoSphere,Soell,697.0,0,2026-11-23 07:00
+2026-11-23,gs-11073,GeoSphere,Mittersill,783.0,0,2026-11-23 07:00
+2026-11-23,gs-11125,GeoSphere,Alpbach,929.0,0,2026-11-23 07:00
+2026-11-23,gs-11130,GeoSphere,Kufstein,490.0,0,2026-11-23 07:00
+2026-11-23,gs-11131,GeoSphere,Koessen,588.0,0,2026-11-23 07:00
+2026-11-23,gs-11136,GeoSphere,Krimml,1009.0,0,2026-11-23 07:00
+2026-11-23,gs-11140,GeoSphere,Lofer,622.0,0,2026-11-23 07:00
+2026-11-23,gs-11141,GeoSphere,Bischofshofen,550.0,0,2026-11-23 07:00
+2026-11-23,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,0,2026-11-23 07:00
+2026-11-23,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-11-23 07:00
+2026-11-23,gs-11153,GeoSphere,Mondsee,481.0,0,2026-11-23 07:00
+2026-11-23,gs-11200,GeoSphere,Kals,1352.0,0,2026-11-23 07:00
+2026-11-23,gs-11206,GeoSphere,Doellach,1071.0,0,2026-11-23 07:00
+2026-11-23,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,0,2026-11-23 07:00
+2026-11-23,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-11-23 07:00
+2026-11-23,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,0,2026-11-23 07:00
+2026-11-23,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,0,2026-11-23 07:00
+2026-11-23,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,10,2026-11-23 07:00
+2026-11-23,gs-11279,GeoSphere,Kitzbuehel,772.0,0,2026-11-23 07:00
+2026-11-23,gs-11325,GeoSphere,Jenbach,529.0,0,2026-11-23 07:00
+2026-11-23,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-11-23 07:00
+2026-11-23,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-11-23 07:00
+2026-11-23,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-11-23 07:00
+2026-11-23,gs-11349,GeoSphere,Katschberg,1635.0,3,2026-11-23 07:00
+2026-11-23,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,0,2026-11-23 07:00
+2026-11-23,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-11-23 07:00
+2026-11-23,gs-11361,GeoSphere,Bad Ischl,507.0,0,2026-11-23 07:00
+2026-11-23,gs-11363,GeoSphere,Stolzalpe,1291.0,0,2026-11-23 07:00
+2026-11-23,gs-11366,GeoSphere,Saalbach,975.0,1,2026-11-23 07:00
+2026-11-23,gs-11369,GeoSphere,Abtenau,709.0,0,2026-11-23 07:00
+2026-11-23,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,12,2026-11-23 07:00
+2026-11-23,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,4,2026-11-23 07:00
+2026-11-24,gs-11069,GeoSphere,Soell,697.0,0,2026-11-24 07:00
+2026-11-24,gs-11073,GeoSphere,Mittersill,783.0,0,2026-11-24 07:00
+2026-11-24,gs-11125,GeoSphere,Alpbach,929.0,0,2026-11-24 07:00
+2026-11-24,gs-11130,GeoSphere,Kufstein,490.0,0,2026-11-24 07:00
+2026-11-24,gs-11131,GeoSphere,Koessen,588.0,0,2026-11-24 07:00
+2026-11-24,gs-11136,GeoSphere,Krimml,1009.0,1,2026-11-24 07:00
+2026-11-24,gs-11140,GeoSphere,Lofer,622.0,0,2026-11-24 07:00
+2026-11-24,gs-11141,GeoSphere,Bischofshofen,550.0,0,2026-11-24 07:00
+2026-11-24,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,0,2026-11-24 07:00
+2026-11-24,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-11-24 07:00
+2026-11-24,gs-11153,GeoSphere,Mondsee,481.0,0,2026-11-24 07:00
+2026-11-24,gs-11200,GeoSphere,Kals,1352.0,0,2026-11-24 07:00
+2026-11-24,gs-11206,GeoSphere,Doellach,1071.0,0,2026-11-24 07:00
+2026-11-24,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,1,2026-11-24 07:00
+2026-11-24,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-11-24 07:00
+2026-11-24,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,0,2026-11-24 07:00
+2026-11-24,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,1,2026-11-24 07:00
+2026-11-24,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,7,2026-11-24 07:00
+2026-11-24,gs-11279,GeoSphere,Kitzbuehel,772.0,0,2026-11-24 07:00
+2026-11-24,gs-11325,GeoSphere,Jenbach,529.0,0,2026-11-24 07:00
+2026-11-24,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-11-24 07:00
+2026-11-24,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-11-24 07:00
+2026-11-24,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-11-24 07:00
+2026-11-24,gs-11349,GeoSphere,Katschberg,1635.0,3,2026-11-24 07:00
+2026-11-24,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,0,2026-11-24 07:00
+2026-11-24,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-11-24 07:00
+2026-11-24,gs-11361,GeoSphere,Bad Ischl,507.0,0,2026-11-24 07:00
+2026-11-24,gs-11363,GeoSphere,Stolzalpe,1291.0,0,2026-11-24 07:00
+2026-11-24,gs-11366,GeoSphere,Saalbach,975.0,0,2026-11-24 07:00
+2026-11-24,gs-11369,GeoSphere,Abtenau,709.0,0,2026-11-24 07:00
+2026-11-24,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,13,2026-11-24 07:00
+2026-11-24,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,4,2026-11-24 07:00
+2026-11-25,gs-11069,GeoSphere,Soell,697.0,0,2026-11-25 07:00
+2026-11-25,gs-11073,GeoSphere,Mittersill,783.0,0,2026-11-25 07:00
+2026-11-25,gs-11125,GeoSphere,Alpbach,929.0,0,2026-11-25 07:00
+2026-11-25,gs-11130,GeoSphere,Kufstein,490.0,0,2026-11-25 07:00
+2026-11-25,gs-11131,GeoSphere,Koessen,588.0,1,2026-11-25 07:00
+2026-11-25,gs-11136,GeoSphere,Krimml,1009.0,1,2026-11-25 07:00
+2026-11-25,gs-11140,GeoSphere,Lofer,622.0,0,2026-11-25 07:00
+2026-11-25,gs-11141,GeoSphere,Bischofshofen,550.0,1,2026-11-25 07:00
+2026-11-25,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,0,2026-11-25 07:00
+2026-11-25,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-11-25 07:00
+2026-11-25,gs-11153,GeoSphere,Mondsee,481.0,0,2026-11-25 07:00
+2026-11-25,gs-11200,GeoSphere,Kals,1352.0,0,2026-11-25 07:00
+2026-11-25,gs-11206,GeoSphere,Doellach,1071.0,0,2026-11-25 07:00
+2026-11-25,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,1,2026-11-25 07:00
+2026-11-25,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-11-25 07:00
+2026-11-25,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,0,2026-11-25 07:00
+2026-11-25,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,0,2026-11-25 07:00
+2026-11-25,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,7,2026-11-25 07:00
+2026-11-25,gs-11279,GeoSphere,Kitzbuehel,772.0,0,2026-11-25 07:00
+2026-11-25,gs-11325,GeoSphere,Jenbach,529.0,0,2026-11-25 07:00
+2026-11-25,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-11-25 07:00
+2026-11-25,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-11-25 07:00
+2026-11-25,gs-11339,GeoSphere,Hochfilzen,962.0,0,2026-11-25 07:00
+2026-11-25,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-11-25 07:00
+2026-11-25,gs-11349,GeoSphere,Katschberg,1635.0,3,2026-11-25 07:00
+2026-11-25,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,0,2026-11-25 07:00
+2026-11-25,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-11-25 07:00
+2026-11-25,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-11-25 07:00
+2026-11-25,gs-11363,GeoSphere,Stolzalpe,1291.0,0,2026-11-25 07:00
+2026-11-25,gs-11366,GeoSphere,Saalbach,975.0,0,2026-11-25 07:00
+2026-11-25,gs-11369,GeoSphere,Abtenau,709.0,0,2026-11-25 07:00
+2026-11-25,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,12,2026-11-25 07:00
+2026-11-25,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,4,2026-11-25 07:00
+2026-11-26,gs-11069,GeoSphere,Soell,697.0,1,2026-11-26 07:00
+2026-11-26,gs-11073,GeoSphere,Mittersill,783.0,2,2026-11-26 07:00
+2026-11-26,gs-11125,GeoSphere,Alpbach,929.0,2,2026-11-26 07:00
+2026-11-26,gs-11130,GeoSphere,Kufstein,490.0,2,2026-11-26 07:00
+2026-11-26,gs-11131,GeoSphere,Koessen,588.0,1,2026-11-26 07:00
+2026-11-26,gs-11136,GeoSphere,Krimml,1009.0,4,2026-11-26 07:00
+2026-11-26,gs-11140,GeoSphere,Lofer,622.0,0,2026-11-26 07:00
+2026-11-26,gs-11141,GeoSphere,Bischofshofen,550.0,1,2026-11-26 07:00
+2026-11-26,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,8,2026-11-26 07:00
+2026-11-26,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-11-26 07:00
+2026-11-26,gs-11153,GeoSphere,Mondsee,481.0,0,2026-11-26 07:00
+2026-11-26,gs-11200,GeoSphere,Kals,1352.0,7,2026-11-26 07:00
+2026-11-26,gs-11206,GeoSphere,Doellach,1071.0,5,2026-11-26 07:00
+2026-11-26,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,0,2026-11-26 07:00
+2026-11-26,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-11-26 07:00
+2026-11-26,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-11-26 07:00
+2026-11-26,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,1,2026-11-26 07:00
+2026-11-26,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,13,2026-11-26 07:00
+2026-11-26,gs-11279,GeoSphere,Kitzbuehel,772.0,4,2026-11-26 07:00
+2026-11-26,gs-11325,GeoSphere,Jenbach,529.0,1,2026-11-26 07:00
+2026-11-26,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-11-26 07:00
+2026-11-26,gs-11330,GeoSphere,Mayrhofen,640.0,1,2026-11-26 07:00
+2026-11-26,gs-11339,GeoSphere,Hochfilzen,962.0,3,2026-11-26 07:00
+2026-11-26,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,39,2026-11-26 07:00
+2026-11-26,gs-11349,GeoSphere,Katschberg,1635.0,15,2026-11-26 07:00
+2026-11-26,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,1,2026-11-26 07:00
+2026-11-26,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-11-26 07:00
+2026-11-26,gs-11361,GeoSphere,Bad Ischl,507.0,2,2026-11-26 07:00
+2026-11-26,gs-11363,GeoSphere,Stolzalpe,1291.0,6,2026-11-26 07:00
+2026-11-26,gs-11366,GeoSphere,Saalbach,975.0,5,2026-11-26 07:00
+2026-11-26,gs-11369,GeoSphere,Abtenau,709.0,2,2026-11-26 07:00
+2026-11-26,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,16,2026-11-26 07:00
+2026-11-26,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-11-26 07:00
+2026-11-27,gs-11069,GeoSphere,Soell,697.0,8,2026-11-27 07:00
+2026-11-27,gs-11073,GeoSphere,Mittersill,783.0,6,2026-11-27 07:00
+2026-11-27,gs-11125,GeoSphere,Alpbach,929.0,10,2026-11-27 07:00
+2026-11-27,gs-11130,GeoSphere,Kufstein,490.0,8,2026-11-27 07:00
+2026-11-27,gs-11131,GeoSphere,Koessen,588.0,4,2026-11-27 07:00
+2026-11-27,gs-11136,GeoSphere,Krimml,1009.0,10,2026-11-27 07:00
+2026-11-27,gs-11140,GeoSphere,Lofer,622.0,5,2026-11-27 07:00
+2026-11-27,gs-11141,GeoSphere,Bischofshofen,550.0,9,2026-11-27 07:00
+2026-11-27,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,12,2026-11-27 07:00
+2026-11-27,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,8,2026-11-27 07:00
+2026-11-27,gs-11153,GeoSphere,Mondsee,481.0,6,2026-11-27 07:00
+2026-11-27,gs-11200,GeoSphere,Kals,1352.0,9,2026-11-27 07:00
+2026-11-27,gs-11206,GeoSphere,Doellach,1071.0,6,2026-11-27 07:00
+2026-11-27,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,3,2026-11-27 07:00
+2026-11-27,gs-11254,GeoSphere,Altmuenster,438.0,8,2026-11-27 07:00
+2026-11-27,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,14,2026-11-27 07:00
+2026-11-27,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,16,2026-11-27 07:00
+2026-11-27,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,14,2026-11-27 07:00
+2026-11-27,gs-11279,GeoSphere,Kitzbuehel,772.0,8,2026-11-27 07:00
+2026-11-27,gs-11325,GeoSphere,Jenbach,529.0,9,2026-11-27 07:00
+2026-11-27,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,4,2026-11-27 07:00
+2026-11-27,gs-11330,GeoSphere,Mayrhofen,640.0,3,2026-11-27 07:00
+2026-11-27,gs-11339,GeoSphere,Hochfilzen,962.0,12,2026-11-27 07:00
+2026-11-27,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,40,2026-11-27 06:30
+2026-11-27,gs-11349,GeoSphere,Katschberg,1635.0,23,2026-11-27 07:00
+2026-11-27,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,14,2026-11-27 07:00
+2026-11-27,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,4,2026-11-27 07:00
+2026-11-27,gs-11361,GeoSphere,Bad Ischl,507.0,8,2026-11-27 07:00
+2026-11-27,gs-11363,GeoSphere,Stolzalpe,1291.0,17,2026-11-27 07:00
+2026-11-27,gs-11366,GeoSphere,Saalbach,975.0,13,2026-11-27 07:00
+2026-11-27,gs-11369,GeoSphere,Abtenau,709.0,8,2026-11-27 07:00
+2026-11-27,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,23,2026-11-27 07:00
+2026-11-27,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,20,2026-11-27 07:00
+2026-11-28,gs-11069,GeoSphere,Soell,697.0,4,2026-11-28 07:00
+2026-11-28,gs-11073,GeoSphere,Mittersill,783.0,4,2026-11-28 07:00
+2026-11-28,gs-11125,GeoSphere,Alpbach,929.0,8,2026-11-28 07:00
+2026-11-28,gs-11130,GeoSphere,Kufstein,490.0,4,2026-11-28 07:00
+2026-11-28,gs-11131,GeoSphere,Koessen,588.0,1,2026-11-28 07:00
+2026-11-28,gs-11136,GeoSphere,Krimml,1009.0,7,2026-11-28 07:00
+2026-11-28,gs-11140,GeoSphere,Lofer,622.0,3,2026-11-28 07:00
+2026-11-28,gs-11141,GeoSphere,Bischofshofen,550.0,6,2026-11-28 07:00
+2026-11-28,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,12,2026-11-28 07:00
+2026-11-28,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,5,2026-11-28 07:00
+2026-11-28,gs-11153,GeoSphere,Mondsee,481.0,3,2026-11-28 07:00
+2026-11-28,gs-11200,GeoSphere,Kals,1352.0,6,2026-11-28 07:00
+2026-11-28,gs-11206,GeoSphere,Doellach,1071.0,4,2026-11-28 07:00
+2026-11-28,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,3,2026-11-28 07:00
+2026-11-28,gs-11254,GeoSphere,Altmuenster,438.0,4,2026-11-28 07:00
+2026-11-28,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,12,2026-11-28 07:00
+2026-11-28,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,12,2026-11-28 07:00
+2026-11-28,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,14,2026-11-28 07:00
+2026-11-28,gs-11279,GeoSphere,Kitzbuehel,772.0,7,2026-11-28 07:00
+2026-11-28,gs-11325,GeoSphere,Jenbach,529.0,5,2026-11-28 07:00
+2026-11-28,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-11-28 07:00
+2026-11-28,gs-11330,GeoSphere,Mayrhofen,640.0,1,2026-11-28 07:00
+2026-11-28,gs-11339,GeoSphere,Hochfilzen,962.0,9,2026-11-28 07:00
+2026-11-28,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,39,2026-11-28 07:00
+2026-11-28,gs-11349,GeoSphere,Katschberg,1635.0,21,2026-11-28 07:00
+2026-11-28,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,12,2026-11-28 07:00
+2026-11-28,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,3,2026-11-28 07:00
+2026-11-28,gs-11361,GeoSphere,Bad Ischl,507.0,5,2026-11-28 07:00
+2026-11-28,gs-11363,GeoSphere,Stolzalpe,1291.0,11,2026-11-28 07:00
+2026-11-28,gs-11366,GeoSphere,Saalbach,975.0,11,2026-11-28 07:00
+2026-11-28,gs-11369,GeoSphere,Abtenau,709.0,6,2026-11-28 07:00
+2026-11-28,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,22,2026-11-28 07:00
+2026-11-28,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,19,2026-11-28 07:00
+2026-11-29,gs-11069,GeoSphere,Soell,697.0,3,2026-11-29 07:00
+2026-11-29,gs-11073,GeoSphere,Mittersill,783.0,4,2026-11-29 07:00
+2026-11-29,gs-11125,GeoSphere,Alpbach,929.0,7,2026-11-29 07:00
+2026-11-29,gs-11130,GeoSphere,Kufstein,490.0,4,2026-11-29 07:00
+2026-11-29,gs-11131,GeoSphere,Koessen,588.0,1,2026-11-29 07:00
+2026-11-29,gs-11136,GeoSphere,Krimml,1009.0,6,2026-11-29 07:00
+2026-11-29,gs-11140,GeoSphere,Lofer,622.0,2,2026-11-29 07:00
+2026-11-29,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-11-29 07:00
+2026-11-29,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-11-29 07:00
+2026-11-29,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,4,2026-11-29 07:00
+2026-11-29,gs-11153,GeoSphere,Mondsee,481.0,1,2026-11-29 07:00
+2026-11-29,gs-11200,GeoSphere,Kals,1352.0,6,2026-11-29 07:00
+2026-11-29,gs-11206,GeoSphere,Doellach,1071.0,3,2026-11-29 07:00
+2026-11-29,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,3,2026-11-29 07:00
+2026-11-29,gs-11254,GeoSphere,Altmuenster,438.0,2,2026-11-29 07:00
+2026-11-29,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,10,2026-11-29 07:00
+2026-11-29,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,10,2026-11-29 07:00
+2026-11-29,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,14,2026-11-29 07:00
+2026-11-29,gs-11279,GeoSphere,Kitzbuehel,772.0,6,2026-11-29 07:00
+2026-11-29,gs-11325,GeoSphere,Jenbach,529.0,5,2026-11-29 07:00
+2026-11-29,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-11-29 07:00
+2026-11-29,gs-11330,GeoSphere,Mayrhofen,640.0,1,2026-11-29 07:00
+2026-11-29,gs-11339,GeoSphere,Hochfilzen,962.0,8,2026-11-29 07:00
+2026-11-29,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-11-29 07:00
+2026-11-29,gs-11349,GeoSphere,Katschberg,1635.0,20,2026-11-29 07:00
+2026-11-29,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,11,2026-11-29 07:00
+2026-11-29,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-11-29 07:00
+2026-11-29,gs-11361,GeoSphere,Bad Ischl,507.0,3,2026-11-29 07:00
+2026-11-29,gs-11363,GeoSphere,Stolzalpe,1291.0,11,2026-11-29 07:00
+2026-11-29,gs-11366,GeoSphere,Saalbach,975.0,10,2026-11-29 07:00
+2026-11-29,gs-11369,GeoSphere,Abtenau,709.0,5,2026-11-29 07:00
+2026-11-29,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,21,2026-11-29 07:00
+2026-11-29,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,18,2026-11-29 07:00
+2026-11-30,gs-11069,GeoSphere,Soell,697.0,3,2026-11-30 07:00
+2026-11-30,gs-11073,GeoSphere,Mittersill,783.0,4,2026-11-30 07:00
+2026-11-30,gs-11125,GeoSphere,Alpbach,929.0,6,2026-11-30 07:00
+2026-11-30,gs-11130,GeoSphere,Kufstein,490.0,4,2026-11-30 07:00
+2026-11-30,gs-11131,GeoSphere,Koessen,588.0,1,2026-11-30 07:00
+2026-11-30,gs-11136,GeoSphere,Krimml,1009.0,6,2026-11-30 07:00
+2026-11-30,gs-11140,GeoSphere,Lofer,622.0,2,2026-11-30 07:00
+2026-11-30,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-11-30 07:00
+2026-11-30,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-11-30 07:00
+2026-11-30,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,4,2026-11-30 07:00
+2026-11-30,gs-11153,GeoSphere,Mondsee,481.0,1,2026-11-30 07:00
+2026-11-30,gs-11200,GeoSphere,Kals,1352.0,6,2026-11-30 07:00
+2026-11-30,gs-11206,GeoSphere,Doellach,1071.0,3,2026-11-30 07:00
+2026-11-30,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-11-30 07:00
+2026-11-30,gs-11254,GeoSphere,Altmuenster,438.0,1,2026-11-30 07:00
+2026-11-30,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,9,2026-11-30 07:00
+2026-11-30,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,9,2026-11-30 07:00
+2026-11-30,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-11-30 07:00
+2026-11-30,gs-11279,GeoSphere,Kitzbuehel,772.0,5,2026-11-30 07:00
+2026-11-30,gs-11325,GeoSphere,Jenbach,529.0,5,2026-11-30 07:00
+2026-11-30,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-11-30 07:00
+2026-11-30,gs-11330,GeoSphere,Mayrhofen,640.0,1,2026-11-30 07:00
+2026-11-30,gs-11339,GeoSphere,Hochfilzen,962.0,7,2026-11-30 07:00
+2026-11-30,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-11-30 07:00
+2026-11-30,gs-11349,GeoSphere,Katschberg,1635.0,20,2026-11-30 07:00
+2026-11-30,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,10,2026-11-30 07:00
+2026-11-30,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-11-30 07:00
+2026-11-30,gs-11361,GeoSphere,Bad Ischl,507.0,2,2026-11-30 07:00
+2026-11-30,gs-11363,GeoSphere,Stolzalpe,1291.0,10,2026-11-30 07:00
+2026-11-30,gs-11366,GeoSphere,Saalbach,975.0,4,2026-11-30 07:00
+2026-11-30,gs-11369,GeoSphere,Abtenau,709.0,5,2026-11-30 07:00
+2026-11-30,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,20,2026-11-30 07:00
+2026-11-30,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,17,2026-11-30 07:00
+2026-12-01,gs-11069,GeoSphere,Soell,697.0,0,2026-12-01 07:00
+2026-12-01,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-01 07:00
+2026-12-01,gs-11125,GeoSphere,Alpbach,929.0,6,2026-12-01 07:00
+2026-12-01,gs-11130,GeoSphere,Kufstein,490.0,2,2026-12-01 07:00
+2026-12-01,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-01 07:00
+2026-12-01,gs-11136,GeoSphere,Krimml,1009.0,5,2026-12-01 07:00
+2026-12-01,gs-11140,GeoSphere,Lofer,622.0,1,2026-12-01 07:00
+2026-12-01,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-12-01 07:00
+2026-12-01,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,10,2026-12-01 07:00
+2026-12-01,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,1,2026-12-01 07:00
+2026-12-01,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-01 07:00
+2026-12-01,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-01 07:00
+2026-12-01,gs-11206,GeoSphere,Doellach,1071.0,2,2026-12-01 07:00
+2026-12-01,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-01 07:00
+2026-12-01,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-01 07:00
+2026-12-01,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,9,2026-12-01 07:00
+2026-12-01,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,6,2026-12-01 07:00
+2026-12-01,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-01 07:00
+2026-12-01,gs-11279,GeoSphere,Kitzbuehel,772.0,3,2026-12-01 07:00
+2026-12-01,gs-11325,GeoSphere,Jenbach,529.0,4,2026-12-01 07:00
+2026-12-01,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-01 07:00
+2026-12-01,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-01 07:00
+2026-12-01,gs-11339,GeoSphere,Hochfilzen,962.0,7,2026-12-01 07:00
+2026-12-01,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-01 07:00
+2026-12-01,gs-11349,GeoSphere,Katschberg,1635.0,20,2026-12-01 07:00
+2026-12-01,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-01 07:00
+2026-12-01,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,1,2026-12-01 07:00
+2026-12-01,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-01 07:00
+2026-12-01,gs-11363,GeoSphere,Stolzalpe,1291.0,9,2026-12-01 07:00
+2026-12-01,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-01 07:00
+2026-12-01,gs-11369,GeoSphere,Abtenau,709.0,3,2026-12-01 07:00
+2026-12-01,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,22,2026-12-01 07:00
+2026-12-01,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-01 07:00
+2026-12-02,gs-11069,GeoSphere,Soell,697.0,0,2026-12-02 07:00
+2026-12-02,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-02 07:00
+2026-12-02,gs-11125,GeoSphere,Alpbach,929.0,2,2026-12-02 07:00
+2026-12-02,gs-11130,GeoSphere,Kufstein,490.0,0,2026-12-02 07:00
+2026-12-02,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-02 07:00
+2026-12-02,gs-11136,GeoSphere,Krimml,1009.0,4,2026-12-02 07:00
+2026-12-02,gs-11140,GeoSphere,Lofer,622.0,1,2026-12-02 07:00
+2026-12-02,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-12-02 07:00
+2026-12-02,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-02 07:00
+2026-12-02,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-02 07:00
+2026-12-02,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-02 07:00
+2026-12-02,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-02 07:00
+2026-12-02,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-02 07:00
+2026-12-02,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-02 07:00
+2026-12-02,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-02 07:00
+2026-12-02,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,9,2026-12-02 07:00
+2026-12-02,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,2,2026-12-02 07:00
+2026-12-02,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-02 07:00
+2026-12-02,gs-11279,GeoSphere,Kitzbuehel,772.0,2,2026-12-02 07:00
+2026-12-02,gs-11325,GeoSphere,Jenbach,529.0,2,2026-12-02 07:00
+2026-12-02,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-02 07:00
+2026-12-02,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-02 07:00
+2026-12-02,gs-11339,GeoSphere,Hochfilzen,962.0,7,2026-12-02 07:00
+2026-12-02,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-02 07:00
+2026-12-02,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-02 07:00
+2026-12-02,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-02 07:00
+2026-12-02,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,1,2026-12-02 07:00
+2026-12-02,gs-11361,GeoSphere,Bad Ischl,507.0,2,2026-12-02 07:00
+2026-12-02,gs-11363,GeoSphere,Stolzalpe,1291.0,9,2026-12-02 07:00
+2026-12-02,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-02 07:00
+2026-12-02,gs-11369,GeoSphere,Abtenau,709.0,3,2026-12-02 07:00
+2026-12-02,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,21,2026-12-02 07:00
+2026-12-02,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-02 07:00
+2026-12-03,gs-11069,GeoSphere,Soell,697.0,0,2026-12-03 07:00
+2026-12-03,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-03 07:00
+2026-12-03,gs-11125,GeoSphere,Alpbach,929.0,2,2026-12-03 07:00
+2026-12-03,gs-11130,GeoSphere,Kufstein,490.0,1,2026-12-03 07:00
+2026-12-03,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-03 07:00
+2026-12-03,gs-11136,GeoSphere,Krimml,1009.0,4,2026-12-03 07:00
+2026-12-03,gs-11140,GeoSphere,Lofer,622.0,1,2026-12-03 07:00
+2026-12-03,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-12-03 07:00
+2026-12-03,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-03 07:00
+2026-12-03,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-03 07:00
+2026-12-03,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-03 07:00
+2026-12-03,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-03 07:00
+2026-12-03,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-03 07:00
+2026-12-03,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-03 07:00
+2026-12-03,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-03 07:00
+2026-12-03,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-12-03 07:00
+2026-12-03,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,2,2026-12-03 07:00
+2026-12-03,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-03 07:00
+2026-12-03,gs-11279,GeoSphere,Kitzbuehel,772.0,2,2026-12-03 07:00
+2026-12-03,gs-11325,GeoSphere,Jenbach,529.0,1,2026-12-03 07:00
+2026-12-03,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-03 07:00
+2026-12-03,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-03 07:00
+2026-12-03,gs-11339,GeoSphere,Hochfilzen,962.0,6,2026-12-03 07:00
+2026-12-03,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-03 07:00
+2026-12-03,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-03 07:00
+2026-12-03,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-03 07:00
+2026-12-03,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-12-03 07:00
+2026-12-03,gs-11361,GeoSphere,Bad Ischl,507.0,2,2026-12-03 07:00
+2026-12-03,gs-11363,GeoSphere,Stolzalpe,1291.0,9,2026-12-03 07:00
+2026-12-03,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-03 07:00
+2026-12-03,gs-11369,GeoSphere,Abtenau,709.0,3,2026-12-03 07:00
+2026-12-03,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,21,2026-12-03 07:00
+2026-12-03,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-03 07:00
+2026-12-04,gs-11069,GeoSphere,Soell,697.0,0,2026-12-04 07:00
+2026-12-04,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-04 07:00
+2026-12-04,gs-11125,GeoSphere,Alpbach,929.0,2,2026-12-04 07:00
+2026-12-04,gs-11130,GeoSphere,Kufstein,490.0,1,2026-12-04 07:00
+2026-12-04,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-04 07:00
+2026-12-04,gs-11136,GeoSphere,Krimml,1009.0,4,2026-12-04 07:00
+2026-12-04,gs-11140,GeoSphere,Lofer,622.0,1,2026-12-04 07:00
+2026-12-04,gs-11141,GeoSphere,Bischofshofen,550.0,5,2026-12-04 07:00
+2026-12-04,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-04 07:00
+2026-12-04,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-04 07:00
+2026-12-04,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-04 07:00
+2026-12-04,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-04 07:00
+2026-12-04,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-04 07:00
+2026-12-04,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-04 07:00
+2026-12-04,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-04 07:00
+2026-12-04,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-12-04 07:00
+2026-12-04,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,3,2026-12-04 07:00
+2026-12-04,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-04 07:00
+2026-12-04,gs-11279,GeoSphere,Kitzbuehel,772.0,3,2026-12-04 07:00
+2026-12-04,gs-11325,GeoSphere,Jenbach,529.0,2,2026-12-04 07:00
+2026-12-04,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-04 07:00
+2026-12-04,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-04 07:00
+2026-12-04,gs-11339,GeoSphere,Hochfilzen,962.0,6,2026-12-04 07:00
+2026-12-04,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-04 07:00
+2026-12-04,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-04 07:00
+2026-12-04,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-04 07:00
+2026-12-04,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-12-04 07:00
+2026-12-04,gs-11361,GeoSphere,Bad Ischl,507.0,2,2026-12-04 07:00
+2026-12-04,gs-11363,GeoSphere,Stolzalpe,1291.0,9,2026-12-04 07:00
+2026-12-04,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-04 07:00
+2026-12-04,gs-11369,GeoSphere,Abtenau,709.0,3,2026-12-04 07:00
+2026-12-04,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,20,2026-12-04 07:00
+2026-12-04,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-04 07:00
+2026-12-05,gs-11069,GeoSphere,Soell,697.0,0,2026-12-05 06:50
+2026-12-05,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-05 06:50
+2026-12-05,gs-11125,GeoSphere,Alpbach,929.0,3,2026-12-05 07:00
+2026-12-05,gs-11130,GeoSphere,Kufstein,490.0,2,2026-12-05 07:00
+2026-12-05,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-05 07:00
+2026-12-05,gs-11136,GeoSphere,Krimml,1009.0,5,2026-12-05 07:00
+2026-12-05,gs-11140,GeoSphere,Lofer,622.0,2,2026-12-05 07:00
+2026-12-05,gs-11141,GeoSphere,Bischofshofen,550.0,6,2026-12-05 07:00
+2026-12-05,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-05 07:00
+2026-12-05,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-05 07:00
+2026-12-05,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-05 07:00
+2026-12-05,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-05 07:00
+2026-12-05,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-05 07:00
+2026-12-05,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-05 07:00
+2026-12-05,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-05 07:00
+2026-12-05,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-12-05 07:00
+2026-12-05,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,4,2026-12-05 07:00
+2026-12-05,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-05 07:00
+2026-12-05,gs-11279,GeoSphere,Kitzbuehel,772.0,3,2026-12-05 07:00
+2026-12-05,gs-11325,GeoSphere,Jenbach,529.0,2,2026-12-05 07:00
+2026-12-05,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-05 06:50
+2026-12-05,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-05 07:00
+2026-12-05,gs-11339,GeoSphere,Hochfilzen,962.0,6,2026-12-05 07:00
+2026-12-05,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-05 07:00
+2026-12-05,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-05 07:00
+2026-12-05,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-05 06:50
+2026-12-05,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-12-05 07:00
+2026-12-05,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-05 07:00
+2026-12-05,gs-11363,GeoSphere,Stolzalpe,1291.0,9,2026-12-05 07:00
+2026-12-05,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-05 07:00
+2026-12-05,gs-11369,GeoSphere,Abtenau,709.0,4,2026-12-05 07:00
+2026-12-05,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,20,2026-12-05 07:00
+2026-12-05,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-05 07:00
+2026-12-06,gs-11069,GeoSphere,Soell,697.0,0,2026-12-06 07:00
+2026-12-06,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-06 07:00
+2026-12-06,gs-11125,GeoSphere,Alpbach,929.0,3,2026-12-06 07:00
+2026-12-06,gs-11130,GeoSphere,Kufstein,490.0,0,2026-12-06 07:00
+2026-12-06,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-06 07:00
+2026-12-06,gs-11136,GeoSphere,Krimml,1009.0,7,2026-12-06 07:00
+2026-12-06,gs-11140,GeoSphere,Lofer,622.0,2,2026-12-06 07:00
+2026-12-06,gs-11141,GeoSphere,Bischofshofen,550.0,6,2026-12-06 07:00
+2026-12-06,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-06 07:00
+2026-12-06,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-06 07:00
+2026-12-06,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-06 07:00
+2026-12-06,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-06 07:00
+2026-12-06,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-06 07:00
+2026-12-06,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-06 07:00
+2026-12-06,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-06 07:00
+2026-12-06,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-12-06 07:00
+2026-12-06,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,4,2026-12-06 07:00
+2026-12-06,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-06 07:00
+2026-12-06,gs-11279,GeoSphere,Kitzbuehel,772.0,3,2026-12-06 07:00
+2026-12-06,gs-11325,GeoSphere,Jenbach,529.0,2,2026-12-06 07:00
+2026-12-06,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-06 07:00
+2026-12-06,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-06 07:00
+2026-12-06,gs-11339,GeoSphere,Hochfilzen,962.0,6,2026-12-06 07:00
+2026-12-06,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-06 07:00
+2026-12-06,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-06 07:00
+2026-12-06,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-06 07:00
+2026-12-06,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-12-06 07:00
+2026-12-06,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-06 07:00
+2026-12-06,gs-11363,GeoSphere,Stolzalpe,1291.0,10,2026-12-06 07:00
+2026-12-06,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-06 07:00
+2026-12-06,gs-11369,GeoSphere,Abtenau,709.0,4,2026-12-06 07:00
+2026-12-06,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,20,2026-12-06 07:00
+2026-12-06,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,16,2026-12-06 07:00
+2026-12-07,gs-11069,GeoSphere,Soell,697.0,1,2026-12-07 07:00
+2026-12-07,gs-11073,GeoSphere,Mittersill,783.0,3,2026-12-07 07:00
+2026-12-07,gs-11125,GeoSphere,Alpbach,929.0,3,2026-12-07 07:00
+2026-12-07,gs-11130,GeoSphere,Kufstein,490.0,0,2026-12-07 07:00
+2026-12-07,gs-11131,GeoSphere,Koessen,588.0,0,2026-12-07 07:00
+2026-12-07,gs-11136,GeoSphere,Krimml,1009.0,7,2026-12-07 07:00
+2026-12-07,gs-11140,GeoSphere,Lofer,622.0,2,2026-12-07 07:00
+2026-12-07,gs-11141,GeoSphere,Bischofshofen,550.0,6,2026-12-07 07:00
+2026-12-07,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-07 07:00
+2026-12-07,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-07 07:00
+2026-12-07,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-07 07:00
+2026-12-07,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-07 07:00
+2026-12-07,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-07 07:00
+2026-12-07,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,2,2026-12-07 07:00
+2026-12-07,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-07 07:00
+2026-12-07,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,8,2026-12-07 07:00
+2026-12-07,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,5,2026-12-07 07:00
+2026-12-07,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,18,2026-12-07 07:00
+2026-12-07,gs-11279,GeoSphere,Kitzbuehel,772.0,4,2026-12-07 07:00
+2026-12-07,gs-11325,GeoSphere,Jenbach,529.0,4,2026-12-07 07:00
+2026-12-07,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,0,2026-12-07 07:00
+2026-12-07,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-07 07:00
+2026-12-07,gs-11339,GeoSphere,Hochfilzen,962.0,6,2026-12-07 07:00
+2026-12-07,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,38,2026-12-07 07:00
+2026-12-07,gs-11349,GeoSphere,Katschberg,1635.0,19,2026-12-07 07:00
+2026-12-07,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-07 07:00
+2026-12-07,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,2,2026-12-07 07:00
+2026-12-07,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-07 07:00
+2026-12-07,gs-11363,GeoSphere,Stolzalpe,1291.0,10,2026-12-07 07:00
+2026-12-07,gs-11366,GeoSphere,Saalbach,975.0,4,2026-12-07 07:00
+2026-12-07,gs-11369,GeoSphere,Abtenau,709.0,4,2026-12-07 07:00
+2026-12-07,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,20,2026-12-07 07:00
+2026-12-07,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,15,2026-12-07 07:00
+2026-12-07,lwd-ABRA2,LWD Tirol,Alpbach Wiedersberger Horn,1834.0,28,2026-12-07 16:10
+2026-12-07,lwd-AKLE2,LWD Tirol,Kleiner Beil,1880.0,34,2026-12-07 16:30
+2026-12-07,lwd-Ackernalm,LWD Tirol,Ackernalm,1323.6,-1,2026-12-07 16:00
+2026-12-07,lwd-Arbeserkogel,LWD Tirol,Arbeserkogel,2020.0,9,2026-12-07 16:00
+2026-12-07,lwd-Brandberg Kolmhaus,LWD Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-07 16:00
+2026-12-07,lwd-Brandenberg,LWD Tirol,Brandenberg,920.0,0,2026-12-07 16:00
+2026-12-07,lwd-Brentenjoch,LWD Tirol,Brentenjoch,1166.0,11,2026-12-07 16:00
+2026-12-07,lwd-Durlaßboden,LWD Tirol,Durlaßboden,1415.0,0,2026-12-07 16:30
+2026-12-07,lwd-EERF2,LWD Tirol,Erfurter Hütte,1824.0,25,2026-12-07 16:30
+2026-12-07,lwd-FHOC2,LWD Tirol,Hochhörndl,1769.0,21,2026-12-07 16:30
+2026-12-07,lwd-FSON2,LWD Tirol,Sonntagsköpfl,2060.0,23,2026-12-07 16:30
+2026-12-07,lwd-Fieberbrunn-Reckmoos,LWD Tirol,Fieberbrunn-Reckmoos,1379.0,-1,2026-12-07 16:00
+2026-12-07,lwd-Gaudeamushütte,LWD Tirol,Gaudeamushütte,1265.0,0,2026-12-07 16:00
+2026-12-07,lwd-Ginzling,LWD Tirol,Ginzling,987.0,1,2026-12-07 16:00
+2026-12-07,lwd-Glatzbach,LWD Tirol,Glatzbach,2600.0,0,2026-12-07 13:30
+2026-12-07,lwd-Gschlössboden,LWD Tirol,Gschlössboden,1729.6,21,2026-12-07 15:00
+2026-12-07,lwd-Johannishütte,LWD Tirol,Johannishütte,2195.3,17,2026-12-07 16:15
+2026-12-07,lwd-KFIG2,LWD Tirol,Kals am Großglockner-Figol,1742.73,20,2026-12-07 16:30
+2026-12-07,lwd-KGRI2,LWD Tirol,Griesneralm LWD,1025.0,17,2026-12-07 16:30
+2026-12-07,lwd-KHOR2,LWD Tirol,Kitzbüheler Horn Schneestation,1710.0,24,2026-12-07 16:30
+2026-12-07,lwd-Kirchberg in Tirol,LWD Tirol,Kirchberg in Tirol,799.0,1,2026-12-07 16:00
+2026-12-07,lwd-Landeggalm,LWD Tirol,Landeggalm,1705.0,17,2026-12-07 15:00
+2026-12-07,lwd-Lanersbach,LWD Tirol,Lanersbach,1261.0,1,2026-12-07 16:00
+2026-12-07,lwd-Loassattel,LWD Tirol,Loassattel,1674.0,15,2026-12-07 16:00
+2026-12-07,lwd-MIOG2,LWD Tirol,Goldried Kessel,2081.0,26,2026-12-07 16:30
+2026-12-07,lwd-MIOH2,LWD Tirol,Hochgasser Schneestation,2850.0,35,2026-12-07 16:30
+2026-12-07,lwd-Norderbergalm,LWD Tirol,Norderbergalm,1405.0,13,2026-12-07 16:00
+2026-12-07,lwd-PESE2,LWD Tirol,Eselrücken,2450.0,27,2026-12-07 16:30
+2026-12-07,lwd-Penken,LWD Tirol,Penken,1785.0,1,2026-12-07 16:30
+2026-12-07,lwd-Plattkopf,LWD Tirol,Plattkopf,2220.0,37,2026-12-07 16:30
+2026-12-07,lwd-St Ulrich am Pillersee,LWD Tirol,St Ulrich am Pillersee,868.3,6,2026-12-07 16:00
+2026-12-07,lwd-Stillup,LWD Tirol,Stillup,1130.0,2,2026-12-07 16:30
+2026-12-07,lwd-TLAE2,LWD Tirol,Lämmerbichlalm,2020.0,39,2026-12-07 16:30
+2026-12-07,lwd-VDEF2,LWD Tirol,Defreggerhaus,2978.0,6,2026-12-07 07:20
+2026-12-07,lwd-Walchsee-Kaiserwinkl,LWD Tirol,Walchsee-Kaiserwinkl,656.0,1,2026-12-07 16:00
+2026-12-07,lwd-Wilde Krimml,LWD Tirol,Wilde Krimml,2123.6,16,2026-12-07 16:00
