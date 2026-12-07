@@ -6,20 +6,8 @@ jobs:
     steps:
       - run: |
           set +e
-          curl -sL -m 30 https://lawis.at/ -o /tmp/home.html
-          echo "== api strings in html"; grep -oE 'lawis_api[^"'"'"' <>]{0,120}' /tmp/home.html | sort -u | head -40
-          for js in $(grep -oE '(src|href)="[^"]+\.js[^"]*"' /tmp/home.html | sed -E 's/.*="([^"]+)"/\1/' | head -15); do
-            case "$js" in http*) u="$js";; /*) u="https://lawis.at$js";; *) u="https://lawis.at/$js";; esac
-            curl -sL -m 30 "$u" -o /tmp/s.js; echo "== $u $(wc -c </tmp/s.js)"
-            grep -oE '.{0,60}(lawis_api|station/)[^"'"'"' ]{0,100}' /tmp/s.js | sort -u | head -30
-          done
-          curl -s -m 30 https://lawis.at/lawis_api/v2_3/station/ -o /tmp/st.json
-          python3 - <<'PY'
-          import json;d=json.load(open('/tmp/st.json'))
-          print(len(d)); print(d[0].keys())
-          sel=[s for s in d if 47.0<s['latitude']<47.95 and 12.4<s['longitude']<14.3]
-          for s in sel: print(s['station_id'],s['region_id'],s['ort'],s['elevation'],s['latitude'],s['longitude'])
-          PY
-          for p in "1504" "1504/" "1504/data" "1504?details=1" "data/1504" "1504/measurements"; do
-            echo "== station/$p"; curl -s -m 30 -o /tmp/x -w "HTTP %{http_code} %{content_type} %{size_download}\n" "https://lawis.at/lawis_api/v2_3/station/$p"; head -c 700 /tmp/x; echo
-          done
+          for id in 1504 1542 186 1262; do echo "== $id"; curl -s -m 30 "https://lawis.at/lawis_api/v2_3/station/$id" | python3 -c "import json,sys;d=json.load(sys.stdin);d.pop('charts',None);print(json.dumps(d,ensure_ascii=False)[:2500])"; done
+          curl -s -m 30 "https://lawis.at/lawis_api/v2_3/station/1542" | python3 -c "import json,sys;print(json.dumps(json.load(sys.stdin).get('charts'))[:800])"
+          for q in "1542?startDate=2026-12-05&endDate=2026-12-07" "1542/2026-12-06" "1542/data?from=2026-12-05" "1542/csv" ; do echo "== $q"; curl -s -m 30 -o /tmp/x -w "HTTP %{http_code} %{size_download}\n" "https://lawis.at/lawis_api/v2_3/station/$q"; head -c 300 /tmp/x; echo; done
+          curl -sL -m 30 https://lawis.at/ -o /tmp/h; grep -oE '[a-zA-Z0-9_./-]*\.js' /tmp/h | sort -u | head
+          for js in $(grep -oE '[a-zA-Z0-9_./-]*\.js' /tmp/h | sort -u | head -8); do u="https://lawis.at/${js#/}"; curl -sL -m 30 "$u" -o /tmp/s; echo "== $u $(wc -c </tmp/s)"; grep -oE '.{0,80}(station|weather|data)[^"]{0,80}(json|csv|api)[^"]{0,60}' /tmp/s | head -15; done
