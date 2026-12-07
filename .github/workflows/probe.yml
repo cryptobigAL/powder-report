@@ -6,11 +6,12 @@ jobs:
     steps:
       - run: |
           set +e
-          g(){ echo "=== $1"; curl -sL -m 30 -A "Mozilla/5.0" -o /tmp/p -w "HTTP %{http_code} %{content_type} %{size_download}\n" "$1"; grep -oiE '(href|src|url|fetch\()["'"'"' =(]*[^"'"'"' )>]*(station|wetter|messw|json|csv|data|api|schnee)[^"'"'"' )>]*' /tmp/p | sort -u | head -${2:-30}; }
-          g https://lawine.salzburg.at/ 60
-          g https://lawine.salzburg.at/wetterstationen
-          g https://www.salzburg.gv.at/lawine/
-          g https://www.bogner-lehner.eu/content/stationen/
-          g https://www.lawine-steiermark.at/ 40
-          g https://www.lawine-steiermark.at/wetterstationen
-          g https://www.salzburg.gv.at/wasser/hydro/ 40
+          s(){ echo "=== $1"; curl -sL -m 30 -A "Mozilla/5.0" -o /tmp/p -w "HTTP %{http_code} %{content_type} %{size_download}\n" "$1"; head -c ${2:-900} /tmp/p | tr '\n' ' '; echo; }
+          s https://www.bogner-lehner.eu/content/stationen/weatherStationOoe.xml 2500
+          s https://www.salzburg.gv.at/lawine/Station.js 1500
+          s https://lawine.salzburg.at/daten/stationsdaten 200
+          grep -oiE '(href|src|data-[a-z-]+)="[^"]*"' /tmp/p | grep -viE 'css|png|svg|ico|font' | sort -u | head -40
+          s https://at-06.lawinen-warnung.eu/weather/stations 300
+          grep -oiE '(src|href)="[^"]*"' /tmp/p | head -20
+          for u in https://static.lawinen-warnung.eu/weather_stations/stations.geojson https://at-06.lawinen-warnung.eu/weather_stations/stations.geojson https://static.avalanche.report/weather_stations/stations_at-06.geojson; do s $u 300; done
+          for js in $(grep -oE 'src="[^"]+\.js"' /tmp/p | sed -E 's/src="([^"]+)"/\1/' | head -5); do case $js in http*) u=$js;; *) u="https://at-06.lawinen-warnung.eu/${js#/}";; esac; curl -sL -m 30 $u -o /tmp/j; echo "== $u"; grep -oE '"[^"]*(geojson|weather_stations|stations)[^"]*"' /tmp/j | sort -u | head -15; done
