@@ -1,0 +1,13 @@
+name: Probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          echo "=== ein"; curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/weatherStation.ein -o /tmp/e -w "HTTP %{http_code} %{content_type} %{size_download}\n"; head -c 1500 /tmp/e; echo
+          curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/ | head -c 1700; echo
+          curl -sL -m 30 https://at-06.lawinen-warnung.eu/weather/stations -o /tmp/h
+          for js in $(grep -oE '/assets/[^"]+\.js' /tmp/h | sort -u); do curl -sL -m 30 "https://at-06.lawinen-warnung.eu$js" -o /tmp/j; echo "== $js $(wc -c </tmp/j)"; grep -oE '"https?://[^"]*"' /tmp/j | grep -iE 'station|weather|static|api|geojson|json' | sort -u | head -30; grep -oE '.{0,80}stations\.geojson.{0,80}' /tmp/j | head -5; done
+          echo "=== config"; for u in https://at-06.lawinen-warnung.eu/config.json https://at-06.lawinen-warnung.eu/assets/config.json; do curl -sL -m 20 "$u" | head -c 800; echo; done
