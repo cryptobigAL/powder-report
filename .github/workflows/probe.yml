@@ -1,0 +1,21 @@
+name: Probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            "https://lawis.at/lawis_api/public/station/" \
+            "https://lawis.at/lawis_api/v2_2/station/" \
+            "https://lawis.at/lawis_api/v2_3/station/" \
+            "https://www.lawis.at/lawis_api/public/station/" \
+            "https://lawis.at/" \
+            "https://lawine.salzburg.at/" \
+            "https://salzburg.avalanche-warnings.eu/" \
+            "https://oberoesterreich.avalanche-warnings.eu/" \
+            "https://www.lawine-steiermark.at/" ; do
+            echo "=== $u"; curl -sL -m 25 -A "Mozilla/5.0" -o /tmp/p -w "HTTP %{http_code} %{content_type} %{size_download}\n" "$u"
+            head -c 600 /tmp/p | tr '\n' ' '; echo
+            grep -oiE '(https?:)?//[a-z0-9./_-]*(api|json|station|wetter|messwert)[a-z0-9./?=_&-]*' /tmp/p | sort -u | head -25
+          done
