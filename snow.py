@@ -2,7 +2,7 @@
 """Powder Tracker: holt offizielle Schneehöhen-Messwerte (GeoSphere Austria TAWES,
 Lawinenwarndienst Tirol/Euregio), führt einen Verlauf und baut einen Tagesreport.
 Nur Standardbibliothek. Läuft per GitHub Actions täglich."""
-import csv, json, math, os, sys, time, urllib.request, urllib.parse
+import csv, json, math, os, re, sys, time, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -12,10 +12,12 @@ DATA = os.path.join(ROOT, "data")
 DOCS = os.path.join(ROOT, "docs")
 BBOX = dict(lat_min=46.95, lat_max=47.95, lon_min=11.70, lon_max=14.30)
 GS = "https://dataset.api.hub.geosphere.at/v1/station"
-LWD_URLS = [
-    "https://static.avalanche.report/weather_stations/stations.geojson",
-    "https://api.avalanche.report/weather/stations.geojson",
+LWD_GEOJSON = [  # (url, quelle, link)
+    ("https://static.avalanche.report/weather_stations/stations.geojson", "LWD Tirol", "https://lawinen.report/weather/stations"),
+    ("https://static.lawinen-warnung.eu/weather_stations/stations.geojson", "LWD Steiermark", "https://www.lawine-steiermark.at"),
 ]
+SBG_JS = "https://www.salzburg.gv.at/lawine/Station.js"
+OOE_XML = "https://www.bogner-lehner.eu/content/stationen/weatherStationOoe.xml"
 NOW = datetime.now(timezone.utc)
 LOG = []
 
@@ -26,17 +28,21 @@ def log(*a):
     print(msg, flush=True)
 
 
-def get_json(url, tries=3):
+def get_text(url, tries=3):
     last = None
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "powder-tracker/1.0 (private snow log)"})
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.loads(r.read().decode("utf-8"))
+                return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa
             last = e
             time.sleep(3 * (i + 1))
     raise RuntimeError(f"GET failed {url[:140]}: {last}")
+
+
+def get_json(url):
+    return json.loads(get_text(url))
 
 
 def km(lat1, lon1, lat2, lon2):
@@ -123,41 +129,96 @@ def geosphere():
     return out
 
 
-# ---------------------------------------------------------------- LWD Tirol / Euregio
-def lwd():
+# ---------------------------------------------------------------- Lawinenwarndienste
+def lwd_entry(src, link, sid, name, lat, lon, alt, v, t):
+    hs = num(v.get("HS"))
+    if hs is None or not in_bbox(lat, lon):
+        return None
+    return dict(source=src, id=str(sid), name=str(name), alt=alt, lat=lat, lon=lon, hs=max(0.0, hs),
+                hsd24=num(v.get("HSD24")), hsd48=num(v.get("HSD48")), hsd72=num(v.get("HSD72")),
+                time=t, link=link)
+
+
+def lwd_geojson():
     out = {}
-    d = None
-    for u in LWD_URLS:
+    for url, src, link in LWD_GEOJSON:
         try:
-            d = get_json(u)
-            log("LWD Quelle OK:", u)
-            break
+            d = get_json(url)
         except Exception as e:  # noqa
-            log("LWD Quelle Fehler:", e)
-    if not d:
-        return out
-    feats = d.get("features", [])
-    if feats:
-        log("LWD Felder Beispiel:", sorted(feats[0].get("properties", {}).keys())[:40])
-    for f in feats:
-        pr = f.get("properties", {})
-        g = (f.get("geometry") or {}).get("coordinates") or []
-        if len(g) < 2:
+            log(src, "Fehler:", e)
             continue
-        lon, lat = float(g[0]), float(g[1])
-        if not in_bbox(lat, lon):
-            continue
-        hs = num(pr.get("HS"))
-        if hs is None:
-            continue
-        alt = num(g[2]) if len(g) > 2 else num(pr.get("altitude") or pr.get("elevation"))
-        sid = str(pr.get("LWD-Nummer") or pr.get("id") or pr.get("name"))
-        out["lwd-" + sid] = dict(source="LWD Tirol", id=sid, name=str(pr.get("name", sid)), alt=alt, lat=lat, lon=lon,
-                                 hs=hs, hsd24=num(pr.get("HSD24")), hsd48=num(pr.get("HSD48")), hsd72=num(pr.get("HSD72")),
-                                 time=parse_ts(pr.get("date")), operator=pr.get("operator", ""),
-                                 link="https://lawinen.report/weather/stations")
-    log("LWD Stationen mit Schneehöhe im Gebiet:", len(out))
+        n = 0
+        for f in d.get("features", []):
+            pr = f.get("properties", {})
+            g = (f.get("geometry") or {}).get("coordinates") or []
+            if len(g) < 2:
+                continue
+            alt = num(g[2]) if len(g) > 2 else None
+            sid = pr.get("LWD-Nummer") or f.get("id") or pr.get("name")
+            e = lwd_entry(src, link, sid, pr.get("name", sid), float(g[1]), float(g[0]), alt, pr, parse_ts(pr.get("date")))
+            if e:
+                out[f"{src}-{sid}"] = e
+                n += 1
+        log(src, "Stationen mit Schneehöhe im Gebiet:", n)
     return out
+
+
+def lwd_salzburg():
+    out = {}
+    txt = get_text(SBG_JS)
+    body = txt[txt.index("{"): txt.rindex("}") + 1]
+    d = json.loads(body)
+    for region, lst in d.items():
+        for st in lst:
+            v = (st.get("measuredData") or {}).get("values") or {}
+            end = (st.get("measuredData") or {}).get("hsEnd")
+            t = datetime.fromtimestamp(end / 1000, timezone.utc) if end else None
+            name = re.sub(r"\s*\(\d+ ?m\)\s*$", "", str(st.get("title") or st.get("name")))
+            e = lwd_entry("LWD Salzburg", "https://www.salzburg.gv.at/lawine/#/table", st.get("id"), name,
+                          float(st["latitude"]), float(st["longitude"]), num(st.get("altitude")), v, t)
+            if e:
+                out[f"sbg-{st.get('id')}"] = e
+    log("LWD Salzburg Stationen mit Schneehöhe:", len(out))
+    return out
+
+
+def lwd_ooe():
+    """LWD OÖ (CAAML-XML). Nimmt nur Stationen mit aktueller Schneehöhe."""
+    out = {}
+    txt = get_text(OOE_XML)
+    sites = re.findall(r"<Site>(.*?)</Site>", txt, re.S)
+    hs_tags = 0
+    for site in sites:
+        name = re.search(r"<ObsPoint><name>(.*?)</name>", site)
+        pos = re.search(r"<gml:pos>([\d.]+) ([\d.]+)</gml:pos>", site)
+        elev = re.search(r"<position>([\d.]+)</position>", site)
+        when = re.search(r"<dateTimeReport>(.*?)</dateTimeReport>", site)
+        hs = re.search(r"<(?:\w+:)?(?:hS|HS|snowHeight|HeightSnow)[^>]*>\s*([\d.]+)", site)
+        if not (name and pos and hs):
+            continue
+        hs_tags += 1
+        lat, lon = float(pos.group(1)), float(pos.group(2))
+        e = lwd_entry("LWD OÖ", "https://www.land-oberoesterreich.gv.at/lawinenwarndienst.htm", name.group(1), name.group(1),
+                      lat, lon, num(elev.group(1)) if elev else None, {"HS": hs.group(1)}, parse_ts(when.group(1) if when else None))
+        if e:
+            out["ooe-" + name.group(1)] = e
+    log("LWD OÖ:", len(sites), "Stationen im XML,", hs_tags, "mit Schneehöhe")
+    if sites and not hs_tags:
+        log("LWD OÖ Tags:", sorted(set(re.findall(r"<([\w:]+)[ >]", txt)))[:80])
+    return out
+
+
+def dedupe(stations):
+    """Gleiche Station aus mehreren Quellen nur einmal: LWD vor GeoSphere."""
+    prio = {"LWD Salzburg": 0, "LWD Tirol": 1, "LWD Steiermark": 2, "LWD OÖ": 3, "GeoSphere": 4}
+    keep = {}
+    for k, s in sorted(stations.items(), key=lambda kv: prio.get(kv[1]["source"], 9)):
+        dup = any(km(s["lat"], s["lon"], o["lat"], o["lon"]) < 0.4 and abs((s["alt"] or 0) - (o["alt"] or 0)) < 60
+                  for o in keep.values())
+        if not dup:
+            keep[k] = s
+    log("Stationen nach Abgleich:", len(keep), "von", len(stations))
+    return keep
 
 
 # ---------------------------------------------------------------- Verlauf
@@ -310,7 +371,7 @@ if __name__ == "__main__":
     with open(os.path.join(ROOT, "skigebiete.json"), encoding="utf-8") as fh:
         AREAS = json.load(fh)
     stations = {}
-    for fn in (geosphere, lwd):
+    for fn in (lwd_salzburg, lwd_geojson, lwd_ooe, geosphere):
         try:
             stations.update(fn())
         except Exception as e:  # noqa
@@ -318,6 +379,7 @@ if __name__ == "__main__":
     if not stations:
         log("Keine Stationsdaten erhalten – Abbruch ohne Überschreiben.")
         sys.exit(1)
+    stations = dedupe(stations)
     ROWS = update_daily(load_daily(), stations)
     save_daily(ROWS)
     write_outputs(build(AREAS, stations, ROWS), stations)
