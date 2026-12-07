@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-07 16:53",
+ "generated": "2026-12-07 19:11",
  "areas": [
   {
    "area": {
-    "id": "lofer",
-    "name": "Lofer Almenwelt",
-    "region": "Salzburg",
-    "lat": 47.6,
-    "lon": 12.65,
-    "top": 1750
+    "id": "hintertux",
+    "name": "Hintertuxer Gletscher",
+    "region": "Tirol West",
+    "lat": 47.07,
+    "lon": 11.67,
+    "top": 3250
    },
    "main": {
-    "key": "sbg-110843",
-    "name": "Vorderhorn",
-    "alt": 1895.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 6.8,
-    "hs": 11,
-    "d24": 1,
-    "d48": 1,
-    "d72": 3,
+    "key": "LWD Tirol-TWAN2",
+    "name": "Wandspitze Schneestation",
+    "alt": 2490.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 5.8,
+    "hs": 20,
+    "d24": 2,
+    "d48": 6,
+    "d72": 2,
     "new7": 0,
     "hist": [
      [
@@ -77,24 +77,24 @@
      ],
      [
       "2026-12-07",
-      11
+      20
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
     {
-     "key": "sbg-110843",
-     "name": "Vorderhorn",
-     "alt": 1895.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 6.8,
-     "hs": 11,
-     "d24": 1,
-     "d48": 1,
-     "d72": 3,
+     "key": "LWD Tirol-TWAN2",
+     "name": "Wandspitze Schneestation",
+     "alt": 2490.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.8,
+     "hs": 20,
+     "d24": 2,
+     "d48": 6,
+     "d72": 2,
      "new7": 0,
      "hist": [
       [
@@ -151,20 +151,20 @@
       ],
       [
        "2026-12-07",
-       11
+       20
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
-     "key": "sbg-106859",
-     "name": "Loferer Alm (1590m) – Schönbühel (GeoSphere Austria)",
-     "alt": 1590.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 0.6,
-     "hs": 18,
+     "key": "LWD Tirol-TTUX2",
+     "name": "Tuxerjoch Schneestation",
+     "alt": 2380.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 3.1,
+     "hs": 26,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -224,107 +224,107 @@
       ],
       [
        "2026-12-07",
-       18
+       26
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
-     "key": "gs-11140",
-     "name": "Lofer",
-     "alt": 622.0,
+     "key": "gs-11250",
+     "name": "Hintertux/Zillertal",
+     "alt": 1505.0,
      "source": "GeoSphere",
      "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
-     "dist": 3.8,
-     "hs": 2,
+     "dist": 4.1,
+     "hs": 14,
      "d24": 0,
      "d48": 0,
-     "d72": 1,
-     "new7": 1,
+     "d72": 0,
+     "new7": 2,
      "hist": [
       [
        "2026-11-24",
-       0
+       2
       ],
       [
        "2026-11-25",
-       0
+       2
       ],
       [
        "2026-11-26",
-       0
+       6
       ],
       [
        "2026-11-27",
-       5
+       17
       ],
       [
        "2026-11-28",
-       3
+       15
       ],
       [
        "2026-11-29",
-       2
+       13
       ],
       [
        "2026-11-30",
-       2
+       13
       ],
       [
        "2026-12-01",
-       1
+       15
       ],
       [
        "2026-12-02",
-       1
+       14
       ],
       [
        "2026-12-03",
-       1
+       14
       ],
       [
        "2026-12-04",
-       1
+       14
       ],
       [
        "2026-12-05",
-       2
+       14
       ],
       [
        "2026-12-06",
-       2
+       14
       ],
       [
        "2026-12-07",
-       2
+       14
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
   },
   {
    "area": {
-    "id": "zwoelferhorn",
-    "name": "Zwölferhorn / St. Gilgen",
-    "region": "Salzkammergut",
-    "lat": 47.743,
-    "lon": 13.354,
-    "top": 1522
+    "id": "obergurgl",
+    "name": "Obergurgl-Hochgurgl",
+    "region": "Tirol West",
+    "lat": 46.86,
+    "lon": 11.03,
+    "top": 3080
    },
    "main": {
-    "key": "sbg-108417",
-    "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
-    "alt": 1485.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 0.0,
-    "hs": 19,
+    "key": "LWD Tirol-SFES2",
+    "name": "Rosskar",
+    "alt": 2680.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 1.1,
+    "hs": 40,
     "d24": 1,
-    "d48": 2,
-    "d72": 2,
+    "d48": 0,
+    "d72": 1,
     "new7": 0,
     "hist": [
      [
@@ -381,24 +381,24 @@
      ],
      [
       "2026-12-07",
-      19
+      40
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
     {
-     "key": "sbg-108417",
-     "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
-     "alt": 1485.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 0.0,
-     "hs": 19,
+     "key": "LWD Tirol-SFES2",
+     "name": "Rosskar",
+     "alt": 2680.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 1.1,
+     "hs": 40,
      "d24": 1,
-     "d48": 2,
-     "d72": 2,
+     "d48": 0,
+     "d72": 1,
      "new7": 0,
      "hist": [
       [
@@ -455,19 +455,396 @@
       ],
       [
        "2026-12-07",
-       19
+       40
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
-     "key": "sbg-110737",
-     "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
-     "alt": 1039.0,
+     "key": "LWD Tirol-SHEK2",
+     "name": "Äußeres Hochebenkar",
+     "alt": 2565.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 3.1,
+     "hs": 18,
+     "d24": 0,
+     "d48": -1,
+     "d72": -2,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 17:30",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SSON2",
+     "name": "Sonnbergalm",
+     "alt": 2529.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.2,
+     "hs": 43,
+     "d24": 0,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       43
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "schmitten",
+    "name": "Schmitten / Zell am See",
+    "region": "Salzburg",
+    "lat": 47.33,
+    "lon": 12.74,
+    "top": 2000
+   },
+   "main": {
+    "key": "sbg-107049",
+    "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
+    "alt": 1870.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 0.8,
+    "hs": 25,
+    "d24": 1,
+    "d48": 1,
+    "d72": 1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      25
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-107049",
+     "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
+     "alt": 1870.0,
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 10.0,
+     "dist": 0.8,
+     "hs": 25,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       25
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-615416",
+     "name": "Gadenstätt  Schneestation (1708m) – Gadenstätt Windstation",
+     "alt": 1708.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 6.0,
+     "hs": 26,
+     "d24": 7,
+     "d48": 7,
+     "d72": 11,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       26
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-109621",
+     "name": "Saalbach (GeoSphere Austria)",
+     "alt": 975.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 9.4,
      "hs": 4,
      "d24": 0,
      "d48": 0,
@@ -531,17 +908,552 @@
        4
       ]
      ],
-     "time": "07.12. 16:10",
+     "time": "07.12. 18:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "badgastein",
+    "name": "Bad Gastein / Bad Hofgastein",
+    "region": "Salzburg",
+    "lat": 47.12,
+    "lon": 13.11,
+    "top": 2690
+   },
+   "main": {
+    "key": "sbg-109715",
+    "name": "Bockhartsee (2243m) – Kreuzkogel Windstation",
+    "alt": 2243.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 7.0,
+    "hs": 6,
+    "d24": 1,
+    "d48": 1,
+    "d72": 1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      6
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-109715",
+     "name": "Bockhartsee (2243m) – Kreuzkogel Windstation",
+     "alt": 2243.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 7.0,
+     "hs": 6,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       6
+      ]
+     ],
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
-     "key": "gs-11153",
-     "name": "Mondsee",
-     "alt": 481.0,
-     "source": "GeoSphere",
-     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
-     "dist": 12.0,
-     "hs": 0,
+     "key": "sbg-110767",
+     "name": "Sonnenalm (2178m) – Kreuzkogel Windstation",
+     "alt": 2178.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 7.3,
+     "hs": 18,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-109816",
+     "name": "Feuersang Messfeld3 (1857m) – Feuersang Wind",
+     "alt": 1857.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 4.5,
+     "hs": 4,
+     "d24": 0,
+     "d48": 0,
+     "d72": 3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       4
+      ]
+     ],
+     "time": "07.12. 18:40",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "sportgastein",
+    "name": "Sportgastein",
+    "region": "Salzburg",
+    "lat": 47.075,
+    "lon": 13.06,
+    "top": 2686
+   },
+   "main": {
+    "key": "sbg-109715",
+    "name": "Bockhartsee (2243m) – Kreuzkogel Windstation",
+    "alt": 2243.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 0.7,
+    "hs": 6,
+    "d24": 1,
+    "d48": 1,
+    "d72": 1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      6
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-109715",
+     "name": "Bockhartsee (2243m) – Kreuzkogel Windstation",
+     "alt": 2243.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 0.7,
+     "hs": 6,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       6
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-110767",
+     "name": "Sonnenalm (2178m) – Kreuzkogel Windstation",
+     "alt": 2178.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 2.3,
+     "hs": 18,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-1704339",
+     "name": "Bockhartsee_S-AG (1878,7m)",
+     "alt": 1878.7,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 0.2,
+     "hs": 17,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -549,62 +1461,62 @@
      "hist": [
       [
        "2026-11-24",
-       0
+       null
       ],
       [
        "2026-11-25",
-       0
+       null
       ],
       [
        "2026-11-26",
-       0
+       null
       ],
       [
        "2026-11-27",
-       6
+       null
       ],
       [
        "2026-11-28",
-       3
+       null
       ],
       [
        "2026-11-29",
-       1
+       null
       ],
       [
        "2026-11-30",
-       1
+       null
       ],
       [
        "2026-12-01",
-       0
+       null
       ],
       [
        "2026-12-02",
-       0
+       null
       ],
       [
        "2026-12-03",
-       0
+       null
       ],
       [
        "2026-12-04",
-       0
+       null
       ],
       [
        "2026-12-05",
-       0
+       null
       ],
       [
        "2026-12-06",
-       0
+       null
       ],
       [
        "2026-12-07",
-       0
+       17
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 18:30",
      "stale": false
     }
    ]
@@ -688,7 +1600,7 @@
       0
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:50",
     "stale": false
    },
    "stations": [
@@ -762,7 +1674,7 @@
        0
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -772,7 +1684,7 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 13.8,
-     "hs": 11,
+     "hs": 13,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -832,10 +1744,10 @@
       ],
       [
        "2026-12-07",
-       11
+       13
       ]
      ],
-     "time": "07.12. 16:10",
+     "time": "07.12. 18:40",
      "stale": false
     },
     {
@@ -845,10 +1757,10 @@
      "source": "GeoSphere",
      "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
      "dist": 11.4,
-     "hs": 7,
-     "d24": 1,
-     "d48": 1,
-     "d72": 1,
+     "hs": 6,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
      "new7": 1,
      "hist": [
       [
@@ -908,7 +1820,311 @@
        6
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "nordkette",
+    "name": "Nordkette Innsbruck",
+    "region": "Tirol West",
+    "lat": 47.31,
+    "lon": 11.38,
+    "top": 2256
+   },
+   "main": {
+    "key": "LWD Tirol-ISEE2",
+    "name": "Seegrube",
+    "alt": 1921.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 0.4,
+    "hs": 31,
+    "d24": 1,
+    "d48": 0,
+    "d72": -1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      31
+     ]
+    ],
+    "time": "07.12. 18:40",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-ISEE2",
+     "name": "Seegrube",
+     "alt": 1921.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.4,
+     "hs": 31,
+     "d24": 1,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       31
+      ]
+     ],
+     "time": "07.12. 18:40",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-ZIRL2",
+     "name": "Magdeburger Hütte",
+     "alt": 1646.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 6.8,
+     "hs": 21,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       21
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "gs-11123",
+     "name": "Rinn",
+     "alt": 924.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 11.5,
+     "hs": 10,
+     "d24": 1,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       2
+      ],
+      [
+       "2026-11-27",
+       17
+      ],
+      [
+       "2026-11-28",
+       14
+      ],
+      [
+       "2026-11-29",
+       13
+      ],
+      [
+       "2026-11-30",
+       11
+      ],
+      [
+       "2026-12-01",
+       11
+      ],
+      [
+       "2026-12-02",
+       9
+      ],
+      [
+       "2026-12-03",
+       9
+      ],
+      [
+       "2026-12-04",
+       9
+      ],
+      [
+       "2026-12-05",
+       9
+      ],
+      [
+       "2026-12-06",
+       9
+      ],
+      [
+       "2026-12-07",
+       9
+      ]
+     ],
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -931,7 +2147,7 @@
     "dist": 2.5,
     "hs": 74,
     "d24": 0,
-    "d48": 2,
+    "d48": 1,
     "d72": 2,
     "new7": 0,
     "hist": [
@@ -992,7 +2208,7 @@
       74
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:50",
     "stale": false
    },
    "stations": [
@@ -1005,7 +2221,7 @@
      "dist": 2.5,
      "hs": 74,
      "d24": 0,
-     "d48": 2,
+     "d48": 1,
      "d72": 2,
      "new7": 0,
      "hist": [
@@ -1066,7 +2282,7 @@
        74
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -1139,7 +2355,7 @@
        14
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -1152,7 +2368,7 @@
      "hs": 23,
      "d24": 0,
      "d48": 0,
-     "d72": 2,
+     "d72": 1,
      "new7": 0,
      "hist": [
       [
@@ -1212,30 +2428,30 @@
        23
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     }
    ]
   },
   {
    "area": {
-    "id": "gastein",
-    "name": "Gastein / Großarl",
-    "region": "Salzburg",
-    "lat": 47.13,
-    "lon": 13.13,
-    "top": 2690
+    "id": "zwoelferhorn",
+    "name": "Zwölferhorn / St. Gilgen",
+    "region": "Salzkammergut",
+    "lat": 47.743,
+    "lon": 13.354,
+    "top": 1522
    },
    "main": {
-    "key": "sbg-106387",
-    "name": "Feuersang Messfeld2 (2113m) – Feuersang Wind",
-    "alt": 2113.0,
+    "key": "sbg-108417",
+    "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
+    "alt": 1485.0,
     "source": "LWD Salzburg",
     "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 5.2,
-    "hs": 16,
+    "dist": 0.0,
+    "hs": 18,
     "d24": 0,
-    "d48": 0,
+    "d48": 1,
     "d72": 2,
     "new7": 0,
     "hist": [
@@ -1293,1009 +2509,24 @@
      ],
      [
       "2026-12-07",
-      16
+      18
      ]
     ],
-    "time": "07.12. 16:00",
+    "time": "07.12. 18:50",
     "stale": false
    },
    "stations": [
     {
-     "key": "sbg-106387",
-     "name": "Feuersang Messfeld2 (2113m) – Feuersang Wind",
-     "alt": 2113.0,
+     "key": "sbg-108417",
+     "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
+     "alt": 1485.0,
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 5.2,
-     "hs": 16,
-     "d24": 0,
-     "d48": 0,
-     "d72": 2,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       16
-      ]
-     ],
-     "time": "07.12. 16:00",
-     "stale": false
-    },
-    {
-     "key": "sbg-109786",
-     "name": "Feuersang Hauptmessfeld (2033m) – Feuersang Wind",
-     "alt": 2033.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 5.1,
-     "hs": 15,
-     "d24": 0,
-     "d48": 0,
-     "d72": 1,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       15
-      ]
-     ],
-     "time": "07.12. 16:10",
-     "stale": false
-    },
-    {
-     "key": "sbg-109816",
-     "name": "Feuersang Messfeld3 (1857m) – Feuersang Wind",
-     "alt": 1857.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 5.0,
-     "hs": 7,
-     "d24": 1,
-     "d48": 1,
-     "d72": 3,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       7
-      ]
-     ],
-     "time": "07.12. 16:10",
-     "stale": false
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "kitzbuehel",
-    "name": "KitzSki / Kitzbühel",
-    "region": "Tirol",
-    "lat": 47.43,
-    "lon": 12.37,
-    "top": 2000
-   },
-   "main": {
-    "key": "LWD Tirol-KHOR2",
-    "name": "Kitzbüheler Horn Schneestation",
-    "alt": 1710.0,
-    "source": "LWD Tirol",
-    "link": "https://lawinen.report/weather/stations",
-    "dist": 6.3,
-    "hs": 24,
-    "d24": 0,
-    "d48": 3,
-    "d72": 1,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      24
-     ]
-    ],
-    "time": "07.12. 16:40",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "LWD Tirol-KHOR2",
-     "name": "Kitzbüheler Horn Schneestation",
-     "alt": 1710.0,
-     "source": "LWD Tirol",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 6.3,
-     "hs": 24,
-     "d24": 0,
-     "d48": 3,
-     "d72": 1,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       24
-      ]
-     ],
-     "time": "07.12. 16:40",
-     "stale": false
-    },
-    {
-     "key": "gs-8989044",
-     "name": "Hahnenkamm/Sonnenrast",
-     "alt": 1667.0,
-     "source": "GeoSphere",
-     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
-     "dist": 2.4,
-     "hs": 20,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 2,
-     "hist": [
-      [
-       "2026-11-24",
-       13
-      ],
-      [
-       "2026-11-25",
-       12
-      ],
-      [
-       "2026-11-26",
-       16
-      ],
-      [
-       "2026-11-27",
-       23
-      ],
-      [
-       "2026-11-28",
-       22
-      ],
-      [
-       "2026-11-29",
-       21
-      ],
-      [
-       "2026-11-30",
-       20
-      ],
-      [
-       "2026-12-01",
-       22
-      ],
-      [
-       "2026-12-02",
-       21
-      ],
-      [
-       "2026-12-03",
-       21
-      ],
-      [
-       "2026-12-04",
-       20
-      ],
-      [
-       "2026-12-05",
-       20
-      ],
-      [
-       "2026-12-06",
-       20
-      ],
-      [
-       "2026-12-07",
-       20
-      ]
-     ],
-     "time": "07.12. 16:50",
-     "stale": false
-    },
-    {
-     "key": "gs-11279",
-     "name": "Kitzbuehel",
-     "alt": 772.0,
-     "source": "GeoSphere",
-     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
-     "dist": 2.1,
-     "hs": 3,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 2,
-     "hist": [
-      [
-       "2026-11-24",
-       0
-      ],
-      [
-       "2026-11-25",
-       0
-      ],
-      [
-       "2026-11-26",
-       4
-      ],
-      [
-       "2026-11-27",
-       8
-      ],
-      [
-       "2026-11-28",
-       7
-      ],
-      [
-       "2026-11-29",
-       6
-      ],
-      [
-       "2026-11-30",
-       5
-      ],
-      [
-       "2026-12-01",
-       3
-      ],
-      [
-       "2026-12-02",
-       2
-      ],
-      [
-       "2026-12-03",
-       2
-      ],
-      [
-       "2026-12-04",
-       3
-      ],
-      [
-       "2026-12-05",
-       3
-      ],
-      [
-       "2026-12-06",
-       3
-      ],
-      [
-       "2026-12-07",
-       4
-      ]
-     ],
-     "time": "07.12. 16:50",
-     "stale": false
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "kitzsteinhorn",
-    "name": "Kitzsteinhorn / Kaprun",
-    "region": "Salzburg",
-    "lat": 47.19,
-    "lon": 12.69,
-    "top": 3029
-   },
-   "main": {
-    "key": "sbg-107879",
-    "name": "Gletscherplateau (2920m) – Kitzlift",
-    "alt": 2920.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 0.7,
-    "hs": 52,
-    "d24": 0,
-    "d48": 0,
-    "d72": 0,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      52
-     ]
-    ],
-    "time": "07.12. 16:20",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "sbg-107879",
-     "name": "Gletscherplateau (2920m) – Kitzlift",
-     "alt": 2920.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 0.7,
-     "hs": 52,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       52
-      ]
-     ],
-     "time": "07.12. 16:20",
-     "stale": false
-    },
-    {
-     "key": "sbg-109760",
-     "name": "Kammerscharte",
-     "alt": 2550.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 1.4,
-     "hs": 20,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       20
-      ]
-     ],
-     "time": "07.12. 16:20",
-     "stale": false
-    },
-    {
-     "key": "sbg-3328215",
-     "name": "Alpincenter Schneemessfeld (2510m) – Alpincenter",
-     "alt": 2510.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 2.1,
-     "hs": 51,
-     "d24": 0,
-     "d48": 1,
-     "d72": 1,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       51
-      ]
-     ],
-     "time": "07.12. 16:20",
-     "stale": false
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "schmitten",
-    "name": "Schmitten / Zell am See",
-    "region": "Salzburg",
-    "lat": 47.33,
-    "lon": 12.74,
-    "top": 2000
-   },
-   "main": {
-    "key": "sbg-107049",
-    "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
-    "alt": 1870.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 0.8,
-    "hs": 24,
-    "d24": 0,
-    "d48": 0,
-    "d72": 0,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      24
-     ]
-    ],
-    "time": "07.12. 16:20",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "sbg-107049",
-     "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
-     "alt": 1870.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 0.8,
-     "hs": 24,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       24
-      ]
-     ],
-     "time": "07.12. 16:20",
-     "stale": false
-    },
-    {
-     "key": "sbg-615416",
-     "name": "Gadenstätt  Schneestation (1708m) – Gadenstätt Windstation",
-     "alt": 1708.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 6.0,
+     "dist": 0.0,
      "hs": 18,
-     "d24": 1,
+     "d24": 0,
      "d48": 1,
-     "d72": 1,
+     "d72": 2,
      "new7": 0,
      "hist": [
       [
@@ -2355,17 +2586,17 @@
        18
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
-     "key": "sbg-109621",
-     "name": "Saalbach (GeoSphere Austria)",
-     "alt": 975.0,
+     "key": "sbg-110737",
+     "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
+     "alt": 1039.0,
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 9.4,
-     "hs": 4,
+     "dist": 10.0,
+     "hs": 5,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -2425,10 +2656,1299 @@
       ],
       [
        "2026-12-07",
-       4
+       5
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 18:40",
+     "stale": false
+    },
+    {
+     "key": "gs-11153",
+     "name": "Mondsee",
+     "alt": 481.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 12.0,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       6
+      ],
+      [
+       "2026-11-28",
+       3
+      ],
+      [
+       "2026-11-29",
+       1
+      ],
+      [
+       "2026-11-30",
+       1
+      ],
+      [
+       "2026-12-01",
+       0
+      ],
+      [
+       "2026-12-02",
+       0
+      ],
+      [
+       "2026-12-03",
+       0
+      ],
+      [
+       "2026-12-04",
+       0
+      ],
+      [
+       "2026-12-05",
+       0
+      ],
+      [
+       "2026-12-06",
+       0
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "kitzsteinhorn",
+    "name": "Kitzsteinhorn / Kaprun",
+    "region": "Salzburg",
+    "lat": 47.19,
+    "lon": 12.69,
+    "top": 3029
+   },
+   "main": {
+    "key": "sbg-107879",
+    "name": "Gletscherplateau (2920m) – Kitzlift",
+    "alt": 2920.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 0.7,
+    "hs": 53,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      53
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-107879",
+     "name": "Gletscherplateau (2920m) – Kitzlift",
+     "alt": 2920.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 0.7,
+     "hs": 53,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       53
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-109760",
+     "name": "Kammerscharte",
+     "alt": 2550.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 1.4,
+     "hs": 20,
+     "d24": 0,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       20
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-3328215",
+     "name": "Alpincenter Schneemessfeld (2510m) – Alpincenter",
+     "alt": 2510.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 2.1,
+     "hs": 52,
+     "d24": 0,
+     "d48": 1,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       52
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "axamer",
+    "name": "Axamer Lizum",
+    "region": "Tirol West",
+    "lat": 47.19,
+    "lon": 11.3,
+    "top": 2340
+   },
+   "main": {
+    "key": "LWD Tirol-AXLIZ1",
+    "name": "Speicherteich Axamer Lizum",
+    "alt": 2103.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 1.4,
+    "hs": 41,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      41
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-AXLIZ1",
+     "name": "Speicherteich Axamer Lizum",
+     "alt": 2103.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 1.4,
+     "hs": 41,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       41
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-FSEE2",
+     "name": "Schlicker Alm",
+     "alt": 1645.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 4.0,
+     "hs": 26,
+     "d24": 0,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       26
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-ffb0041e-a1d1-7426-483b-5107883b7868",
+     "name": "Telfes im Stubai",
+     "alt": 920.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.6,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "mayrhofen",
+    "name": "Mayrhofen / Penken-Ahorn",
+    "region": "Tirol West",
+    "lat": 47.17,
+    "lon": 11.84,
+    "top": 2500
+   },
+   "main": {
+    "key": "LWD Tirol-TLAE2",
+    "name": "Lämmerbichlalm",
+    "alt": 2020.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 6.8,
+    "hs": 40,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      40
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-TLAE2",
+     "name": "Lämmerbichlalm",
+     "alt": 2020.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 6.8,
+     "hs": 40,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       40
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-632ed9e3-7423-0e5e-7b55-f2366b2b49b4",
+     "name": "Brandberg Kolmhaus",
+     "alt": 1845.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 7.3,
+     "hs": 21,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       21
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-ba6bd581-f6b2-c15f-1d17-39686c57c172",
+     "name": "Penken",
+     "alt": 1785.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.7,
+     "hs": 1,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       1
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "ischgl",
+    "name": "Ischgl / Silvretta Arena",
+    "region": "Tirol West",
+    "lat": 46.98,
+    "lon": 10.3,
+    "top": 2872
+   },
+   "main": {
+    "key": "LWD Tirol-GPRE2",
+    "name": "Predigberg Schneestation",
+    "alt": 2354.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 6.6,
+    "hs": 26,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      26
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-GPRE2",
+     "name": "Predigberg Schneestation",
+     "alt": 2354.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 6.6,
+     "hs": 26,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       26
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-GAMA2",
+     "name": "Am Adamsberg (Hauptstation)",
+     "alt": 2303.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 7.7,
+     "hs": 54,
+     "d24": -1,
+     "d48": -2,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       54
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-INAC2",
+     "name": "Nachtweide",
+     "alt": 2030.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.5,
+     "hs": 36,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       36
+      ]
+     ],
+     "time": "07.12. 18:50",
      "stale": false
     }
    ]
@@ -2437,7 +3957,7 @@
    "area": {
     "id": "gerlos",
     "name": "Zillertal Arena (Gerlos/Krimml)",
-    "region": "Tirol",
+    "region": "Tirol Ost",
     "lat": 47.23,
     "lon": 12.06,
     "top": 2500
@@ -2512,7 +4032,7 @@
       22
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:50",
     "stale": false
    },
    "stations": [
@@ -2586,7 +4106,7 @@
        22
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -2598,8 +4118,8 @@
      "dist": 6.1,
      "hs": 16,
      "d24": -1,
-     "d48": -2,
-     "d72": -3,
+     "d48": -1,
+     "d72": -2,
      "new7": 0,
      "hist": [
       [
@@ -2659,7 +4179,7 @@
        16
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -2670,8 +4190,239 @@
      "link": "https://lawinen.report/weather/stations",
      "dist": 4.1,
      "hs": 0,
-     "d24": 0,
+     "d24": -1,
      "d48": -1,
+     "d72": -2,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       0
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "fieberbrunn",
+    "name": "Fieberbrunn",
+    "region": "Tirol Ost",
+    "lat": 47.46,
+    "lon": 12.55,
+    "top": 2020
+   },
+   "main": {
+    "key": "sbg-553836",
+    "name": "Hochhörndl (1769m) – Reckmoos",
+    "alt": 1769.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 3.9,
+    "hs": 21,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      21
+     ]
+    ],
+    "time": "07.12. 18:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-553836",
+     "name": "Hochhörndl (1769m) – Reckmoos",
+     "alt": 1769.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 3.9,
+     "hs": 21,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       21
+      ]
+     ],
+     "time": "07.12. 18:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-5bb204bf-6eed-38b0-294e-a403b2704549",
+     "name": "Fieberbrunn-Reckmoos",
+     "alt": 1379.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.6,
+     "hs": 0,
+     "d24": 0,
+     "d48": 0,
      "d72": -1,
      "new7": 0,
      "hist": [
@@ -2732,238 +4483,7 @@
        0
       ]
      ],
-     "time": "07.12. 16:40",
-     "stale": false
-    }
-   ]
-  },
-  {
-   "area": {
-    "id": "fieberbrunn",
-    "name": "Fieberbrunn",
-    "region": "Tirol",
-    "lat": 47.46,
-    "lon": 12.55,
-    "top": 2020
-   },
-   "main": {
-    "key": "sbg-553836",
-    "name": "Hochhörndl (1769m) – Reckmoos",
-    "alt": 1769.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 3.9,
-    "hs": 20,
-    "d24": 0,
-    "d48": 0,
-    "d72": 0,
-    "new7": 0,
-    "hist": [
-     [
-      "2026-11-24",
-      null
-     ],
-     [
-      "2026-11-25",
-      null
-     ],
-     [
-      "2026-11-26",
-      null
-     ],
-     [
-      "2026-11-27",
-      null
-     ],
-     [
-      "2026-11-28",
-      null
-     ],
-     [
-      "2026-11-29",
-      null
-     ],
-     [
-      "2026-11-30",
-      null
-     ],
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      20
-     ]
-    ],
-    "time": "07.12. 16:00",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "sbg-553836",
-     "name": "Hochhörndl (1769m) – Reckmoos",
-     "alt": 1769.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 3.9,
-     "hs": 20,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       20
-      ]
-     ],
-     "time": "07.12. 16:00",
-     "stale": false
-    },
-    {
-     "key": "LWD Tirol-5bb204bf-6eed-38b0-294e-a403b2704549",
-     "name": "Fieberbrunn-Reckmoos",
-     "alt": 1379.0,
-     "source": "LWD Tirol",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 2.6,
-     "hs": 0,
-     "d24": 0,
-     "d48": 0,
-     "d72": 0,
-     "new7": 0,
-     "hist": [
-      [
-       "2026-11-24",
-       null
-      ],
-      [
-       "2026-11-25",
-       null
-      ],
-      [
-       "2026-11-26",
-       null
-      ],
-      [
-       "2026-11-27",
-       null
-      ],
-      [
-       "2026-11-28",
-       null
-      ],
-      [
-       "2026-11-29",
-       null
-      ],
-      [
-       "2026-11-30",
-       null
-      ],
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       0
-      ]
-     ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -3036,7 +4556,7 @@
        6
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -3045,7 +4565,7 @@
    "area": {
     "id": "skiwelt",
     "name": "SkiWelt Wilder Kaiser",
-    "region": "Tirol",
+    "region": "Tirol Ost",
     "lat": 47.49,
     "lon": 12.24,
     "top": 1950
@@ -3120,7 +4640,7 @@
       20
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:10",
     "stale": false
    },
    "stations": [
@@ -3194,7 +4714,7 @@
        20
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     },
     {
@@ -3207,7 +4727,7 @@
      "hs": 13,
      "d24": 0,
      "d48": 0,
-     "d72": -1,
+     "d72": 0,
      "new7": 0,
      "hist": [
       [
@@ -3267,7 +4787,7 @@
        13
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -3340,7 +4860,7 @@
        1
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
@@ -3424,7 +4944,7 @@
       18
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:10",
     "stale": false
    },
    "stations": [
@@ -3498,7 +5018,7 @@
        18
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     },
     {
@@ -3571,7 +5091,7 @@
        9
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -3655,7 +5175,7 @@
       18
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:10",
     "stale": false
    },
    "stations": [
@@ -3729,7 +5249,7 @@
        4
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -3802,7 +5322,7 @@
        18
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
@@ -3811,7 +5331,7 @@
    "area": {
     "id": "steinplatte",
     "name": "Steinplatte / Waidring",
-    "region": "Tirol",
+    "region": "Tirol Ost",
     "lat": 47.62,
     "lon": 12.57,
     "top": 1860
@@ -3886,7 +5406,7 @@
       18
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:40",
     "stale": false
    },
    "stations": [
@@ -3960,7 +5480,7 @@
        18
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:40",
      "stale": false
     },
     {
@@ -3970,10 +5490,10 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 12.3,
-     "hs": 11,
-     "d24": 1,
-     "d48": 1,
-     "d72": 3,
+     "hs": 10,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
      "new7": 0,
      "hist": [
       [
@@ -4030,10 +5550,10 @@
       ],
       [
        "2026-12-07",
-       11
+       10
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -4106,7 +5626,7 @@
        0
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -4127,7 +5647,7 @@
     "source": "LWD Salzburg",
     "link": "https://www.salzburg.gv.at/lawine/#/table",
     "dist": 4.6,
-    "hs": 14,
+    "hs": 15,
     "d24": 0,
     "d48": 0,
     "d72": 0,
@@ -4187,10 +5707,10 @@
      ],
      [
       "2026-12-07",
-      14
+      15
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:40",
     "stale": false
    },
    "stations": [
@@ -4201,7 +5721,7 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 4.6,
-     "hs": 14,
+     "hs": 15,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -4261,10 +5781,10 @@
       ],
       [
        "2026-12-07",
-       14
+       15
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:40",
      "stale": false
     },
     {
@@ -4276,7 +5796,7 @@
      "dist": 11.1,
      "hs": 74,
      "d24": 0,
-     "d48": 2,
+     "d48": 1,
      "d72": 2,
      "new7": 0,
      "hist": [
@@ -4337,7 +5857,7 @@
        74
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -4417,21 +5937,21 @@
   },
   {
    "area": {
-    "id": "saalbach",
-    "name": "Saalbach Hinterglemm Leogang",
+    "id": "grossarl",
+    "name": "Großarl / Dorfgastein",
     "region": "Salzburg",
-    "lat": 47.38,
-    "lon": 12.6,
-    "top": 2100
+    "lat": 47.25,
+    "lon": 13.18,
+    "top": 2033
    },
    "main": {
-    "key": "sbg-983581",
-    "name": "Schattberg Lahnkendl",
-    "alt": 1868.0,
+    "key": "sbg-983534",
+    "name": "Hasseck Schneestation (1990m) – Hasseck Windstation",
+    "alt": 1990.0,
     "source": "LWD Salzburg",
     "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 2.0,
-    "hs": 11,
+    "dist": 5.5,
+    "hs": 13,
     "d24": 0,
     "d48": 0,
     "d72": 0,
@@ -4491,10 +6011,314 @@
      ],
      [
       "2026-12-07",
-      11
+      13
      ]
     ],
-    "time": "07.12. 16:20",
+    "time": "07.12. 18:40",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-983534",
+     "name": "Hasseck Schneestation (1990m) – Hasseck Windstation",
+     "alt": 1990.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 5.5,
+     "hs": 13,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       13
+      ]
+     ],
+     "time": "07.12. 18:40",
+     "stale": false
+    },
+    {
+     "key": "sbg-3251937",
+     "name": "Sonntagskogel Schneestation (1785m) – Sonntagskogel Windstation",
+     "alt": 1785.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 8.4,
+     "hs": 16,
+     "d24": 0,
+     "d48": 0,
+     "d72": 1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       16
+      ]
+     ],
+     "time": "07.12. 18:40",
+     "stale": false
+    },
+    {
+     "key": "sbg-120220",
+     "name": "Kleinarl (999,7m)",
+     "alt": 999.7,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 10.9,
+     "hs": 8,
+     "d24": 1,
+     "d48": 2,
+     "d72": 2,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       8
+      ]
+     ],
+     "time": "07.12. 18:45",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "saalbach",
+    "name": "Saalbach Hinterglemm Leogang",
+    "region": "Salzburg",
+    "lat": 47.38,
+    "lon": 12.6,
+    "top": 2100
+   },
+   "main": {
+    "key": "sbg-983581",
+    "name": "Schattberg Lahnkendl",
+    "alt": 1868.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 2.0,
+    "hs": 12,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      12
+     ]
+    ],
+    "time": "07.12. 18:50",
     "stale": false
    },
    "stations": [
@@ -4505,7 +6329,7 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 2.0,
-     "hs": 11,
+     "hs": 12,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -4565,10 +6389,10 @@
       ],
       [
        "2026-12-07",
-       11
+       12
       ]
      ],
-     "time": "07.12. 16:20",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -4578,7 +6402,7 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 5.9,
-     "hs": 20,
+     "hs": 21,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -4638,10 +6462,10 @@
       ],
       [
        "2026-12-07",
-       20
+       21
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 18:00",
      "stale": false
     },
     {
@@ -4714,7 +6538,919 @@
        4
       ]
      ],
-     "time": "07.12. 16:00",
+     "time": "07.12. 18:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "lofer",
+    "name": "Lofer Almenwelt",
+    "region": "Salzburg",
+    "lat": 47.6,
+    "lon": 12.65,
+    "top": 1750
+   },
+   "main": {
+    "key": "sbg-110843",
+    "name": "Vorderhorn",
+    "alt": 1895.0,
+    "source": "LWD Salzburg",
+    "link": "https://www.salzburg.gv.at/lawine/#/table",
+    "dist": 6.8,
+    "hs": 10,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      10
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "sbg-110843",
+     "name": "Vorderhorn",
+     "alt": 1895.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 6.8,
+     "hs": 10,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       10
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "sbg-106859",
+     "name": "Loferer Alm (1590m) – Schönbühel (GeoSphere Austria)",
+     "alt": 1590.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 0.6,
+     "hs": 18,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       18
+      ]
+     ],
+     "time": "07.12. 18:40",
+     "stale": false
+    },
+    {
+     "key": "gs-11140",
+     "name": "Lofer",
+     "alt": 622.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 3.8,
+     "hs": 2,
+     "d24": 0,
+     "d48": 0,
+     "d72": 1,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       5
+      ],
+      [
+       "2026-11-28",
+       3
+      ],
+      [
+       "2026-11-29",
+       2
+      ],
+      [
+       "2026-11-30",
+       2
+      ],
+      [
+       "2026-12-01",
+       1
+      ],
+      [
+       "2026-12-02",
+       1
+      ],
+      [
+       "2026-12-03",
+       1
+      ],
+      [
+       "2026-12-04",
+       1
+      ],
+      [
+       "2026-12-05",
+       2
+      ],
+      [
+       "2026-12-06",
+       2
+      ],
+      [
+       "2026-12-07",
+       2
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "lech",
+    "name": "Lech Zürs",
+    "region": "Vorarlberg",
+    "lat": 47.21,
+    "lon": 10.15,
+    "top": 2450
+   },
+   "main": {
+    "key": "gs-11308",
+    "name": "Warth",
+    "alt": 1478.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 5.8,
+    "hs": 8,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      11
+     ],
+     [
+      "2026-11-25",
+      9
+     ],
+     [
+      "2026-11-26",
+      6
+     ],
+     [
+      "2026-11-27",
+      18
+     ],
+     [
+      "2026-11-28",
+      15
+     ],
+     [
+      "2026-11-29",
+      14
+     ],
+     [
+      "2026-11-30",
+      14
+     ],
+     [
+      "2026-12-01",
+      9
+     ],
+     [
+      "2026-12-02",
+      8
+     ],
+     [
+      "2026-12-03",
+      8
+     ],
+     [
+      "2026-12-04",
+      8
+     ],
+     [
+      "2026-12-05",
+      8
+     ],
+     [
+      "2026-12-06",
+      8
+     ],
+     [
+      "2026-12-07",
+      8
+     ]
+    ],
+    "time": "07.12. 19:10",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11308",
+     "name": "Warth",
+     "alt": 1478.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 5.8,
+     "hs": 8,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       11
+      ],
+      [
+       "2026-11-25",
+       9
+      ],
+      [
+       "2026-11-26",
+       6
+      ],
+      [
+       "2026-11-27",
+       18
+      ],
+      [
+       "2026-11-28",
+       15
+      ],
+      [
+       "2026-11-29",
+       14
+      ],
+      [
+       "2026-11-30",
+       14
+      ],
+      [
+       "2026-12-01",
+       9
+      ],
+      [
+       "2026-12-02",
+       8
+      ],
+      [
+       "2026-12-03",
+       8
+      ],
+      [
+       "2026-12-04",
+       8
+      ],
+      [
+       "2026-12-05",
+       8
+      ],
+      [
+       "2026-12-06",
+       8
+      ],
+      [
+       "2026-12-07",
+       8
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SAUL2",
+     "name": "Ulmerhütte",
+     "alt": 2205.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 8.4,
+     "hs": 64,
+     "d24": -1,
+     "d48": -2,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       64
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "gs-11306",
+     "name": "Schroecken",
+     "alt": 1244.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 7.5,
+     "hs": 11,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       10
+      ],
+      [
+       "2026-11-25",
+       10
+      ],
+      [
+       "2026-11-26",
+       5
+      ],
+      [
+       "2026-11-27",
+       17
+      ],
+      [
+       "2026-11-28",
+       16
+      ],
+      [
+       "2026-11-29",
+       15
+      ],
+      [
+       "2026-11-30",
+       14
+      ],
+      [
+       "2026-12-01",
+       11
+      ],
+      [
+       "2026-12-02",
+       10
+      ],
+      [
+       "2026-12-03",
+       10
+      ],
+      [
+       "2026-12-04",
+       11
+      ],
+      [
+       "2026-12-05",
+       11
+      ],
+      [
+       "2026-12-06",
+       11
+      ],
+      [
+       "2026-12-07",
+       11
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "warth",
+    "name": "Warth-Schröcken",
+    "region": "Vorarlberg",
+    "lat": 47.255,
+    "lon": 10.18,
+    "top": 2050
+   },
+   "main": {
+    "key": "gs-11308",
+    "name": "Warth",
+    "alt": 1478.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 0.5,
+    "hs": 8,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      11
+     ],
+     [
+      "2026-11-25",
+      9
+     ],
+     [
+      "2026-11-26",
+      6
+     ],
+     [
+      "2026-11-27",
+      18
+     ],
+     [
+      "2026-11-28",
+      15
+     ],
+     [
+      "2026-11-29",
+      14
+     ],
+     [
+      "2026-11-30",
+      14
+     ],
+     [
+      "2026-12-01",
+      9
+     ],
+     [
+      "2026-12-02",
+      8
+     ],
+     [
+      "2026-12-03",
+      8
+     ],
+     [
+      "2026-12-04",
+      8
+     ],
+     [
+      "2026-12-05",
+      8
+     ],
+     [
+      "2026-12-06",
+      8
+     ],
+     [
+      "2026-12-07",
+      8
+     ]
+    ],
+    "time": "07.12. 19:10",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11308",
+     "name": "Warth",
+     "alt": 1478.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 0.5,
+     "hs": 8,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       11
+      ],
+      [
+       "2026-11-25",
+       9
+      ],
+      [
+       "2026-11-26",
+       6
+      ],
+      [
+       "2026-11-27",
+       18
+      ],
+      [
+       "2026-11-28",
+       15
+      ],
+      [
+       "2026-11-29",
+       14
+      ],
+      [
+       "2026-11-30",
+       14
+      ],
+      [
+       "2026-12-01",
+       9
+      ],
+      [
+       "2026-12-02",
+       8
+      ],
+      [
+       "2026-12-03",
+       8
+      ],
+      [
+       "2026-12-04",
+       8
+      ],
+      [
+       "2026-12-05",
+       8
+      ],
+      [
+       "2026-12-06",
+       8
+      ],
+      [
+       "2026-12-07",
+       8
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SAUL2",
+     "name": "Ulmerhütte",
+     "alt": 2205.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 12.2,
+     "hs": 64,
+     "d24": -1,
+     "d48": -2,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       64
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "gs-11306",
+     "name": "Schroecken",
+     "alt": 1244.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 7.1,
+     "hs": 11,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       10
+      ],
+      [
+       "2026-11-25",
+       10
+      ],
+      [
+       "2026-11-26",
+       5
+      ],
+      [
+       "2026-11-27",
+       17
+      ],
+      [
+       "2026-11-28",
+       16
+      ],
+      [
+       "2026-11-29",
+       15
+      ],
+      [
+       "2026-11-30",
+       14
+      ],
+      [
+       "2026-12-01",
+       11
+      ],
+      [
+       "2026-12-02",
+       10
+      ],
+      [
+       "2026-12-03",
+       10
+      ],
+      [
+       "2026-12-04",
+       11
+      ],
+      [
+       "2026-12-05",
+       11
+      ],
+      [
+       "2026-12-06",
+       11
+      ],
+      [
+       "2026-12-07",
+       11
+      ]
+     ],
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
@@ -4798,7 +7534,7 @@
       2
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
@@ -4872,7 +7608,238 @@
        2
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "gargellen",
+    "name": "Gargellen / Golm (Montafon)",
+    "region": "Vorarlberg",
+    "lat": 46.99,
+    "lon": 9.9,
+    "top": 2300
+   },
+   "main": {
+    "key": "gs-11108",
+    "name": "Gaschurn",
+    "alt": 985.0,
+    "source": "GeoSphere",
+    "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+    "dist": 10.0,
+    "hs": 2,
+    "d24": 0,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      14
+     ],
+     [
+      "2026-11-25",
+      2
+     ],
+     [
+      "2026-11-26",
+      3
+     ],
+     [
+      "2026-11-27",
+      18
+     ],
+     [
+      "2026-11-28",
+      13
+     ],
+     [
+      "2026-11-29",
+      10
+     ],
+     [
+      "2026-11-30",
+      7
+     ],
+     [
+      "2026-12-01",
+      3
+     ],
+     [
+      "2026-12-02",
+      3
+     ],
+     [
+      "2026-12-03",
+      2
+     ],
+     [
+      "2026-12-04",
+      2
+     ],
+     [
+      "2026-12-05",
+      2
+     ],
+     [
+      "2026-12-06",
+      2
+     ],
+     [
+      "2026-12-07",
+      2
+     ]
+    ],
+    "time": "07.12. 19:10",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11108",
+     "name": "Gaschurn",
+     "alt": 985.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 10.0,
+     "hs": 2,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       14
+      ],
+      [
+       "2026-11-25",
+       2
+      ],
+      [
+       "2026-11-26",
+       3
+      ],
+      [
+       "2026-11-27",
+       18
+      ],
+      [
+       "2026-11-28",
+       13
+      ],
+      [
+       "2026-11-29",
+       10
+      ],
+      [
+       "2026-11-30",
+       7
+      ],
+      [
+       "2026-12-01",
+       3
+      ],
+      [
+       "2026-12-02",
+       3
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       2
+      ],
+      [
+       "2026-12-06",
+       2
+      ],
+      [
+       "2026-12-07",
+       2
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    },
+    {
+     "key": "gs-11304",
+     "name": "Brand",
+     "alt": 1029.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 17.6,
+     "hs": 10,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       25
+      ],
+      [
+       "2026-11-25",
+       17
+      ],
+      [
+       "2026-11-26",
+       9
+      ],
+      [
+       "2026-11-27",
+       19
+      ],
+      [
+       "2026-11-28",
+       17
+      ],
+      [
+       "2026-11-29",
+       16
+      ],
+      [
+       "2026-11-30",
+       14
+      ],
+      [
+       "2026-12-01",
+       10
+      ],
+      [
+       "2026-12-02",
+       10
+      ],
+      [
+       "2026-12-03",
+       10
+      ],
+      [
+       "2026-12-04",
+       10
+      ],
+      [
+       "2026-12-05",
+       10
+      ],
+      [
+       "2026-12-06",
+       10
+      ],
+      [
+       "2026-12-07",
+       10
+      ]
+     ],
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
@@ -4956,7 +7923,7 @@
       1
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
@@ -5030,7 +7997,7 @@
        1
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -5040,7 +8007,7 @@
      "source": "LWD Salzburg",
      "link": "https://www.salzburg.gv.at/lawine/#/table",
      "dist": 16.2,
-     "hs": 4,
+     "hs": 5,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -5100,10 +8067,10 @@
       ],
       [
        "2026-12-07",
-       4
+       5
       ]
      ],
-     "time": "07.12. 16:10",
+     "time": "07.12. 18:40",
      "stale": false
     }
    ]
@@ -5187,7 +8154,7 @@
       1
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
@@ -5261,7 +8228,7 @@
        1
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -5345,7 +8312,7 @@
       0
      ]
     ],
-    "time": "07.12. 16:50",
+    "time": "07.12. 19:10",
     "stale": false
    },
    "stations": [
@@ -5419,7 +8386,7 @@
        0
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:10",
      "stale": false
     },
     {
@@ -5492,7 +8459,919 @@
        1
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "montafon",
+    "name": "Silvretta Montafon",
+    "region": "Vorarlberg",
+    "lat": 46.99,
+    "lon": 9.98,
+    "top": 2430
+   },
+   "main": {
+    "key": "LWD Tirol-GADA2",
+    "name": "Adamsberg",
+    "alt": 2431.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 16.0,
+    "hs": 54,
+    "d24": 0,
+    "d48": 0,
+    "d72": -1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      54
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "gs-11108",
+     "name": "Gaschurn",
+     "alt": 985.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 4.1,
+     "hs": 2,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       14
+      ],
+      [
+       "2026-11-25",
+       2
+      ],
+      [
+       "2026-11-26",
+       3
+      ],
+      [
+       "2026-11-27",
+       18
+      ],
+      [
+       "2026-11-28",
+       13
+      ],
+      [
+       "2026-11-29",
+       10
+      ],
+      [
+       "2026-11-30",
+       7
+      ],
+      [
+       "2026-12-01",
+       3
+      ],
+      [
+       "2026-12-02",
+       3
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       2
+      ],
+      [
+       "2026-12-06",
+       2
+      ],
+      [
+       "2026-12-07",
+       2
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-GADA2",
+     "name": "Adamsberg",
+     "alt": 2431.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 16.0,
+     "hs": 54,
+     "d24": 0,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       54
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-GAMA2",
+     "name": "Am Adamsberg (Hauptstation)",
+     "alt": 2303.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 16.6,
+     "hs": 54,
+     "d24": -1,
+     "d48": -2,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       54
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "kaunertal",
+    "name": "Kaunertaler Gletscher",
+    "region": "Tirol West",
+    "lat": 46.87,
+    "lon": 10.73,
+    "top": 3110
+   },
+   "main": {
+    "key": "LWD Tirol-KWEL2",
+    "name": "Weisssee LWD",
+    "alt": 2480.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 1.2,
+    "hs": 37,
+    "d24": 0,
+    "d48": -1,
+    "d72": -1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      37
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-KWEL2",
+     "name": "Weisssee LWD",
+     "alt": 2480.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 1.2,
+     "hs": 37,
+     "d24": 0,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       37
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-ead7e6e4-57e8-e29f-598b-44dfad925f35",
+     "name": "Latschbloder",
+     "alt": 2910.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 9.8,
+     "hs": 19,
+     "d24": 1,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       19
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-114e46c1-d9e9-e1f2-8569-196423f196ef",
+     "name": "Proviantdepot",
+     "alt": 2737.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 8.4,
+     "hs": 41,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       41
+      ]
+     ],
+     "time": "07.12. 18:10",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "kuehtai",
+    "name": "Kühtai",
+    "region": "Tirol West",
+    "lat": 47.21,
+    "lon": 11.01,
+    "top": 2520
+   },
+   "main": {
+    "key": "LWD Tirol-df9b94ea-ef1a-3be4-1c72-8477183f3f27",
+    "name": "Gossenkölle",
+    "alt": 2427.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 2.0,
+    "hs": 35,
+    "d24": 0,
+    "d48": -1,
+    "d72": -1,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      35
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-df9b94ea-ef1a-3be4-1c72-8477183f3f27",
+     "name": "Gossenkölle",
+     "alt": 2427.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.0,
+     "hs": 35,
+     "d24": 0,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       35
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-KUET2",
+     "name": "Kühtai Längental",
+     "alt": 1917.6,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.4,
+     "hs": 27,
+     "d24": -1,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       27
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-UHOR2",
+     "name": "Hairlachbach (Wasserfassung)",
+     "alt": 1917.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.8,
+     "hs": 13,
+     "d24": 0,
+     "d48": -1,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       13
+      ]
+     ],
+     "time": "07.12. 19:00",
      "stale": false
     }
    ]
@@ -5501,7 +9380,7 @@
    "area": {
     "id": "skijuwel",
     "name": "Ski Juwel Alpbach Wildschönau",
-    "region": "Tirol",
+    "region": "Tirol Ost",
     "lat": 47.4,
     "lon": 12.0,
     "top": 2025
@@ -5576,7 +9455,7 @@
       34
      ]
     ],
-    "time": "07.12. 16:40",
+    "time": "07.12. 19:00",
     "stale": false
    },
    "stations": [
@@ -5650,7 +9529,7 @@
        34
       ]
      ],
-     "time": "07.12. 16:40",
+     "time": "07.12. 19:00",
      "stale": false
     },
     {
@@ -5723,7 +9602,7 @@
        28
       ]
      ],
-     "time": "07.12. 16:30",
+     "time": "07.12. 18:50",
      "stale": false
     },
     {
@@ -5796,7 +9675,2135 @@
        3
       ]
      ],
-     "time": "07.12. 16:50",
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "nauders",
+    "name": "Nauders",
+    "region": "Tirol West",
+    "lat": 46.87,
+    "lon": 10.5,
+    "top": 2750
+   },
+   "main": {
+    "key": "LWD Tirol-NGAM2",
+    "name": "Gamoarbach",
+    "alt": 2581.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 5.5,
+    "hs": 41,
+    "d24": 0,
+    "d48": -1,
+    "d72": -3,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      41
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-NGAM2",
+     "name": "Gamoarbach",
+     "alt": 2581.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.5,
+     "hs": 41,
+     "d24": 0,
+     "d48": -1,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       41
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-NVAL2",
+     "name": "Valdafur",
+     "alt": 2500.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.6,
+     "hs": 24,
+     "d24": 0,
+     "d48": 0,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       24
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "gs-11113",
+     "name": "Nauders",
+     "alt": 1330.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 2.4,
+     "hs": 7,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       1
+      ],
+      [
+       "2026-11-25",
+       1
+      ],
+      [
+       "2026-11-26",
+       1
+      ],
+      [
+       "2026-11-27",
+       13
+      ],
+      [
+       "2026-11-28",
+       10
+      ],
+      [
+       "2026-11-29",
+       9
+      ],
+      [
+       "2026-11-30",
+       8
+      ],
+      [
+       "2026-12-01",
+       7
+      ],
+      [
+       "2026-12-02",
+       7
+      ],
+      [
+       "2026-12-03",
+       7
+      ],
+      [
+       "2026-12-04",
+       7
+      ],
+      [
+       "2026-12-05",
+       7
+      ],
+      [
+       "2026-12-06",
+       7
+      ],
+      [
+       "2026-12-07",
+       7
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "serfaus",
+    "name": "Serfaus-Fiss-Ladis",
+    "region": "Tirol West",
+    "lat": 47.04,
+    "lon": 10.6,
+    "top": 2828
+   },
+   "main": {
+    "key": "LWD Tirol-FISS2",
+    "name": "Fiss Schneestation",
+    "alt": 2097.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 3.1,
+    "hs": 12,
+    "d24": 0,
+    "d48": -4,
+    "d72": -6,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      12
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-FISS2",
+     "name": "Fiss Schneestation",
+     "alt": 2097.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 3.1,
+     "hs": 12,
+     "d24": 0,
+     "d48": -4,
+     "d72": -6,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       12
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SPLO2",
+     "name": "Plojen",
+     "alt": 2065.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 3.1,
+     "hs": 26,
+     "d24": 0,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       26
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-7841c4d4-4c9e-6ce4-4960-36992fe0643f",
+     "name": "Fiss",
+     "alt": 1506.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.7,
+     "hs": 5,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       5
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "soelden",
+    "name": "Sölden",
+    "region": "Tirol West",
+    "lat": 46.96,
+    "lon": 10.98,
+    "top": 3340
+   },
+   "main": {
+    "key": "LWD Tirol-SRET2",
+    "name": "Rettenbachferner",
+    "alt": 2970.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 4.5,
+    "hs": 81,
+    "d24": -1,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      81
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-SRET2",
+     "name": "Rettenbachferner",
+     "alt": 2970.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 4.5,
+     "hs": 81,
+     "d24": -1,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       81
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SSPE2",
+     "name": "Speicherteich Panorama",
+     "alt": 2898.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.6,
+     "hs": 52,
+     "d24": 0,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       52
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SBAR2",
+     "name": "Bartiges Bödele",
+     "alt": 2104.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.3,
+     "hs": 26,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       26
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "pitztal",
+    "name": "Pitztaler Gletscher",
+    "region": "Tirol West",
+    "lat": 46.93,
+    "lon": 10.88,
+    "top": 3440
+   },
+   "main": {
+    "key": "LWD Tirol-SRET2",
+    "name": "Rettenbachferner",
+    "alt": 2970.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 4.3,
+    "hs": 81,
+    "d24": -1,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      81
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-SRET2",
+     "name": "Rettenbachferner",
+     "alt": 2970.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 4.3,
+     "hs": 81,
+     "d24": -1,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       81
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SSPE2",
+     "name": "Speicherteich Panorama",
+     "alt": 2898.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 4.6,
+     "hs": 52,
+     "d24": 0,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       52
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-e769cc3a-5396-dc5d-c350-ff15eaf1d326",
+     "name": "Pitztaler Gletscher",
+     "alt": 2837.3,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.4,
+     "hs": 107,
+     "d24": -6,
+     "d48": -7,
+     "d72": -6,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       107
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "stubai",
+    "name": "Stubaier Gletscher",
+    "region": "Tirol West",
+    "lat": 47.0,
+    "lon": 11.12,
+    "top": 3210
+   },
+   "main": {
+    "key": "LWD Tirol-NSGE2",
+    "name": "Eissee",
+    "alt": 2620.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 0.6,
+    "hs": 43,
+    "d24": -1,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      43
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-NSGE2",
+     "name": "Eissee",
+     "alt": 2620.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.6,
+     "hs": 43,
+     "d24": -1,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       43
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-NSCH1",
+     "name": "Schöckbichl",
+     "alt": 2520.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 5.4,
+     "hs": 42,
+     "d24": -1,
+     "d48": -1,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       42
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-81500c11-6a2e-d8f2-7e38-ef2550d8ec41",
+     "name": "Dresdner Hütte",
+     "alt": 2290.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 1.5,
+     "hs": 51,
+     "d24": -1,
+     "d48": -2,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       51
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "kitzbuehel",
+    "name": "KitzSki / Kitzbühel",
+    "region": "Tirol Ost",
+    "lat": 47.43,
+    "lon": 12.37,
+    "top": 2000
+   },
+   "main": {
+    "key": "LWD Tirol-KHOR2",
+    "name": "Kitzbüheler Horn Schneestation",
+    "alt": 1710.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 6.3,
+    "hs": 23,
+    "d24": -1,
+    "d48": 0,
+    "d72": 0,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      23
+     ]
+    ],
+    "time": "07.12. 18:50",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-KHOR2",
+     "name": "Kitzbüheler Horn Schneestation",
+     "alt": 1710.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 6.3,
+     "hs": 23,
+     "d24": -1,
+     "d48": 0,
+     "d72": 0,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       23
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "gs-8989044",
+     "name": "Hahnenkamm/Sonnenrast",
+     "alt": 1667.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 2.4,
+     "hs": 20,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 2,
+     "hist": [
+      [
+       "2026-11-24",
+       13
+      ],
+      [
+       "2026-11-25",
+       12
+      ],
+      [
+       "2026-11-26",
+       16
+      ],
+      [
+       "2026-11-27",
+       23
+      ],
+      [
+       "2026-11-28",
+       22
+      ],
+      [
+       "2026-11-29",
+       21
+      ],
+      [
+       "2026-11-30",
+       20
+      ],
+      [
+       "2026-12-01",
+       22
+      ],
+      [
+       "2026-12-02",
+       21
+      ],
+      [
+       "2026-12-03",
+       21
+      ],
+      [
+       "2026-12-04",
+       20
+      ],
+      [
+       "2026-12-05",
+       20
+      ],
+      [
+       "2026-12-06",
+       20
+      ],
+      [
+       "2026-12-07",
+       20
+      ]
+     ],
+     "time": "07.12. 19:10",
+     "stale": false
+    },
+    {
+     "key": "gs-11279",
+     "name": "Kitzbuehel",
+     "alt": 772.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 2.1,
+     "hs": 3,
+     "d24": 0,
+     "d48": 0,
+     "d72": 0,
+     "new7": 2,
+     "hist": [
+      [
+       "2026-11-24",
+       0
+      ],
+      [
+       "2026-11-25",
+       0
+      ],
+      [
+       "2026-11-26",
+       4
+      ],
+      [
+       "2026-11-27",
+       8
+      ],
+      [
+       "2026-11-28",
+       7
+      ],
+      [
+       "2026-11-29",
+       6
+      ],
+      [
+       "2026-11-30",
+       5
+      ],
+      [
+       "2026-12-01",
+       3
+      ],
+      [
+       "2026-12-02",
+       2
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       3
+      ],
+      [
+       "2026-12-05",
+       3
+      ],
+      [
+       "2026-12-06",
+       3
+      ],
+      [
+       "2026-12-07",
+       4
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "stanton",
+    "name": "St. Anton am Arlberg",
+    "region": "Tirol West",
+    "lat": 47.13,
+    "lon": 10.24,
+    "top": 2811
+   },
+   "main": {
+    "key": "LWD Tirol-SAUL2",
+    "name": "Ulmerhütte",
+    "alt": 2205.0,
+    "source": "LWD Tirol",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 2.8,
+    "hs": 64,
+    "d24": -1,
+    "d48": -2,
+    "d72": -3,
+    "new7": 0,
+    "hist": [
+     [
+      "2026-11-24",
+      null
+     ],
+     [
+      "2026-11-25",
+      null
+     ],
+     [
+      "2026-11-26",
+      null
+     ],
+     [
+      "2026-11-27",
+      null
+     ],
+     [
+      "2026-11-28",
+      null
+     ],
+     [
+      "2026-11-29",
+      null
+     ],
+     [
+      "2026-11-30",
+      null
+     ],
+     [
+      "2026-12-01",
+      null
+     ],
+     [
+      "2026-12-02",
+      null
+     ],
+     [
+      "2026-12-03",
+      null
+     ],
+     [
+      "2026-12-04",
+      null
+     ],
+     [
+      "2026-12-05",
+      null
+     ],
+     [
+      "2026-12-06",
+      null
+     ],
+     [
+      "2026-12-07",
+      64
+     ]
+    ],
+    "time": "07.12. 19:00",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "LWD Tirol-SAUL2",
+     "name": "Ulmerhütte",
+     "alt": 2205.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.8,
+     "hs": 64,
+     "d24": -1,
+     "d48": -2,
+     "d72": -3,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       64
+      ]
+     ],
+     "time": "07.12. 19:00",
+     "stale": false
+    },
+    {
+     "key": "LWD Tirol-SAGA2",
+     "name": "Gampberg Schneestation",
+     "alt": 2153.0,
+     "source": "LWD Tirol",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 3.1,
+     "hs": 37,
+     "d24": 0,
+     "d48": 0,
+     "d72": -1,
+     "new7": 0,
+     "hist": [
+      [
+       "2026-11-24",
+       null
+      ],
+      [
+       "2026-11-25",
+       null
+      ],
+      [
+       "2026-11-26",
+       null
+      ],
+      [
+       "2026-11-27",
+       null
+      ],
+      [
+       "2026-11-28",
+       null
+      ],
+      [
+       "2026-11-29",
+       null
+      ],
+      [
+       "2026-11-30",
+       null
+      ],
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       37
+      ]
+     ],
+     "time": "07.12. 18:50",
+     "stale": false
+    },
+    {
+     "key": "gs-11311",
+     "name": "St.Anton/Arlberg",
+     "alt": 1304.0,
+     "source": "GeoSphere",
+     "link": "https://data.hub.geosphere.at/dataset/tawes-v1-10min",
+     "dist": 2.0,
+     "hs": 3,
+     "d24": 0,
+     "d48": 1,
+     "d72": 1,
+     "new7": 1,
+     "hist": [
+      [
+       "2026-11-24",
+       2
+      ],
+      [
+       "2026-11-25",
+       2
+      ],
+      [
+       "2026-11-26",
+       0
+      ],
+      [
+       "2026-11-27",
+       9
+      ],
+      [
+       "2026-11-28",
+       6
+      ],
+      [
+       "2026-11-29",
+       6
+      ],
+      [
+       "2026-11-30",
+       6
+      ],
+      [
+       "2026-12-01",
+       2
+      ],
+      [
+       "2026-12-02",
+       2
+      ],
+      [
+       "2026-12-03",
+       2
+      ],
+      [
+       "2026-12-04",
+       2
+      ],
+      [
+       "2026-12-05",
+       2
+      ],
+      [
+       "2026-12-06",
+       3
+      ],
+      [
+       "2026-12-07",
+       3
+      ]
+     ],
+     "time": "07.12. 19:10",
      "stale": false
     }
    ]
@@ -5804,19 +11811,26 @@
  ],
  "log": [
   "LWD Salzburg Stationen mit Schneehöhe: 70",
-  "LWD Tirol Stationen mit Schneehöhe im Gebiet: 36",
+  "LWD Tirol Stationen mit Schneehöhe im Gebiet: 150",
   "GeoSphere Schnee-Parameter: SCHNEE | verfügbar: ['DD', 'DDX', 'FF', 'FFAM', 'FFX', 'FFN_2', 'GLOW', 'P', 'RF', 'PGPM', 'PMAX', 'PMIN', 'PRED', 'RFAM', 'RFMAX', 'RFMIN', 'RR', 'RR1', 'RR10', 'RR2', 'RR3', 'RR4', 'RR5', 'RR6', 'RR7', 'RR8', 'RR9', 'RRM', 'RRM1', 'RRM10', 'RRM2', 'RRM3', 'RRM4', 'RRM5', 'RRM6', 'RRM7', 'RRM8', 'RRM9', 'SCHNEE', 'SO', 'TB1', 'TB2', 'TB3', 'TL', 'TLAM', 'TLMAX', 'TLMIN', 'TP', 'TPAM', 'TS', 'TSMAX', 'TSMIN', 'ZEITX']",
-  "GeoSphere Stationen im Gebiet: 63",
-  "GeoSphere Stationen mit Schneehöhe: 33",
-  "Aktuelle Stationen (<36 h): 139 von 139",
-  "Stationen nach Abgleich: 134 von 139"
+  "GeoSphere Stationen im Gebiet: 122",
+  "GeoSphere Stationen mit Schneehöhe: 66",
+  "Aktuelle Stationen (<36 h): 283 von 286",
+  "Stationen nach Abgleich: 274 von 283"
  ],
  "all_stations": [
+  {
+   "name": "Stubaier Wildspitze Daunferner",
+   "alt": 3120.0,
+   "source": "LWD Tirol",
+   "hs": 54,
+   "d24": null
+  },
   {
    "name": "Sonnblick (GeoSphere Austria)",
    "alt": 3105.0,
    "source": "LWD Salzburg",
-   "hs": 37,
+   "hs": 38,
    "d24": 0
   },
   {
@@ -5827,9 +11841,30 @@
    "d24": -1
   },
   {
+   "name": "Rettenbachferner",
+   "alt": 2970.0,
+   "source": "LWD Tirol",
+   "hs": 81,
+   "d24": -1
+  },
+  {
    "name": "Gletscherplateau (2920m) – Kitzlift",
    "alt": 2920.0,
    "source": "LWD Salzburg",
+   "hs": 53,
+   "d24": 0
+  },
+  {
+   "name": "Latschbloder",
+   "alt": 2910.0,
+   "source": "LWD Tirol",
+   "hs": 19,
+   "d24": 1
+  },
+  {
+   "name": "Speicherteich Panorama",
+   "alt": 2898.0,
+   "source": "LWD Tirol",
    "hs": 52,
    "d24": 0
   },
@@ -5839,6 +11874,48 @@
    "source": "LWD Tirol",
    "hs": 35,
    "d24": 0
+  },
+  {
+   "name": "Pitztaler Gletscher",
+   "alt": 2837.3,
+   "source": "LWD Tirol",
+   "hs": 107,
+   "d24": -6
+  },
+  {
+   "name": "Bella Vista",
+   "alt": 2805.0,
+   "source": "LWD Tirol",
+   "hs": 17,
+   "d24": 0
+  },
+  {
+   "name": "Proviantdepot",
+   "alt": 2737.0,
+   "source": "LWD Tirol",
+   "hs": 41,
+   "d24": 0
+  },
+  {
+   "name": "Eurac S3 Oberetteshütte - Rifugio Oberettes",
+   "alt": 2680.0,
+   "source": "LWD Tirol",
+   "hs": 61,
+   "d24": 0
+  },
+  {
+   "name": "Rosskar",
+   "alt": 2680.0,
+   "source": "LWD Tirol",
+   "hs": 40,
+   "d24": 1
+  },
+  {
+   "name": "Eissee",
+   "alt": 2620.0,
+   "source": "LWD Tirol",
+   "hs": 43,
+   "d24": -1
   },
   {
    "name": "Glatzbach",
@@ -5852,7 +11929,28 @@
    "alt": 2589.0,
    "source": "LWD Salzburg",
    "hs": 25,
-   "d24": 3
+   "d24": 1
+  },
+  {
+   "name": "Gamoarbach",
+   "alt": 2581.0,
+   "source": "LWD Tirol",
+   "hs": 41,
+   "d24": 0
+  },
+  {
+   "name": "Hohe Munde Gipfel",
+   "alt": 2580.0,
+   "source": "LWD Tirol",
+   "hs": 62,
+   "d24": 0
+  },
+  {
+   "name": "Äußeres Hochebenkar",
+   "alt": 2565.0,
+   "source": "LWD Tirol",
+   "hs": 18,
+   "d24": 0
   },
   {
    "name": "Kammerscharte",
@@ -5860,6 +11958,34 @@
    "source": "LWD Salzburg",
    "hs": 20,
    "d24": 0
+  },
+  {
+   "name": "Tarntalerboden",
+   "alt": 2544.0,
+   "source": "LWD Tirol",
+   "hs": 30,
+   "d24": 0
+  },
+  {
+   "name": "Giggijoch",
+   "alt": 2532.0,
+   "source": "LWD Tirol",
+   "hs": 41,
+   "d24": 0
+  },
+  {
+   "name": "Sonnbergalm",
+   "alt": 2529.0,
+   "source": "LWD Tirol",
+   "hs": 43,
+   "d24": 0
+  },
+  {
+   "name": "Schöckbichl",
+   "alt": 2520.0,
+   "source": "LWD Tirol",
+   "hs": 42,
+   "d24": -1
   },
   {
    "name": "Dachstein-Schladminger Gletscher",
@@ -5872,7 +11998,42 @@
    "name": "Alpincenter Schneemessfeld (2510m) – Alpincenter",
    "alt": 2510.0,
    "source": "LWD Salzburg",
-   "hs": 51,
+   "hs": 52,
+   "d24": 0
+  },
+  {
+   "name": "Franz-Senn-Hütte Kl Horntal",
+   "alt": 2503.0,
+   "source": "LWD Tirol",
+   "hs": 57,
+   "d24": -2
+  },
+  {
+   "name": "Valdafur",
+   "alt": 2500.0,
+   "source": "LWD Tirol",
+   "hs": 24,
+   "d24": 0
+  },
+  {
+   "name": "Serfaus Masner",
+   "alt": 2491.0,
+   "source": "LWD Tirol",
+   "hs": 58,
+   "d24": 1
+  },
+  {
+   "name": "Wandspitze Schneestation",
+   "alt": 2490.0,
+   "source": "LWD Tirol",
+   "hs": 20,
+   "d24": 2
+  },
+  {
+   "name": "Weisssee LWD",
+   "alt": 2480.0,
+   "source": "LWD Tirol",
+   "hs": 37,
    "d24": 0
   },
   {
@@ -5880,7 +12041,77 @@
    "alt": 2450.0,
    "source": "LWD Tirol",
    "hs": 28,
+   "d24": 1
+  },
+  {
+   "name": "Adamsberg",
+   "alt": 2431.0,
+   "source": "LWD Tirol",
+   "hs": 54,
    "d24": 0
+  },
+  {
+   "name": "Gossenkölle",
+   "alt": 2427.0,
+   "source": "LWD Tirol",
+   "hs": 35,
+   "d24": 0
+  },
+  {
+   "name": "Breiter Grieskogel Schneestation",
+   "alt": 2385.0,
+   "source": "LWD Tirol",
+   "hs": 40,
+   "d24": 1
+  },
+  {
+   "name": "Tuxerjoch Schneestation",
+   "alt": 2380.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": 0
+  },
+  {
+   "name": "Dias",
+   "alt": 2380.0,
+   "source": "LWD Tirol",
+   "hs": 48,
+   "d24": -1
+  },
+  {
+   "name": "Predigberg Schneestation",
+   "alt": 2354.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": 0
+  },
+  {
+   "name": "Am Adamsberg (Hauptstation)",
+   "alt": 2303.0,
+   "source": "LWD Tirol",
+   "hs": 54,
+   "d24": -1
+  },
+  {
+   "name": "Pischgraben",
+   "alt": 2292.0,
+   "source": "LWD Tirol",
+   "hs": 28,
+   "d24": 0
+  },
+  {
+   "name": "Dresdner Hütte",
+   "alt": 2290.0,
+   "source": "LWD Tirol",
+   "hs": 51,
+   "d24": -1
+  },
+  {
+   "name": "Mölsjoch",
+   "alt": 2270.0,
+   "source": "LWD Tirol",
+   "hs": 33,
+   "d24": -1
   },
   {
    "name": "Mankei Wirt (2267m) – Fuscher Törl",
@@ -5900,14 +12131,56 @@
    "name": "Bockhartsee (2243m) – Kreuzkogel Windstation",
    "alt": 2243.0,
    "source": "LWD Salzburg",
-   "hs": 10,
-   "d24": 6
+   "hs": 6,
+   "d24": 1
+  },
+  {
+   "name": "Mosesgipfel Schneestation",
+   "alt": 2235.0,
+   "source": "LWD Tirol",
+   "hs": 25,
+   "d24": 1
+  },
+  {
+   "name": "Rifflsee Talstation Grubenkopf",
+   "alt": 2227.0,
+   "source": "LWD Tirol",
+   "hs": 25,
+   "d24": 0
   },
   {
    "name": "Plattkopf",
    "alt": 2220.0,
    "source": "LWD Tirol",
    "hs": 38,
+   "d24": 0
+  },
+  {
+   "name": "Raucheggen Schneestation",
+   "alt": 2217.0,
+   "source": "LWD Tirol",
+   "hs": 15,
+   "d24": 1
+  },
+  {
+   "name": "Kappl Spidur Alpe",
+   "alt": 2205.0,
+   "source": "LWD Tirol",
+   "hs": 36,
+   "d24": 0
+  },
+  {
+   "name": "Ulmerhütte",
+   "alt": 2205.0,
+   "source": "LWD Tirol",
+   "hs": 64,
+   "d24": -1
+  },
+  {
+   "name": "Vorderegg",
+   "alt": 2200.0,
+   "source": "LWD Tirol",
+   "hs": 19,
    "d24": 0
   },
   {
@@ -5918,6 +12191,13 @@
    "d24": 0
   },
   {
+   "name": "Thurntaler",
+   "alt": 2193.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": -1
+  },
+  {
    "name": "Obertauern - Seekar (2180m) – Obertauern - Seekar Windstation",
    "alt": 2180.0,
    "source": "LWD Salzburg",
@@ -5925,11 +12205,18 @@
    "d24": 0
   },
   {
+   "name": "Gallreideschrofen",
+   "alt": 2180.0,
+   "source": "LWD Tirol",
+   "hs": 29,
+   "d24": 0
+  },
+  {
    "name": "Sonnenalm (2178m) – Kreuzkogel Windstation",
    "alt": 2178.0,
    "source": "LWD Salzburg",
-   "hs": 17,
-   "d24": 0
+   "hs": 18,
+   "d24": 1
   },
   {
    "name": "Königsleiten Schneestation (2177m) – Königsleiten Windstation",
@@ -5939,10 +12226,24 @@
    "d24": 0
   },
   {
+   "name": "Jamtalhütte Schneestation",
+   "alt": 2172.0,
+   "source": "LWD Tirol",
+   "hs": 33,
+   "d24": -1
+  },
+  {
    "name": "Schlunghorn Schneestation",
    "alt": 2155.0,
    "source": "LWD Salzburg",
-   "hs": 6,
+   "hs": 8,
+   "d24": 1
+  },
+  {
+   "name": "Gampberg Schneestation",
+   "alt": 2153.0,
+   "source": "LWD Tirol",
+   "hs": 37,
    "d24": 0
   },
   {
@@ -5953,6 +12254,13 @@
    "d24": 0
   },
   {
+   "name": "Nauders Ganderbild",
+   "alt": 2150.0,
+   "source": "LWD Tirol",
+   "hs": 36,
+   "d24": 0
+  },
+  {
    "name": "Hochkogel Schneestation (2145m) – Hochkogel Windstation",
    "alt": 2145.0,
    "source": "LWD Salzburg",
@@ -5960,10 +12268,17 @@
    "d24": 0
   },
   {
+   "name": "Elferspitze Schneestation",
+   "alt": 2142.0,
+   "source": "LWD Tirol",
+   "hs": 35,
+   "d24": 0
+  },
+  {
    "name": "Marchkar Schneestation (2130m) – Marchkar Windstation",
    "alt": 2130.0,
    "source": "LWD Salzburg",
-   "hs": 11,
+   "hs": 10,
    "d24": 0
   },
   {
@@ -5974,17 +12289,66 @@
    "d24": -1
   },
   {
+   "name": "St Veit Zischke",
+   "alt": 2115.0,
+   "source": "LWD Tirol",
+   "hs": 21,
+   "d24": 0
+  },
+  {
    "name": "Feuersang Messfeld2 (2113m) – Feuersang Wind",
    "alt": 2113.0,
    "source": "LWD Salzburg",
-   "hs": 16,
+   "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "Lampsenspitze Schneestation",
+   "alt": 2111.0,
+   "source": "LWD Tirol",
+   "hs": 37,
+   "d24": -4
+  },
+  {
+   "name": "Bartiges Bödele",
+   "alt": 2104.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": 0
+  },
+  {
+   "name": "Speicherteich Axamer Lizum",
+   "alt": 2103.0,
+   "source": "LWD Tirol",
+   "hs": 41,
    "d24": 0
   },
   {
    "name": "Neukirchen - Wildkogel SMA",
    "alt": 2099.0,
    "source": "LWD Salzburg",
-   "hs": 8,
+   "hs": 7,
+   "d24": 0
+  },
+  {
+   "name": "Kapall Schneestation",
+   "alt": 2098.0,
+   "source": "LWD Tirol",
+   "hs": 41,
+   "d24": 0
+  },
+  {
+   "name": "Burgbach Mauchele",
+   "alt": 2097.0,
+   "source": "LWD Tirol",
+   "hs": 37,
+   "d24": 1
+  },
+  {
+   "name": "Fiss Schneestation",
+   "alt": 2097.0,
+   "source": "LWD Tirol",
+   "hs": 12,
    "d24": 0
   },
   {
@@ -5995,18 +12359,32 @@
    "d24": 0
   },
   {
+   "name": "Karlsbader Hütte",
+   "alt": 2077.0,
+   "source": "LWD Tirol",
+   "hs": 20,
+   "d24": 0
+  },
+  {
    "name": "Mooserboden (2070m) – MooserbodenVerbund",
    "alt": 2070.0,
    "source": "LWD Salzburg",
-   "hs": 14,
-   "d24": 1
+   "hs": 13,
+   "d24": 0
+  },
+  {
+   "name": "Plojen",
+   "alt": 2065.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": 0
   },
   {
    "name": "Sonntagsköpfl",
    "alt": 2060.0,
    "source": "LWD Tirol",
-   "hs": 23,
-   "d24": 0
+   "hs": 22,
+   "d24": -1
   },
   {
    "name": "Neukirchen - Wildkogel",
@@ -6023,25 +12401,60 @@
    "d24": 0
   },
   {
+   "name": "Lizumer Boden",
+   "alt": 2040.0,
+   "source": "LWD Tirol",
+   "hs": 21,
+   "d24": 1
+  },
+  {
+   "name": "Alpeiner Bach (Wasserfassung)",
+   "alt": 2039.0,
+   "source": "LWD Tirol",
+   "hs": 32,
+   "d24": 1
+  },
+  {
+   "name": "Falkaunsalpe",
+   "alt": 2038.0,
+   "source": "LWD Tirol",
+   "hs": 36,
+   "d24": 0
+  },
+  {
    "name": "Feuersang Hauptmessfeld (2033m) – Feuersang Wind",
    "alt": 2033.0,
    "source": "LWD Salzburg",
-   "hs": 15,
+   "hs": 12,
+   "d24": 0
+  },
+  {
+   "name": "Nachtweide",
+   "alt": 2030.0,
+   "source": "LWD Tirol",
+   "hs": 36,
    "d24": 0
   },
   {
    "name": "Lämmerbichlalm",
    "alt": 2020.0,
    "source": "LWD Tirol",
-   "hs": 39,
-   "d24": -1
+   "hs": 40,
+   "d24": 0
   },
   {
    "name": "Arbeserkogel",
    "alt": 2020.0,
    "source": "LWD Tirol",
    "hs": 9,
-   "d24": -1
+   "d24": 0
+  },
+  {
+   "name": "Kartellboden-Damm",
+   "alt": 2019.0,
+   "source": "LWD Tirol",
+   "hs": 22,
+   "d24": -2
   },
   {
    "name": "Strimskogel 1 Laserscanner Wyssen",
@@ -6054,14 +12467,21 @@
    "name": "Thomaseck Schneestation (2014m) – Thomaseck Windstation",
    "alt": 2014.0,
    "source": "LWD Salzburg",
-   "hs": 27,
+   "hs": 26,
    "d24": 0
+  },
+  {
+   "name": "Kappl Sinsenergampen",
+   "alt": 2012.0,
+   "source": "LWD Tirol",
+   "hs": 42,
+   "d24": 4
   },
   {
    "name": "Hasseck Schneestation (1990m) – Hasseck Windstation",
    "alt": 1990.0,
    "source": "LWD Salzburg",
-   "hs": 11,
+   "hs": 13,
    "d24": 0
   },
   {
@@ -6072,11 +12492,32 @@
    "d24": 0
   },
   {
+   "name": "Medrig-Zeinis",
+   "alt": 1985.0,
+   "source": "LWD Tirol",
+   "hs": 37,
+   "d24": 0
+  },
+  {
+   "name": "Wattener Lizum",
+   "alt": 1970.0,
+   "source": "LWD Tirol",
+   "hs": 17,
+   "d24": 0
+  },
+  {
    "name": "Benzeck 3",
    "alt": 1967.0,
    "source": "LWD Salzburg",
    "hs": 12,
    "d24": null
+  },
+  {
+   "name": "Hintere Fundusalm",
+   "alt": 1960.0,
+   "source": "LWD Tirol",
+   "hs": 21,
+   "d24": 0
   },
   {
    "name": "Schlossalm Schnee (1952m) – Schlossalm Wind",
@@ -6093,10 +12534,59 @@
    "d24": 0
   },
   {
+   "name": "Silberspitze Schneemessung",
+   "alt": 1941.0,
+   "source": "LWD Tirol",
+   "hs": 46,
+   "d24": 0
+  },
+  {
+   "name": "Muttekopfhütte",
+   "alt": 1935.0,
+   "source": "LWD Tirol",
+   "hs": 31,
+   "d24": -1
+  },
+  {
+   "name": "Äußere Rendlalpe",
+   "alt": 1935.0,
+   "source": "LWD Tirol",
+   "hs": 37,
+   "d24": -1
+  },
+  {
    "name": "Happischhaus",
    "alt": 1925.0,
    "source": "LWD Salzburg",
    "hs": 25,
+   "d24": 0
+  },
+  {
+   "name": "Seegrube",
+   "alt": 1921.0,
+   "source": "LWD Tirol",
+   "hs": 31,
+   "d24": 1
+  },
+  {
+   "name": "Assling Compedal",
+   "alt": 1918.0,
+   "source": "LWD Tirol",
+   "hs": 7,
+   "d24": 0
+  },
+  {
+   "name": "Kühtai Längental",
+   "alt": 1917.6,
+   "source": "LWD Tirol",
+   "hs": 27,
+   "d24": -1
+  },
+  {
+   "name": "Hairlachbach (Wasserfassung)",
+   "alt": 1917.0,
+   "source": "LWD Tirol",
+   "hs": 13,
    "d24": 0
   },
   {
@@ -6107,11 +12597,39 @@
    "d24": 0
   },
   {
+   "name": "Dawinalpe",
+   "alt": 1910.0,
+   "source": "LWD Tirol",
+   "hs": 38,
+   "d24": -1
+  },
+  {
+   "name": "Zettersfeld",
+   "alt": 1902.9,
+   "source": "LWD Tirol",
+   "hs": 16,
+   "d24": 0
+  },
+  {
    "name": "Vorderhorn",
    "alt": 1895.0,
    "source": "LWD Salzburg",
-   "hs": 11,
-   "d24": 1
+   "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "Rendl Riffel 1",
+   "alt": 1895.0,
+   "source": "LWD Tirol",
+   "hs": 53,
+   "d24": 0
+  },
+  {
+   "name": "Ganatschalm",
+   "alt": 1890.0,
+   "source": "LWD Tirol",
+   "hs": 31,
+   "d24": -2
   },
   {
    "name": "Lauskopf Schneestation (1887m) – Lauskopf Windstation",
@@ -6145,35 +12663,49 @@
    "name": "Schmittenhöhe Schneestation (1870m) – Schmittenhöhe",
    "alt": 1870.0,
    "source": "LWD Salzburg",
-   "hs": 24,
-   "d24": 0
+   "hs": 25,
+   "d24": 1
   },
   {
    "name": "Schattberg Lahnkendl",
    "alt": 1868.0,
    "source": "LWD Salzburg",
-   "hs": 11,
+   "hs": 12,
    "d24": 0
   },
   {
    "name": "Gamskogelhütte Schneestation (1860m) – Tauernkar",
    "alt": 1860.0,
    "source": "LWD Salzburg",
-   "hs": 14,
+   "hs": 15,
    "d24": 0
   },
   {
    "name": "Feuersang Messfeld3 (1857m) – Feuersang Wind",
    "alt": 1857.0,
    "source": "LWD Salzburg",
-   "hs": 7,
-   "d24": 1
+   "hs": 4,
+   "d24": 0
+  },
+  {
+   "name": "Fiss Urgtal Schneestation",
+   "alt": 1855.0,
+   "source": "LWD Tirol",
+   "hs": 32,
+   "d24": 0
   },
   {
    "name": "Brandberg Kolmhaus",
    "alt": 1845.0,
    "source": "LWD Tirol",
    "hs": 21,
+   "d24": 0
+  },
+  {
+   "name": "Grubigstein Schneestation",
+   "alt": 1841.0,
+   "source": "LWD Tirol",
+   "hs": 16,
    "d24": 0
   },
   {
@@ -6201,14 +12733,14 @@
    "name": "Erfurter Hütte",
    "alt": 1824.0,
    "source": "LWD Tirol",
-   "hs": 25,
-   "d24": 0
+   "hs": 24,
+   "d24": -1
   },
   {
    "name": "Ofenloch Schneestation",
    "alt": 1821.0,
    "source": "LWD Salzburg",
-   "hs": 33,
+   "hs": 32,
    "d24": 0
   },
   {
@@ -6219,11 +12751,32 @@
    "d24": 0
   },
   {
+   "name": "Lichtenberg",
+   "alt": 1803.0,
+   "source": "LWD Tirol",
+   "hs": 28,
+   "d24": -1
+  },
+  {
    "name": "Bruderhof Schneestation (1800m) – Bruderhof Windstation",
    "alt": 1800.0,
    "source": "LWD Salzburg",
    "hs": 28,
    "d24": 1
+  },
+  {
+   "name": "Schlegeis",
+   "alt": 1795.0,
+   "source": "LWD Tirol",
+   "hs": 15,
+   "d24": 0
+  },
+  {
+   "name": "Inzinger Alm [Kaserboden]",
+   "alt": 1790.0,
+   "source": "LWD Tirol",
+   "hs": 10,
+   "d24": -1
   },
   {
    "name": "Sonntagskogel Schneestation (1785m) – Sonntagskogel Windstation",
@@ -6243,14 +12796,14 @@
    "name": "Hochhörndl (1769m) – Reckmoos",
    "alt": 1769.0,
    "source": "LWD Salzburg",
-   "hs": 20,
+   "hs": 21,
    "d24": 0
   },
   {
    "name": "Trischübel",
    "alt": 1764.0,
    "source": "LWD Salzburg",
-   "hs": 16,
+   "hs": 17,
    "d24": 0
   },
   {
@@ -6261,6 +12814,20 @@
    "d24": 0
   },
   {
+   "name": "Wiesjoch",
+   "alt": 1760.0,
+   "source": "LWD Tirol",
+   "hs": 34,
+   "d24": -1
+  },
+  {
+   "name": "Nassereither Alm",
+   "alt": 1750.0,
+   "source": "LWD Tirol",
+   "hs": 20,
+   "d24": 1
+  },
+  {
    "name": "Obertauern Pass",
    "alt": 1746.0,
    "source": "LWD Salzburg",
@@ -6268,10 +12835,24 @@
    "d24": 0
   },
   {
+   "name": "Hahnenkamm (Reutte)",
+   "alt": 1745.0,
+   "source": "LWD Tirol",
+   "hs": 43,
+   "d24": -1
+  },
+  {
    "name": "Kals am Großglockner-Figol",
    "alt": 1742.73,
    "source": "LWD Tirol",
    "hs": 20,
+   "d24": 0
+  },
+  {
+   "name": "Oberhausalm",
+   "alt": 1739.7,
+   "source": "LWD Tirol",
+   "hs": 16,
    "d24": 0
   },
   {
@@ -6285,15 +12866,15 @@
    "name": "Kitzbüheler Horn Schneestation",
    "alt": 1710.0,
    "source": "LWD Tirol",
-   "hs": 24,
-   "d24": 0
+   "hs": 23,
+   "d24": -1
   },
   {
    "name": "Gadenstätt  Schneestation (1708m) – Gadenstätt Windstation",
    "alt": 1708.0,
    "source": "LWD Salzburg",
-   "hs": 18,
-   "d24": 1
+   "hs": 26,
+   "d24": 7
   },
   {
    "name": "Landeggalm",
@@ -6303,10 +12884,24 @@
    "d24": 0
   },
   {
+   "name": "Jöchelspitze",
+   "alt": 1697.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": -1
+  },
+  {
+   "name": "Spiss",
+   "alt": 1674.6,
+   "source": "LWD Tirol",
+   "hs": 0,
+   "d24": 1
+  },
+  {
    "name": "Loassattel",
    "alt": 1674.0,
    "source": "LWD Tirol",
-   "hs": 15,
+   "hs": 16,
    "d24": 0
   },
   {
@@ -6328,21 +12923,49 @@
    "alt": 1665.0,
    "source": "LWD Salzburg",
    "hs": 12,
-   "d24": 1
+   "d24": 0
+  },
+  {
+   "name": "Gepatsch-Damm",
+   "alt": 1651.0,
+   "source": "LWD Tirol",
+   "hs": 10,
+   "d24": 0
   },
   {
    "name": "Blaueishütte",
    "alt": 1650.0,
    "source": "LWD Salzburg",
-   "hs": 23,
+   "hs": 24,
    "d24": 2
+  },
+  {
+   "name": "Magdeburger Hütte",
+   "alt": 1646.0,
+   "source": "LWD Tirol",
+   "hs": 21,
+   "d24": 0
+  },
+  {
+   "name": "Schlicker Alm",
+   "alt": 1645.0,
+   "source": "LWD Tirol",
+   "hs": 26,
+   "d24": 0
   },
   {
    "name": "Tauernhaus",
    "alt": 1640.0,
    "source": "LWD Salzburg",
-   "hs": 3,
-   "d24": 4
+   "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Marienbergalm",
+   "alt": 1640.0,
+   "source": "LWD Tirol",
+   "hs": 4,
+   "d24": 0
   },
   {
    "name": "Katschberg (Passhöhe GeoSphere Austria)",
@@ -6366,10 +12989,31 @@
    "d24": 0
   },
   {
+   "name": "Rauthhütte",
+   "alt": 1605.0,
+   "source": "LWD Tirol",
+   "hs": 29,
+   "d24": 0
+  },
+  {
    "name": "Loferer Alm (1590m) – Schönbühel (GeoSphere Austria)",
    "alt": 1590.0,
    "source": "LWD Salzburg",
    "hs": 18,
+   "d24": 0
+  },
+  {
+   "name": "Maria Waldrast",
+   "alt": 1590.0,
+   "source": "LWD Tirol",
+   "hs": 0,
+   "d24": -1
+  },
+  {
+   "name": "Gries im Sulztal",
+   "alt": 1585.0,
+   "source": "LWD Tirol",
+   "hs": 15,
    "d24": 0
   },
   {
@@ -6380,31 +13024,101 @@
    "d24": 2
   },
   {
+   "name": "Imst-Obermarkter Alm",
+   "alt": 1564.0,
+   "source": "LWD Tirol",
+   "hs": 11,
+   "d24": 0
+  },
+  {
+   "name": "Laterns/Gapfohl",
+   "alt": 1559.0,
+   "source": "GeoSphere",
+   "hs": 18,
+   "d24": 0
+  },
+  {
    "name": "Kastenspitz (1551m) – Kastenspitz Windstation",
    "alt": 1551.0,
    "source": "LWD Salzburg",
-   "hs": 28,
-   "d24": 7
+   "hs": 27,
+   "d24": 4
+  },
+  {
+   "name": "Puitegg",
+   "alt": 1539.0,
+   "source": "LWD Tirol",
+   "hs": 19,
+   "d24": 0
   },
   {
    "name": "Aineckstubn (1532m) – Aineck - Gipfel",
    "alt": 1532.0,
    "source": "LWD Salzburg",
-   "hs": 10,
-   "d24": 4
+   "hs": 9,
+   "d24": 3
+  },
+  {
+   "name": "Krinnenalpe Schneestation",
+   "alt": 1523.0,
+   "source": "LWD Tirol",
+   "hs": 29,
+   "d24": 0
+  },
+  {
+   "name": "Alplhütte",
+   "alt": 1510.0,
+   "source": "LWD Tirol",
+   "hs": 8,
+   "d24": -1
+  },
+  {
+   "name": "Fiss",
+   "alt": 1506.0,
+   "source": "LWD Tirol",
+   "hs": 5,
+   "d24": 0
+  },
+  {
+   "name": "Hintertux/Zillertal",
+   "alt": 1505.0,
+   "source": "GeoSphere",
+   "hs": 14,
+   "d24": 0
   },
   {
    "name": "Zwölferhorn (1485m) – Zwölferhorn Windstation",
    "alt": 1485.0,
    "source": "LWD Salzburg",
-   "hs": 19,
-   "d24": 1
+   "hs": 18,
+   "d24": 0
+  },
+  {
+   "name": "Warth",
+   "alt": 1478.0,
+   "source": "GeoSphere",
+   "hs": 8,
+   "d24": 0
   },
   {
    "name": "Enzinger Boden Krafthaus OEBB",
    "alt": 1473.0,
    "source": "LWD Salzburg",
    "hs": 2,
+   "d24": 0
+  },
+  {
+   "name": "Navis Kerschbaumsiedlung",
+   "alt": 1473.0,
+   "source": "LWD Tirol",
+   "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Schmirn",
+   "alt": 1464.0,
+   "source": "GeoSphere",
+   "hs": 8,
    "d24": 0
   },
   {
@@ -6415,10 +13129,17 @@
    "d24": 1
   },
   {
+   "name": "Flattnitz",
+   "alt": 1437.0,
+   "source": "GeoSphere",
+   "hs": 18,
+   "d24": 0
+  },
+  {
    "name": "Kühroint",
    "alt": 1420.0,
    "source": "LWD Salzburg",
-   "hs": 12,
+   "hs": 11,
    "d24": 0
   },
   {
@@ -6426,6 +13147,13 @@
    "alt": 1415.0,
    "source": "LWD Tirol",
    "hs": 0,
+   "d24": -1
+  },
+  {
+   "name": "Brenner Neu",
+   "alt": 1412.0,
+   "source": "GeoSphere",
+   "hs": 9,
    "d24": 0
   },
   {
@@ -6436,10 +13164,31 @@
    "d24": 0
   },
   {
+   "name": "St.Jakob/Defereggen",
+   "alt": 1383.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "Sölden",
+   "alt": 1382.0,
+   "source": "LWD Tirol",
+   "hs": 3,
+   "d24": 0
+  },
+  {
    "name": "Fieberbrunn-Reckmoos",
    "alt": 1379.0,
    "source": "LWD Tirol",
    "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Boden",
+   "alt": 1355.0,
+   "source": "LWD Tirol",
+   "hs": 11,
    "d24": 0
   },
   {
@@ -6450,6 +13199,20 @@
    "d24": 0
   },
   {
+   "name": "Berwang",
+   "alt": 1338.0,
+   "source": "LWD Tirol",
+   "hs": 8,
+   "d24": 0
+  },
+  {
+   "name": "Nauders",
+   "alt": 1330.0,
+   "source": "GeoSphere",
+   "hs": 7,
+   "d24": 0
+  },
+  {
    "name": "Ackernalm",
    "alt": 1323.6,
    "source": "LWD Tirol",
@@ -6457,10 +13220,31 @@
    "d24": 0
   },
   {
+   "name": "Johannestal",
+   "alt": 1307.6,
+   "source": "LWD Tirol",
+   "hs": 11,
+   "d24": 0
+  },
+  {
+   "name": "St.Anton/Arlberg",
+   "alt": 1304.0,
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
+  },
+  {
    "name": "Stolzalpe",
    "alt": 1291.0,
    "source": "GeoSphere",
    "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "Kaunertal Vergötschen",
+   "alt": 1269.0,
+   "source": "LWD Tirol",
+   "hs": 9,
    "d24": 0
   },
   {
@@ -6478,17 +13262,38 @@
    "d24": 0
   },
   {
+   "name": "Schroecken",
+   "alt": 1244.0,
+   "source": "GeoSphere",
+   "hs": 11,
+   "d24": 0
+  },
+  {
    "name": "Brunftbergtiefe",
    "alt": 1240.0,
    "source": "LWD Salzburg",
-   "hs": 8,
-   "d24": 1
+   "hs": 7,
+   "d24": 0
+  },
+  {
+   "name": "Langen/Arlberg",
+   "alt": 1221.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 0
   },
   {
    "name": "Ramsau/Dachstein",
    "alt": 1207.0,
    "source": "GeoSphere",
    "hs": 9,
+   "d24": 0
+  },
+  {
+   "name": "Gries im Sellrain",
+   "alt": 1200.0,
+   "source": "LWD Tirol",
+   "hs": 6,
    "d24": 0
   },
   {
@@ -6499,6 +13304,13 @@
    "d24": 0
   },
   {
+   "name": "Seefeld",
+   "alt": 1182.0,
+   "source": "GeoSphere",
+   "hs": 7,
+   "d24": 0
+  },
+  {
    "name": "Brentenjoch",
    "alt": 1166.0,
    "source": "LWD Tirol",
@@ -6506,11 +13318,39 @@
    "d24": 0
   },
   {
+   "name": "Leutasch Kirchplatzl",
+   "alt": 1135.0,
+   "source": "LWD Tirol",
+   "hs": 2,
+   "d24": 1
+  },
+  {
    "name": "Stillup",
    "alt": 1130.0,
    "source": "LWD Tirol",
-   "hs": 3,
+   "hs": 2,
    "d24": 2
+  },
+  {
+   "name": "Tannheim",
+   "alt": 1100.0,
+   "source": "GeoSphere",
+   "hs": 6,
+   "d24": 1
+  },
+  {
+   "name": "Holzgau",
+   "alt": 1092.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "Ammerwald",
+   "alt": 1090.0,
+   "source": "LWD Tirol",
+   "hs": 2,
+   "d24": 1
   },
   {
    "name": "Doellach",
@@ -6530,7 +13370,28 @@
    "name": "Ackerschneid (1039m) – Ackerschneid Windstation",
    "alt": 1039.0,
    "source": "LWD Salzburg",
-   "hs": 4,
+   "hs": 5,
+   "d24": 0
+  },
+  {
+   "name": "Umhausen",
+   "alt": 1035.0,
+   "source": "GeoSphere",
+   "hs": 8,
+   "d24": 0
+  },
+  {
+   "name": "Brand",
+   "alt": 1029.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 0
+  },
+  {
+   "name": "See im Paznaun",
+   "alt": 1027.0,
+   "source": "LWD Tirol",
+   "hs": 1,
    "d24": 0
   },
   {
@@ -6541,18 +13402,32 @@
    "d24": 0
   },
   {
+   "name": "Sulzberg",
+   "alt": 1016.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
+  },
+  {
    "name": "Krimml",
    "alt": 1009.0,
    "source": "GeoSphere",
    "hs": 7,
-   "d24": 1
+   "d24": 0
+  },
+  {
+   "name": "Neustift/Milders",
+   "alt": 1007.0,
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 0
   },
   {
    "name": "Kleinarl (999,7m)",
    "alt": 999.7,
    "source": "LWD Salzburg",
    "hs": 8,
-   "d24": 2
+   "d24": 1
   },
   {
    "name": "Ginzling",
@@ -6560,6 +13435,13 @@
    "source": "LWD Tirol",
    "hs": 1,
    "d24": 1
+  },
+  {
+   "name": "Gaschurn",
+   "alt": 985.0,
+   "source": "GeoSphere",
+   "hs": 2,
+   "d24": 0
   },
   {
    "name": "Saalbach (GeoSphere Austria)",
@@ -6573,6 +13455,13 @@
    "alt": 962.0,
    "source": "GeoSphere",
    "hs": 6,
+   "d24": 0
+  },
+  {
+   "name": "Dürrachsperre",
+   "alt": 946.0,
+   "source": "LWD Tirol",
+   "hs": 13,
    "d24": 0
   },
   {
@@ -6590,7 +13479,28 @@
    "d24": 0
   },
   {
+   "name": "Hinterriß",
+   "alt": 927.0,
+   "source": "LWD Tirol",
+   "hs": 2,
+   "d24": 0
+  },
+  {
+   "name": "Rinn",
+   "alt": 924.0,
+   "source": "GeoSphere",
+   "hs": 10,
+   "d24": 1
+  },
+  {
    "name": "Brandenberg",
+   "alt": 920.0,
+   "source": "LWD Tirol",
+   "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Telfes im Stubai",
    "alt": 920.0,
    "source": "LWD Tirol",
    "hs": 0,
@@ -6600,7 +13510,14 @@
    "name": "Alpelwand",
    "alt": 913.0,
    "source": "LWD Salzburg",
-   "hs": 7,
+   "hs": 9,
+   "d24": 0
+  },
+  {
+   "name": "St Martin in Gnadenwald",
+   "alt": 875.0,
+   "source": "LWD Tirol",
+   "hs": 1,
    "d24": 0
   },
   {
@@ -6608,6 +13525,20 @@
    "alt": 868.3,
    "source": "LWD Tirol",
    "hs": 6,
+   "d24": 0
+  },
+  {
+   "name": "Reutte",
+   "alt": 841.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Schoppernau",
+   "alt": 839.0,
+   "source": "GeoSphere",
+   "hs": 7,
    "d24": 0
   },
   {
@@ -6625,11 +13556,25 @@
    "d24": 0
   },
   {
+   "name": "Fraxern",
+   "alt": 807.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
+  },
+  {
    "name": "Kirchberg in Tirol",
    "alt": 799.0,
    "source": "LWD Tirol",
    "hs": 1,
    "d24": 1
+  },
+  {
+   "name": "Landeck",
+   "alt": 796.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
   },
   {
    "name": "Mittersill",
@@ -6646,10 +13591,24 @@
    "d24": 0
   },
   {
+   "name": "Alberschwende",
+   "alt": 715.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
+  },
+  {
    "name": "Abtenau",
    "alt": 709.0,
    "source": "GeoSphere",
    "hs": 4,
+   "d24": 0
+  },
+  {
+   "name": "Weitensfeld",
+   "alt": 704.0,
+   "source": "GeoSphere",
+   "hs": 5,
    "d24": 0
   },
   {
@@ -6665,6 +13624,20 @@
    "source": "GeoSphere",
    "hs": 2,
    "d24": 2
+  },
+  {
+   "name": "Obervellach",
+   "alt": 688.0,
+   "source": "GeoSphere",
+   "hs": 7,
+   "d24": 0
+  },
+  {
+   "name": "Lienz",
+   "alt": 661.0,
+   "source": "GeoSphere",
+   "hs": 3,
+   "d24": 0
   },
   {
    "name": "Walchsee-Kaiserwinkl",
@@ -6705,8 +13678,15 @@
    "name": "Bischofshofen",
    "alt": 550.0,
    "source": "GeoSphere",
-   "hs": 7,
-   "d24": 1
+   "hs": 6,
+   "d24": 0
+  },
+  {
+   "name": "Spittal/Drau",
+   "alt": 542.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
   },
   {
    "name": "Jenbach",
@@ -6746,6 +13726,13 @@
   {
    "name": "Salzburg-Flughafen",
    "alt": 430.0,
+   "source": "GeoSphere",
+   "hs": 0,
+   "d24": 0
+  },
+  {
+   "name": "Dornbirn",
+   "alt": 407.0,
    "source": "GeoSphere",
    "hs": 0,
    "d24": 0
