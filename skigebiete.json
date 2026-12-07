@@ -1,0 +1,22 @@
+[
+  {"id": "feuerkogel",   "name": "Feuerkogel / Ebensee",            "region": "Salzkammergut", "lat": 47.815, "lon": 13.725, "top": 1625},
+  {"id": "krippenstein", "name": "Dachstein Krippenstein",          "region": "Salzkammergut", "lat": 47.525, "lon": 13.690, "top": 2100},
+  {"id": "dachsteinwest","name": "Dachstein West (Gosau/Russbach)", "region": "Salzkammergut", "lat": 47.560, "lon": 13.470, "top": 1600},
+  {"id": "katrin",       "name": "Katrin / Bad Ischl",              "region": "Salzkammergut", "lat": 47.690, "lon": 13.620, "top": 1400},
+  {"id": "loser",        "name": "Loser / Altaussee",               "region": "Salzkammergut", "lat": 47.660, "lon": 13.770, "top": 1800},
+  {"id": "tauplitz",     "name": "Tauplitz",                        "region": "Salzkammergut", "lat": 47.570, "lon": 14.000, "top": 2000},
+  {"id": "obertauern",   "name": "Obertauern",                      "region": "Salzburg",      "lat": 47.250, "lon": 13.560, "top": 2300},
+  {"id": "snowspace",    "name": "Flachau / Wagrain / Zauchensee",  "region": "Salzburg",      "lat": 47.320, "lon": 13.420, "top": 2190},
+  {"id": "gastein",      "name": "Gastein / Großarl",               "region": "Salzburg",      "lat": 47.130, "lon": 13.130, "top": 2690},
+  {"id": "hochkoenig",   "name": "Hochkönig",                       "region": "Salzburg",      "lat": 47.400, "lon": 13.070, "top": 1900},
+  {"id": "saalbach",     "name": "Saalbach Hinterglemm Leogang",    "region": "Salzburg",      "lat": 47.380, "lon": 12.600, "top": 2100},
+  {"id": "schmitten",    "name": "Schmitten / Zell am See",         "region": "Salzburg",      "lat": 47.330, "lon": 12.740, "top": 2000},
+  {"id": "kitzsteinhorn","name": "Kitzsteinhorn / Kaprun",          "region": "Salzburg",      "lat": 47.190, "lon": 12.690, "top": 3029},
+  {"id": "lofer",        "name": "Lofer Almenwelt",                 "region": "Salzburg",      "lat": 47.600, "lon": 12.650, "top": 1750},
+  {"id": "steinplatte",  "name": "Steinplatte / Waidring",          "region": "Tirol",         "lat": 47.620, "lon": 12.570, "top": 1860},
+  {"id": "fieberbrunn",  "name": "Fieberbrunn",                     "region": "Tirol",         "lat": 47.460, "lon": 12.550, "top": 2020},
+  {"id": "kitzbuehel",   "name": "KitzSki / Kitzbühel",             "region": "Tirol",         "lat": 47.430, "lon": 12.370, "top": 2000},
+  {"id": "skiwelt",      "name": "SkiWelt Wilder Kaiser",           "region": "Tirol",         "lat": 47.490, "lon": 12.240, "top": 1950},
+  {"id": "skijuwel",     "name": "Ski Juwel Alpbach Wildschönau",   "region": "Tirol",         "lat": 47.400, "lon": 12.000, "top": 2025},
+  {"id": "gerlos",       "name": "Zillertal Arena (Gerlos/Krimml)", "region": "Tirol",         "lat": 47.230, "lon": 12.060, "top": 2500}
+]

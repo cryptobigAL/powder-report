@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Powder Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: nüchterner Messbericht für den Morgen vor dem Skitag
+   IDEA: Lawinen-Messstationsblatt, gerankt nach Neuschnee
+   PICTURE: Neuschnee-Balken je Skigebiet + 14-Tage-Schneehöhe als Linie
+   COLOUR/TYPE: Nacht-Navy, Schnee-Weiß, Eis-Türkis, Gelb für Top-Spot; Red Hat
+   LAYOUT: Kopf mit Befund, Region-Filter, Karten-Liste, Stationen & Methode unten */
+:root{--bg:#0b1433;--card:#121e45;--line:#22305e;--ink:#eef3ff;--mut:#9fb0d9;--ice:#4fc1c6;--top:#f7e463;--warn:#e8452c;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Red Hat Display",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px max(4vw,14px) 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:6px 0 8px;text-wrap:balance}
+.meta{color:var(--mut);font-size:14px}
+.find{margin:14px 0 0;font-size:17px}
+.find b{color:var(--top)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 12px}
+.tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ice);color:#06202a;border-color:var(--ice)}
+.tabs button:focus-visible{outline:2px solid var(--top);outline-offset:2px}
+</style>
+<div class="wrap">
+<header>
+  <div class="meta" id="stamp">Lade Messwerte …</div>
+  <h1 id="title">Powder Report</h1>
+  <div class="meta">Offizielle Messstationen · GeoSphere Austria &amp; Lawinenwarndienst Tirol · Schneehöhe im Flachfeld</div>
+  <p class="find" id="find"></p>
+</header>
+<nav class="tabs" id="tabs" aria-label="Region"></nav>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;margin:10px 0}
+.card.best{border-color:var(--top)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start}
+.card h2{font-size:19px;line-height:1.2;margin:0}
+.reg{color:var(--mut);font-size:13px}
+.big{font-size:clamp(30px,8vw,40px);line-height:1;text-align:right;white-space:nowrap}
+.big small{font:600 13px "Red Hat Text",sans-serif;color:var(--mut);display:block;margin-top:4px}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:10px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ice),var(--top))}
+.kpis{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut)}
+.kpis b{color:var(--ink);font-weight:600}
+.spark{display:block;width:100%;height:46px;margin-top:8px}
+.st{font-size:13px;color:var(--mut);margin-top:6px}
+.st a{color:var(--ice)}
+.stale{color:var(--warn);font-weight:600}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--ice);font-size:14px;min-height:32px}
+.mini{width:100%;border-collapse:collapse;font-size:13px;margin-top:4px}
+.mini td{padding:4px 4px;border-top:1px solid var(--line)}
+.mini td.n{text-align:right;white-space:nowrap}
+</style>
+<main id="list"></main>
+
+<style>
+.box{margin-top:28px;border-top:1px solid var(--line);padding-top:16px;font-size:15px;color:var(--mut)}
+.box h2{font-size:20px;color:var(--ink);margin:0 0 8px}
+.box li{margin:4px 0}
+.box a{color:var(--ice)}
+.scroll{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th,.tbl td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tbl .n{text-align:right;white-space:nowrap}
+pre{white-space:pre-wrap;font-size:12px;color:var(--mut)}
+</style>
+<section class="box">
+  <h2>So liest du den Report</h2>
+  <ul>
+    <li><b>Neuschnee 24 h</b> = Zunahme der gemessenen Schneehöhe an der Station. Frischer Schnee setzt sich, der echte Neuschnee liegt daher oft etwas höher.</li>
+    <li><b>7 Tage</b> = Summe der täglichen Zunahmen (07:00-Stichwert). Das ist dein Track-Record.</li>
+    <li>Stationen messen windgeschützt im Flachfeld. Nordhänge haben meist mehr, Kämme und Südhänge weniger.</li>
+    <li>Viel Neuschnee + Wind = Lawinengefahr. Vor jedem Freeride-Tag: <a href="https://lawinen.report">lawinen.report</a> (Tirol), <a href="https://lawine.salzburg.at">lawine.salzburg.at</a>, <a href="https://oberoesterreich.avalanche-warnings.eu">LWD Oberösterreich</a>, <a href="https://www.lawine-steiermark.at">LWD Steiermark</a>.</li>
+  </ul>
+  <details><summary>Alle Stationen im Gebiet</summary><div class="scroll"><table class="tbl" id="all"></table></div></details>
+  <details><summary>Technisches Protokoll</summary><pre id="log"></pre></details>
+</section>
+</div>
+
+<script>
+{
+const D=/*__DATA__*/null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cm=v=>v==null?'–':(v>0?'+':'')+v+' cm';
+const regions=['Alle','Salzkammergut','Salzburg','Tirol'];
+let cur='Alle';
+try{const h=location.hash.slice(1);if(regions.map(r=>r.toLowerCase()).includes(h))cur=regions.find(r=>r.toLowerCase()===h)}catch(e){}
+
+function spark(hist){
+  const v=hist.map(h=>h[1]);const ok=v.filter(x=>x!=null);if(ok.length<2)return '';
+  const mx=Math.max(...ok),mn=Math.min(...ok),W=300,H=46,r=(mx-mn)||1;
+  const pts=v.map((x,i)=>x==null?null:[i*(W/(v.length-1)),H-4-((x-mn)/r)*(H-10)]).filter(Boolean);
+  const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+  const last=pts[pts.length-1];
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="Schneehöhe 14 Tage: ${mn} bis ${mx} cm"><path d="${d}" fill="none" stroke="#4fc1c6" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${last[0]}" cy="${last[1]}" r="3" fill="#f7e463"/></svg>`;
+}
+
+function render(){
+  if(!D){document.getElementById('stamp').textContent='Noch keine Daten.';return}
+  document.getElementById('stamp').textContent='Stand '+D.generated+' Uhr';
+  const areas=D.areas.filter(a=>cur==='Alle'||a.area.region===cur);
+  const live=D.areas.filter(a=>a.main&&!a.main.stale);
+  const best=live[0];
+  document.getElementById('title').textContent=best&&best.main.d24>0?`${best.area.name}: ${cm(best.main.d24)} in 24 h`:'Powder Report';
+  const top3=live.slice(0,3).map(a=>`<b>${esc(a.area.name)}</b> ${esc(cm(a.main.d24))}`).join(' · ');
+  document.getElementById('find').innerHTML=top3?'Am meisten Neuschnee: '+top3:'';
+  const mxd=Math.max(10,...live.map(a=>Math.max(a.main.d24||0,a.main.d72||0)));
+  document.getElementById('list').innerHTML=areas.map(a=>{
+    const m=a.main;
+    if(!m)return `<article class="card"><h2>${esc(a.area.name)}</h2><div class="st">Keine Messstation mit Schneehöhe im Umkreis gefunden.</div></article>`;
+    const isBest=best&&a===best;
+    const rows=a.stations.map(s=>`<tr><td>${esc(s.name)} <span class="reg">${esc(s.source)}</span></td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'} cm</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');
+    return `<article class="card${isBest?' best':''}">
+      <div class="row"><div><h2>${esc(a.area.name)}</h2><div class="reg">${esc(a.area.region)} · Berg bis ${a.area.top} m</div></div>
+      <div class="big">${esc(cm(m.d24))}<small>Neuschnee 24 h</small></div></div>
+      <div class="bar"><i style="width:${Math.max(0,Math.min(100,(m.d24||0)/mxd*100))}%"></i></div>
+      <div class="kpis"><span>Schneehöhe <b>${m.hs} cm</b></span><span>48 h <b>${esc(cm(m.d48))}</b></span><span>72 h <b>${esc(cm(m.d72))}</b></span><span>7 Tage <b>${esc(cm(m.new7))}</b></span></div>
+      ${spark(m.hist)}
+      <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
+      <details><summary>Alle Stationen hier</summary><table class="mini">${rows}</table></details>
+    </article>`}).join('');
+  document.getElementById('all').innerHTML='<tr><th>Station</th><th>Quelle</th><th class="n">Höhe</th><th class="n">HS</th><th class="n">24 h</th></tr>'+
+    D.all_stations.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.source)}</td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'}</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');
+  document.getElementById('log').textContent=(D.log||[]).join('\n');
+  document.getElementById('tabs').innerHTML=regions.map(r=>`<button type="button" data-r="${r}" aria-pressed="${r===cur}">${r}</button>`).join('');
+}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.r;try{history.replaceState(null,'','#'+cur.toLowerCase())}catch(x){}render()});
+render();
+}
+</script>
+</body>
+</html>
