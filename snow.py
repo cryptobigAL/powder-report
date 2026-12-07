@@ -317,7 +317,8 @@ def assign(areas, stations):
                 cands.append((dist, key, s))
         berg = [c for c in cands if (c[2]["alt"] or 0) >= 1300 and (c[2]["alt"] or 0) <= a["top"] + 500 and c[0] <= 14]
         no_d24 = lambda st: st["source"] != "GeoSphere" and st.get("hsd24") is None
-        berg.sort(key=lambda c: (no_d24(c[2]), c[0] > 8, -(c[2]["alt"] or 0), c[0]))
+        tier = lambda d: 0 if d <= 5 else (1 if d <= 10 else 2)
+        berg.sort(key=lambda c: (no_d24(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
         rest = sorted(cands, key=lambda c: c[0])
         chosen, seen = [], set()
         for c in berg[:2] + rest:

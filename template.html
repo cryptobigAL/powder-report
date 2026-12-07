@@ -80,6 +80,7 @@ pre{white-space:pre-wrap;font-size:12px;color:var(--mut)}
   <ul>
     <li><b>Neuschnee 24 h</b> = Zunahme der gemessenen Schneehöhe an der Station. Frischer Schnee setzt sich, der echte Neuschnee liegt daher oft etwas höher.</li>
     <li><b>7 Tage</b> = Summe der täglichen Zunahmen (07:00-Stichwert). Das ist dein Track-Record.</li>
+    <li>Vorarlberg: Der Lawinenwarndienst Vorarlberg veröffentlicht keine offenen Messdaten. Dort zählen GeoSphere-Stationen und die nächsten Tiroler Stationen.</li>
     <li>Stationen messen windgeschützt im Flachfeld. Nordhänge haben meist mehr, Kämme und Südhänge weniger.</li>
     <li>Viel Neuschnee + Wind = Lawinengefahr. Vor jedem Freeride-Tag: <a href="https://lawinen.report">lawinen.report</a> (Tirol), <a href="https://lawine.salzburg.at">lawine.salzburg.at</a>, <a href="https://oberoesterreich.avalanche-warnings.eu">LWD Oberösterreich</a>, <a href="https://www.lawine-steiermark.at">LWD Steiermark</a>, <a href="https://warndienste.cnv.at/dibos/lawine/index.html">LWD Vorarlberg</a>.</li>
   </ul>
@@ -128,6 +129,7 @@ function render(){
       <div class="kpis"><span>Schneehöhe <b>${m.hs} cm</b></span><span>48 h <b>${esc(cm(m.d48))}</b></span><span>72 h <b>${esc(cm(m.d72))}</b></span><span>7 Tage <b>${esc(cm(m.new7))}</b></span></div>
       ${spark(m.hist)}
       <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
+      ${m.dist>10&&(m.alt||0)>=1300?'<div class="st stale">Nächste Bergstation ist '+m.dist+' km entfernt – nur grober Richtwert.</div>':''}
       ${(m.alt||0)<1300?'<div class="st stale">Keine Bergstation mit aktuellen Daten in der Nähe. Wert stammt aus dem Tal, am Berg liegt mehr.</div>':''}
       <details><summary>Alle Stationen hier</summary><table class="mini">${rows}</table></details>
     </article>`}).join('');
