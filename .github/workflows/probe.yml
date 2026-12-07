@@ -6,13 +6,8 @@ jobs:
     steps:
       - run: |
           set +e
-          curl -sL -m 30 https://at-06.lawinen-warnung.eu/weather/stations -o /tmp/h
-          js=$(grep -oE '/assets/main-[^"]+\.js' /tmp/h | head -1); curl -sL -m 30 "https://at-06.lawinen-warnung.eu$js" -o /tmp/j
-          grep -oE '.{0,140}(weather_stations|stations\.geojson|lawinen-warnung\.eu|static\.).{0,140}' /tmp/j | head -25
-          echo "=== charts"; for n in Krippenstein Feuerkogel Zwieselalm Katrin Loser; do curl -sI -m 20 "https://www.bogner-lehner.eu/content/stationen/chart/grafik3T/$n.png" | grep -iE 'HTTP/|last-modified|content-length'; done
-          echo "=== chart dir"; curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/chart/grafik3T/ | grep -oE 'href="[^"]+\.png".{0,80}' | head -40
-          echo "=== steiermark static geojson dates"; curl -s -m 30 https://static.lawinen-warnung.eu/weather_stations/stations.geojson | python3 -c "
-          import json,sys,collections;d=json.load(sys.stdin);c=collections.Counter((f['properties'].get('date') or '')[:10] for f in d['features']);print(c.most_common(8))
+          for r in at-04 at-05 at-06; do for path in weather_stations/stations.geojson weather/stations.geojson stations.geojson; do u="https://static.$r.lawinen-warnung.eu/$path"; code=$(curl -s -m 25 -o /tmp/g -w "%{http_code} %{size_download}" "$u"); echo "$u -> $code"; if [ "${code%% *}" = 200 ]; then python3 -c "
+          import json,collections;d=json.load(open('/tmp/g'));c=collections.Counter((f['properties'].get('date') or '')[:10] for f in d['features']);print(len(d['features']),c.most_common(4))
           for f in d['features']:
             p=f['properties']
-            if any(k in p.get('name','') for k in ['Loser','Tauplitz','Krippenstein','Feuerkogel','Hunerkogel','Planneralm']): print(p.get('name'),p.get('date'),p.get('HS'),p.get('operator'))"
+            if any(k in p.get('name','') for k in ['Loser','Tauplitz','Krippenstein','Feuerkogel','Hunerkogel','Zwieselalm','Katrin']): print(' ',p.get('name'),p.get('date'),'HS',p.get('HS'),'HSD24',p.get('HSD24'))" 2>&1 | head -20; fi; done; done
