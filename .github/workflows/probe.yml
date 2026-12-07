@@ -6,8 +6,13 @@ jobs:
     steps:
       - run: |
           set +e
-          echo "=== ein"; curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/weatherStation.ein -o /tmp/e -w "HTTP %{http_code} %{content_type} %{size_download}\n"; head -c 1500 /tmp/e; echo
-          curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/ | head -c 1700; echo
           curl -sL -m 30 https://at-06.lawinen-warnung.eu/weather/stations -o /tmp/h
-          for js in $(grep -oE '/assets/[^"]+\.js' /tmp/h | sort -u); do curl -sL -m 30 "https://at-06.lawinen-warnung.eu$js" -o /tmp/j; echo "== $js $(wc -c </tmp/j)"; grep -oE '"https?://[^"]*"' /tmp/j | grep -iE 'station|weather|static|api|geojson|json' | sort -u | head -30; grep -oE '.{0,80}stations\.geojson.{0,80}' /tmp/j | head -5; done
-          echo "=== config"; for u in https://at-06.lawinen-warnung.eu/config.json https://at-06.lawinen-warnung.eu/assets/config.json; do curl -sL -m 20 "$u" | head -c 800; echo; done
+          js=$(grep -oE '/assets/main-[^"]+\.js' /tmp/h | head -1); curl -sL -m 30 "https://at-06.lawinen-warnung.eu$js" -o /tmp/j
+          grep -oE '.{0,140}(weather_stations|stations\.geojson|lawinen-warnung\.eu|static\.).{0,140}' /tmp/j | head -25
+          echo "=== charts"; for n in Krippenstein Feuerkogel Zwieselalm Katrin Loser; do curl -sI -m 20 "https://www.bogner-lehner.eu/content/stationen/chart/grafik3T/$n.png" | grep -iE 'HTTP/|last-modified|content-length'; done
+          echo "=== chart dir"; curl -sL -m 30 https://www.bogner-lehner.eu/content/stationen/chart/grafik3T/ | grep -oE 'href="[^"]+\.png".{0,80}' | head -40
+          echo "=== steiermark static geojson dates"; curl -s -m 30 https://static.lawinen-warnung.eu/weather_stations/stations.geojson | python3 -c "
+          import json,sys,collections;d=json.load(sys.stdin);c=collections.Counter((f['properties'].get('date') or '')[:10] for f in d['features']);print(c.most_common(8))
+          for f in d['features']:
+            p=f['properties']
+            if any(k in p.get('name','') for k in ['Loser','Tauplitz','Krippenstein','Feuerkogel','Hunerkogel','Planneralm']): print(p.get('name'),p.get('date'),p.get('HS'),p.get('operator'))"
