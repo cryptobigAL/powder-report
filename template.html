@@ -35,7 +35,7 @@ header h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:6px 0 8px;text-
 <header>
   <div class="meta" id="stamp">Lade Messwerte …</div>
   <h1 id="title">Powder Report</h1>
-  <div class="meta">Offizielle Messstationen · GeoSphere Austria &amp; Lawinenwarndienst Tirol · Schneehöhe im Flachfeld</div>
+  <div class="meta">Offizielle Messstationen · GeoSphere Austria &amp; Lawinenwarndienste Salzburg und Tirol · Schneehöhe im Flachfeld</div>
   <p class="find" id="find"></p>
 </header>
 <nav class="tabs" id="tabs" aria-label="Region"></nav>
@@ -81,7 +81,7 @@ pre{white-space:pre-wrap;font-size:12px;color:var(--mut)}
     <li><b>Neuschnee 24 h</b> = Zunahme der gemessenen Schneehöhe an der Station. Frischer Schnee setzt sich, der echte Neuschnee liegt daher oft etwas höher.</li>
     <li><b>7 Tage</b> = Summe der täglichen Zunahmen (07:00-Stichwert). Das ist dein Track-Record.</li>
     <li>Stationen messen windgeschützt im Flachfeld. Nordhänge haben meist mehr, Kämme und Südhänge weniger.</li>
-    <li>Viel Neuschnee + Wind = Lawinengefahr. Vor jedem Freeride-Tag: <a href="https://lawinen.report">lawinen.report</a> (Tirol), <a href="https://lawine.salzburg.at">lawine.salzburg.at</a>, <a href="https://oberoesterreich.avalanche-warnings.eu">LWD Oberösterreich</a>, <a href="https://www.lawine-steiermark.at">LWD Steiermark</a>.</li>
+    <li>Viel Neuschnee + Wind = Lawinengefahr. Vor jedem Freeride-Tag: <a href="https://lawinen.report">lawinen.report</a> (Tirol), <a href="https://lawine.salzburg.at">lawine.salzburg.at</a>, <a href="https://oberoesterreich.avalanche-warnings.eu">LWD Oberösterreich</a>, <a href="https://www.lawine-steiermark.at">LWD Steiermark</a>, <a href="https://warndienste.cnv.at/dibos/lawine/index.html">LWD Vorarlberg</a>.</li>
   </ul>
   <details><summary>Alle Stationen im Gebiet</summary><div class="scroll"><table class="tbl" id="all"></table></div></details>
   <details><summary>Technisches Protokoll</summary><pre id="log"></pre></details>
@@ -93,9 +93,9 @@ pre{white-space:pre-wrap;font-size:12px;color:var(--mut)}
 const D=/*__DATA__*/null;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cm=v=>v==null?'–':(v>0?'+':'')+v+' cm';
-const regions=['Alle','Salzkammergut','Salzburg','Tirol'];
+const regions=['Alle','Salzkammergut','Salzburg','Tirol Ost','Tirol West','Vorarlberg'];
 let cur='Alle';
-try{const h=location.hash.slice(1);if(regions.map(r=>r.toLowerCase()).includes(h))cur=regions.find(r=>r.toLowerCase()===h)}catch(e){}
+try{const h=location.hash.slice(1);const f=regions.find(r=>r.toLowerCase().replace(' ','-')===h);if(f)cur=f}catch(e){}
 
 function spark(hist){
   const v=hist.map(h=>h[1]);const ok=v.filter(x=>x!=null);if(ok.length<2)return '';
@@ -136,7 +136,7 @@ function render(){
   document.getElementById('log').textContent=(D.log||[]).join('\n');
   document.getElementById('tabs').innerHTML=regions.map(r=>`<button type="button" data-r="${r}" aria-pressed="${r===cur}">${r}</button>`).join('');
 }
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.r;try{history.replaceState(null,'','#'+cur.toLowerCase())}catch(x){}render()});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.r;try{history.replaceState(null,'','#'+cur.toLowerCase().replace(' ','-'))}catch(x){}render()});
 render();
 }
 </script>

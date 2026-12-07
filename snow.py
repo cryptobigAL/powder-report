@@ -10,7 +10,7 @@ TZ = ZoneInfo("Europe/Vienna")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 DOCS = os.path.join(ROOT, "docs")
-BBOX = dict(lat_min=46.95, lat_max=47.95, lon_min=11.70, lon_max=14.30)
+BBOX = dict(lat_min=46.75, lat_max=47.95, lon_min=9.50, lon_max=14.30)
 GS = "https://dataset.api.hub.geosphere.at/v1/station"
 LWD_GEOJSON = [  # (url, quelle, link)
     ("https://static.avalanche.report/weather_stations/stations.geojson", "LWD Tirol", "https://lawinen.report/weather/stations"),
