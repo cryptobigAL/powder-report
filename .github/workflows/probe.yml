@@ -6,8 +6,11 @@ jobs:
     steps:
       - run: |
           set +e
-          for id in 1504 1542 186 1262; do echo "== $id"; curl -s -m 30 "https://lawis.at/lawis_api/v2_3/station/$id" | python3 -c "import json,sys;d=json.load(sys.stdin);d.pop('charts',None);print(json.dumps(d,ensure_ascii=False)[:2500])"; done
-          curl -s -m 30 "https://lawis.at/lawis_api/v2_3/station/1542" | python3 -c "import json,sys;print(json.dumps(json.load(sys.stdin).get('charts'))[:800])"
-          for q in "1542?startDate=2026-12-05&endDate=2026-12-07" "1542/2026-12-06" "1542/data?from=2026-12-05" "1542/csv" ; do echo "== $q"; curl -s -m 30 -o /tmp/x -w "HTTP %{http_code} %{size_download}\n" "https://lawis.at/lawis_api/v2_3/station/$q"; head -c 300 /tmp/x; echo; done
-          curl -sL -m 30 https://lawis.at/ -o /tmp/h; grep -oE '[a-zA-Z0-9_./-]*\.js' /tmp/h | sort -u | head
-          for js in $(grep -oE '[a-zA-Z0-9_./-]*\.js' /tmp/h | sort -u | head -8); do u="https://lawis.at/${js#/}"; curl -sL -m 30 "$u" -o /tmp/s; echo "== $u $(wc -c </tmp/s)"; grep -oE '.{0,80}(station|weather|data)[^"]{0,80}(json|csv|api)[^"]{0,60}' /tmp/s | head -15; done
+          g(){ echo "=== $1"; curl -sL -m 30 -A "Mozilla/5.0" -o /tmp/p -w "HTTP %{http_code} %{content_type} %{size_download}\n" "$1"; grep -oiE '(href|src|url|fetch\()["'"'"' =(]*[^"'"'"' )>]*(station|wetter|messw|json|csv|data|api|schnee)[^"'"'"' )>]*' /tmp/p | sort -u | head -${2:-30}; }
+          g https://lawine.salzburg.at/ 60
+          g https://lawine.salzburg.at/wetterstationen
+          g https://www.salzburg.gv.at/lawine/
+          g https://www.bogner-lehner.eu/content/stationen/
+          g https://www.lawine-steiermark.at/ 40
+          g https://www.lawine-steiermark.at/wetterstationen
+          g https://www.salzburg.gv.at/wasser/hydro/ 40
