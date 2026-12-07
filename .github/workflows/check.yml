@@ -1,12 +1,8 @@
 name: Check
 on: workflow_dispatch
-permissions:
-  pages: read
-  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -s -o /dev/null -w "site %{http_code}\n" https://cryptobigal.github.io/powder-report/
-          curl -s -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/repos/${{ github.repository }}/pages | head -c 600; echo
+          for u in https://raw.githack.com/cryptobigAL/powder-report/main/docs/index.html "https://htmlpreview.github.io/?https://github.com/cryptobigAL/powder-report/blob/main/docs/index.html"; do curl -sL -o /tmp/x -w "%{http_code} %{content_type} %{size_download} $u\n" "$u"; grep -o '<title>[^<]*' /tmp/x; grep -c 'Gletscherplateau' /tmp/x; done
