@@ -128,7 +128,7 @@ function render(){
       <div class="bar"><i style="width:${Math.max(0,Math.min(100,(m.d24||0)/mxd*100))}%"></i></div>
       <div class="kpis"><span>Schneehöhe <b>${m.hs} cm</b></span><span>48 h <b>${esc(cm(m.d48))}</b></span><span>72 h <b>${esc(cm(m.d72))}</b></span><span>7 Tage <b>${esc(cm(m.new7))}</b></span></div>
       ${spark(m.hist)}
-      <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
+      <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=15/${+m.lat}/${+m.lon}">Karte</a> · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
       ${m.dist>10&&(m.alt||0)>=1300?'<div class="st stale">Nächste Bergstation ist '+m.dist+' km entfernt – nur grober Richtwert.</div>':''}
       ${(m.alt||0)<1300?'<div class="st stale">Keine Bergstation mit aktuellen Daten in der Nähe. Wert stammt aus dem Tal, am Berg liegt mehr.</div>':''}
       <details><summary>Alle Stationen hier</summary><table class="mini">${rows}</table></details>

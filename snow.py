@@ -348,7 +348,7 @@ def build(areas, stations, rows):
         for dist, key, s in chosen:
             m = metrics(key, s, rows)
             sts.append(dict(key=key, name=s["name"], alt=s["alt"], source=s["source"], link=s["link"],
-                            dist=round(dist, 1), **m))
+                            dist=round(dist, 1), lat=round(s["lat"], 5), lon=round(s["lon"], 5), **m))
         main = next((x for x in sts if not x["stale"] and (x["alt"] or 0) >= 1300), sts[0] if sts else None)
         report.append(dict(area=a, main=main, stations=sts))
     def score(r):
