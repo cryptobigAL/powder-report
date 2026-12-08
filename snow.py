@@ -330,6 +330,9 @@ def assign(areas, stations):
         tier = lambda d: 0 if d <= 5 else (1 if d <= 10 else 2)
         zero = lambda st: (st.get("hs") if st["source"] != "GeoSphere" else st["series"][-1][1]) == 0
         berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
+        if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
+            pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
+            berg = pref + [c for c in berg if c not in pref]
         rest = sorted(cands, key=lambda c: c[0])
         chosen, seen = [], set()
         for c in berg[:2] + rest:

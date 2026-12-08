@@ -85,7 +85,8 @@
   "region": "Salzburg",
   "lat": 47.075,
   "lon": 13.06,
-  "top": 2686
+  "top": 2686,
+  "prefer": "Sonnenalm"
  },
  {
   "id": "grossarl",
