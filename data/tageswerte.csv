@@ -1457,3 +1457,201 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-08,sbg-983505,LWD Salzburg,Hochgseng Schneestation (1460m) – Hochgseng Windstation,1460.0,11,2026-12-08 11:50
 2026-12-08,sbg-983534,LWD Salzburg,Hasseck Schneestation (1990m) – Hasseck Windstation,1990.0,12,2026-12-08 11:40
 2026-12-08,sbg-983581,LWD Salzburg,Schattberg Lahnkendl,1868.0,10,2026-12-08 11:50
+2026-12-09,LWD Tirol-03c7082d-58b8-235e-8824-771427b02cc5,LWD Tirol,See im Paznaun,1027.0,1,2026-12-09 00:00
+2026-12-09,LWD Tirol-114e46c1-d9e9-e1f2-8569-196423f196ef,LWD Tirol,Proviantdepot,2737.0,40,2026-12-09 00:00
+2026-12-09,LWD Tirol-120595de-15f0-2e43-35c3-6b4124fb086c,LWD Tirol,Navis Kerschbaumsiedlung,1473.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-1a35b9cd-02a3-a457-5c14-1be3592d7930,LWD Tirol,Zettersfeld,1902.9,15,2026-12-09 00:00
+2026-12-09,LWD Tirol-1ddf88f1-fcb6-e959-62eb-52475ee5df75,LWD Tirol,Maria Waldrast,1590.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-233e540e-5ea7-132b-3caa-7115ae058a8c,LWD Tirol,Loassattel,1674.0,15,2026-12-09 00:00
+2026-12-09,LWD Tirol-278266cc-96b2-a4f2-ca6d-b14b804961aa,LWD Tirol,Bella Vista,2805.0,15,2026-12-09 00:10
+2026-12-09,LWD Tirol-2da72e5f-3c5e-643c-feb7-7d040630e43c,LWD Tirol,Spiss,1674.6,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-43dd7dc6-62ae-b649-09f9-877cdd59adf6,LWD Tirol,Norderbergalm,1405.0,14,2026-12-09 00:00
+2026-12-09,LWD Tirol-4944118d-eb3c-0a0f-d6f5-39789cda6d5e,LWD Tirol,Boden,1355.0,11,2026-12-09 00:00
+2026-12-09,LWD Tirol-4c6b9d87-b804-735b-765f-e6b786099eb2,LWD Tirol,Oberhausalm,1739.7,15,2026-12-09 00:00
+2026-12-09,LWD Tirol-4d5421ba-37fa-3899-5e88-1b6a0dca6127,LWD Tirol,Gries im Sellrain,1200.0,6,2026-12-09 00:00
+2026-12-09,LWD Tirol-4d6ece93-0b3f-3ec6-a51f-00a8ae8be3e0,LWD Tirol,Brandenberg,920.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-4f68f833-0d53-8347-5594-1f52cb787ae9,LWD Tirol,Thurntaler,2193.0,27,2026-12-09 00:15
+2026-12-09,LWD Tirol-50a7fa20-7dd8-77ca-c376-b591f6fd611b,LWD Tirol,Gschlössboden,1729.6,22,2026-12-09 00:00
+2026-12-09,LWD Tirol-524d0fb1-f539-5684-9c91-a00aeaf2baba,LWD Tirol,Ginzling,987.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-575dd5ff-9cdb-b2a6-7935-aee880d7653b,LWD Tirol,Hinterriß,927.0,2,2026-12-09 00:00
+2026-12-09,LWD Tirol-5bb204bf-6eed-38b0-294e-a403b2704549,LWD Tirol,Fieberbrunn-Reckmoos,1379.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-5e7427a3-e651-46d2-5990-4faa39aded72,LWD Tirol,Ammerwald,1090.0,2,2026-12-09 00:00
+2026-12-09,LWD Tirol-61b9e2fd-48f5-43dc-bcf2-b92c210cc153,LWD Tirol,Assling Compedal,1918.0,7,2026-12-09 00:00
+2026-12-09,LWD Tirol-61c8a351-399e-4731-72a1-71584f5b953c,LWD Tirol,Johannestal,1307.6,11,2026-12-09 00:00
+2026-12-09,LWD Tirol-632ed9e3-7423-0e5e-7b55-f2366b2b49b4,LWD Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-09 00:00
+2026-12-09,LWD Tirol-66a3b220-3356-8ef1-d572-72da9cd84e5c,LWD Tirol,Marienbergalm,1640.0,4,2026-12-09 00:00
+2026-12-09,LWD Tirol-6a37c75d-3498-a7f6-049a-85f195a28100,LWD Tirol,Kirchberg in Tirol,799.0,1,2026-12-09 00:00
+2026-12-09,LWD Tirol-6d282334-1006-26ed-827e-8ec155dce964,LWD Tirol,Johannishütte,2195.3,13,2026-12-09 00:00
+2026-12-09,LWD Tirol-6e9fcd04-e0e6-9fc8-f69c-b6073c7fc698,LWD Tirol,Stillup,1130.0,0,2026-12-09 00:20
+2026-12-09,LWD Tirol-705adf6e-aba2-d49f-bee1-cfee5b847dd2,LWD Tirol,Berwang,1338.0,8,2026-12-09 00:00
+2026-12-09,LWD Tirol-71512121-d2a9-5d1e-95ea-ea1d4d6195a3,LWD Tirol,Leutasch Kirchplatzl,1135.0,2,2026-12-09 00:00
+2026-12-09,LWD Tirol-7841c4d4-4c9e-6ce4-4960-36992fe0643f,LWD Tirol,Fiss,1506.0,5,2026-12-09 00:00
+2026-12-09,LWD Tirol-7f3092fd-5739-6d11-ade4-4c9713bcdd03,LWD Tirol,Wattener Lizum,1970.0,18,2026-12-09 00:00
+2026-12-09,LWD Tirol-8038fa24-c247-8691-8bf9-8e658acfd95e,LWD Tirol,Landeggalm,1705.0,17,2026-12-09 00:00
+2026-12-09,LWD Tirol-80b5d623-5fb3-4abe-ed2e-ad5cfe789785,LWD Tirol,Sölden,1382.0,3,2026-12-09 00:00
+2026-12-09,LWD Tirol-81500c11-6a2e-d8f2-7e38-ef2550d8ec41,LWD Tirol,Dresdner Hütte,2290.0,51,2026-12-09 00:00
+2026-12-09,LWD Tirol-82ba39f9-ecaa-1d72-5a1d-d26b674f7227,LWD Tirol,Inzinger Alm [Kaserboden],1790.0,10,2026-12-09 00:00
+2026-12-09,LWD Tirol-8827e37f-e940-2da7-e089-92e2b55c75d2,LWD Tirol,Walchsee-Kaiserwinkl,656.0,1,2026-12-09 00:00
+2026-12-09,LWD Tirol-8f3b7ac2-cac6-80d6-e22d-9b59331d3014,LWD Tirol,Durlaßboden,1415.0,0,2026-12-09 00:20
+2026-12-09,LWD Tirol-942f599b-88d4-2734-ed52-e497385d472f,LWD Tirol,Lanersbach,1261.0,1,2026-12-09 00:00
+2026-12-09,LWD Tirol-96492e38-a3e5-6301-2d7c-18f417213b80,LWD Tirol,Gries im Sulztal,1585.0,15,2026-12-09 00:00
+2026-12-09,LWD Tirol-ABRA2,LWD Tirol,Alpbach Wiedersberger Horn,1834.0,29,2026-12-09 00:10
+2026-12-09,LWD Tirol-AKLE2,LWD Tirol,Kleiner Beil,1880.0,35,2026-12-09 00:20
+2026-12-09,LWD Tirol-ARAU2,LWD Tirol,Raucheggen Schneestation,2217.0,13,2026-12-09 00:20
+2026-12-09,LWD Tirol-AXLIZ1,LWD Tirol,Speicherteich Axamer Lizum,2103.0,41,2026-12-09 00:10
+2026-12-09,LWD Tirol-BJOE2,LWD Tirol,Jöchelspitze,1697.0,27,2026-12-09 00:20
+2026-12-09,LWD Tirol-BWIE2,LWD Tirol,Wiesjoch,1760.0,26,2026-12-09 00:20
+2026-12-09,LWD Tirol-EDUE2,LWD Tirol,Dürrachsperre,946.0,13,2026-12-09 00:15
+2026-12-09,LWD Tirol-EERF2,LWD Tirol,Erfurter Hütte,1824.0,25,2026-12-09 00:20
+2026-12-09,LWD Tirol-FISS2,LWD Tirol,Fiss Schneestation,2097.0,12,2026-12-09 00:20
+2026-12-09,LWD Tirol-FSEE2,LWD Tirol,Schlicker Alm,1645.0,26,2026-12-09 00:20
+2026-12-09,LWD Tirol-FSON2,LWD Tirol,Sonntagsköpfl,2060.0,23,2026-12-09 00:20
+2026-12-09,LWD Tirol-FURG2,LWD Tirol,Fiss Urgtal Schneestation,1855.0,32,2026-12-09 00:20
+2026-12-09,LWD Tirol-GADA2,LWD Tirol,Adamsberg,2431.0,54,2026-12-09 00:20
+2026-12-09,LWD Tirol-GAMA2,LWD Tirol,Am Adamsberg (Hauptstation),2303.0,53,2026-12-09 00:20
+2026-12-09,LWD Tirol-GGAL2,LWD Tirol,Gallreideschrofen,2180.0,29,2026-12-09 00:20
+2026-12-09,LWD Tirol-GJAM2,LWD Tirol,Jamtalhütte Schneestation,2172.0,33,2026-12-09 00:20
+2026-12-09,LWD Tirol-GPRE2,LWD Tirol,Predigberg Schneestation,2354.0,26,2026-12-09 00:20
+2026-12-09,LWD Tirol-IMOS2,LWD Tirol,Mosesgipfel Schneestation,2235.0,28,2026-12-09 00:20
+2026-12-09,LWD Tirol-INAC2,LWD Tirol,Nachtweide,2030.0,36,2026-12-09 00:10
+2026-12-09,LWD Tirol-IPIS2,LWD Tirol,Pischgraben,2292.0,28,2026-12-09 00:20
+2026-12-09,LWD Tirol-ISEE2,LWD Tirol,Seegrube,1921.0,30,2026-12-09 00:10
+2026-12-09,LWD Tirol-KABD1,LWD Tirol,Karlsbader Hütte,2077.0,20,2026-12-09 00:00
+2026-12-09,LWD Tirol-KAUN2,LWD Tirol,Falkaunsalpe,2038.0,36,2026-12-09 00:20
+2026-12-09,LWD Tirol-KDIA2,LWD Tirol,Dias,2380.0,48,2026-12-09 00:20
+2026-12-09,LWD Tirol-KFIG2,LWD Tirol,Kals am Großglockner-Figol,1742.73,19,2026-12-09 00:20
+2026-12-09,LWD Tirol-KGEP2,LWD Tirol,Gepatsch-Damm,1651.0,10,2026-12-09 00:15
+2026-12-09,LWD Tirol-KGRI2,LWD Tirol,Griesneralm LWD,1025.0,16,2026-12-09 00:20
+2026-12-09,LWD Tirol-KHOR2,LWD Tirol,Kitzbüheler Horn Schneestation,1710.0,24,2026-12-09 00:20
+2026-12-09,LWD Tirol-KSIN2,LWD Tirol,Kappl Sinsenergampen,2012.0,42,2026-12-09 00:20
+2026-12-09,LWD Tirol-KSPI2,LWD Tirol,Kappl Spidur Alpe,2205.0,36,2026-12-09 00:20
+2026-12-09,LWD Tirol-KUET2,LWD Tirol,Kühtai Längental,1917.6,26,2026-12-09 00:15
+2026-12-09,LWD Tirol-KWEL2,LWD Tirol,Weisssee LWD,2480.0,36,2026-12-09 00:10
+2026-12-09,LWD Tirol-LBRE2,LWD Tirol,Breiter Grieskogel Schneestation,2385.0,30,2026-12-09 00:20
+2026-12-09,LWD Tirol-LGRU2,LWD Tirol,Grubigstein Schneestation,1841.0,20,2026-12-09 00:20
+2026-12-09,LWD Tirol-LLIC2,LWD Tirol,Lichtenberg,1803.0,28,2026-12-09 00:20
+2026-12-09,LWD Tirol-LPUI2,LWD Tirol,Puitegg,1539.0,22,2026-12-09 00:20
+2026-12-09,LWD Tirol-MIOG2,LWD Tirol,Goldried Kessel,2081.0,27,2026-12-09 00:20
+2026-12-09,LWD Tirol-MIOH2,LWD Tirol,Hochgasser Schneestation,2850.0,35,2026-12-09 00:20
+2026-12-09,LWD Tirol-NALP2,LWD Tirol,Alpeiner Bach (Wasserfassung),2039.0,32,2026-12-09 00:15
+2026-12-09,LWD Tirol-NASS2,LWD Tirol,Nassereither Alm,1750.0,21,2026-12-09 00:20
+2026-12-09,LWD Tirol-NDAU2,LWD Tirol,Stubaier Wildspitze Daunferner,3120.0,59,2026-12-09 00:20
+2026-12-09,LWD Tirol-NELF2,LWD Tirol,Elferspitze Schneestation,2142.0,35,2026-12-09 00:20
+2026-12-09,LWD Tirol-NFRA2,LWD Tirol,Franz-Senn-Hütte Kl Horntal,2503.0,57,2026-12-09 00:00
+2026-12-09,LWD Tirol-NGAM2,LWD Tirol,Gamoarbach,2581.0,42,2026-12-09 00:20
+2026-12-09,LWD Tirol-NGAN2,LWD Tirol,Nauders Ganderbild,2150.0,36,2026-12-09 00:20
+2026-12-09,LWD Tirol-NKRI2,LWD Tirol,Krinnenalpe Schneestation,1523.0,33,2026-12-09 00:20
+2026-12-09,LWD Tirol-NSCH1,LWD Tirol,Schöckbichl,2520.0,42,2026-12-09 00:20
+2026-12-09,LWD Tirol-NSGE2,LWD Tirol,Eissee,2620.0,43,2026-12-09 00:20
+2026-12-09,LWD Tirol-NVAL2,LWD Tirol,Valdafur,2500.0,24,2026-12-09 00:20
+2026-12-09,LWD Tirol-PESE2,LWD Tirol,Eselrücken,2450.0,27,2026-12-09 00:20
+2026-12-09,LWD Tirol-RHAN2,LWD Tirol,Hahnenkamm (Reutte),1745.0,44,2026-12-09 00:15
+2026-12-09,LWD Tirol-SAAU2,LWD Tirol,Äußere Rendlalpe,1935.0,36,2026-12-09 00:20
+2026-12-09,LWD Tirol-SAGA2,LWD Tirol,Gampberg Schneestation,2153.0,36,2026-12-09 00:20
+2026-12-09,LWD Tirol-SARE2,LWD Tirol,Rendl Riffel 1,1895.0,51,2026-12-09 00:20
+2026-12-09,LWD Tirol-SAUL2,LWD Tirol,Ulmerhütte,2205.0,62,2026-12-09 00:20
+2026-12-09,LWD Tirol-SBAR2,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-09 00:20
+2026-12-09,LWD Tirol-SDAW2,LWD Tirol,Dawinalpe,1910.0,38,2026-12-09 00:20
+2026-12-09,LWD Tirol-SFES2,LWD Tirol,Rosskar,2680.0,44,2026-12-09 00:20
+2026-12-09,LWD Tirol-SGIG2,LWD Tirol,Giggijoch,2532.0,41,2026-12-09 00:20
+2026-12-09,LWD Tirol-SKAP2,LWD Tirol,Kapall Schneestation,2098.0,40,2026-12-09 00:10
+2026-12-09,LWD Tirol-SLBU2,LWD Tirol,Burgbach Mauchele,2097.0,30,2026-12-09 00:20
+2026-12-09,LWD Tirol-SLRI2,LWD Tirol,Rifflsee Talstation Grubenkopf,2227.0,26,2026-12-09 00:10
+2026-12-09,LWD Tirol-SMAS2,LWD Tirol,Serfaus Masner,2491.0,56,2026-12-09 00:20
+2026-12-09,LWD Tirol-SMED2,LWD Tirol,Medrig-Zeinis,1985.0,37,2026-12-09 00:20
+2026-12-09,LWD Tirol-SPLO2,LWD Tirol,Plojen,2065.0,27,2026-12-09 00:20
+2026-12-09,LWD Tirol-SRET2,LWD Tirol,Rettenbachferner,2970.0,82,2026-12-09 00:10
+2026-12-09,LWD Tirol-SSLA2,LWD Tirol,Lampsenspitze Schneestation,2111.0,42,2026-12-09 00:20
+2026-12-09,LWD Tirol-SSON2,LWD Tirol,Sonnbergalm,2529.0,43,2026-12-09 00:20
+2026-12-09,LWD Tirol-SSPE2,LWD Tirol,Speicherteich Panorama,2898.0,50,2026-12-09 00:20
+2026-12-09,LWD Tirol-SVVO2,LWD Tirol,Vorderegg,2200.0,19,2026-12-09 00:10
+2026-12-09,LWD Tirol-SVZI2,LWD Tirol,St Veit Zischke,2115.0,21,2026-12-09 00:20
+2026-12-09,LWD Tirol-THOH1,LWD Tirol,Hohe Munde Gipfel,2580.0,60,2026-12-09 00:20
+2026-12-09,LWD Tirol-TLAE2,LWD Tirol,Lämmerbichlalm,2020.0,24,2026-12-09 00:20
+2026-12-09,LWD Tirol-TRAU2,LWD Tirol,Rauthhütte,1605.0,29,2026-12-09 00:20
+2026-12-09,LWD Tirol-TTUX2,LWD Tirol,Tuxerjoch Schneestation,2380.0,24,2026-12-09 00:20
+2026-12-09,LWD Tirol-TWAN2,LWD Tirol,Wandspitze Schneestation,2490.0,17,2026-12-09 00:20
+2026-12-09,LWD Tirol-UHOR2,LWD Tirol,Hairlachbach (Wasserfassung),1917.0,16,2026-12-09 00:15
+2026-12-09,LWD Tirol-ZIRL2,LWD Tirol,Magdeburger Hütte,1646.0,20,2026-12-09 00:10
+2026-12-09,LWD Tirol-ZSIL2,LWD Tirol,Silberspitze Schneemessung,1941.0,41,2026-12-09 00:20
+2026-12-09,LWD Tirol-b53a3f24-fc5c-5e61-b062-f9d982f9db03,LWD Tirol,St Ulrich am Pillersee,868.3,6,2026-12-09 00:00
+2026-12-09,LWD Tirol-b95dc411-d3dd-6d86-1f5e-0623ff6c8c90,LWD Tirol,Alplhütte,1510.0,8,2026-12-09 00:00
+2026-12-09,LWD Tirol-ba6bd581-f6b2-c15f-1d17-39686c57c172,LWD Tirol,Penken,1785.0,0,2026-12-09 00:20
+2026-12-09,LWD Tirol-bcdcf848-5771-0e5a-8744-e12ed9e1188a,LWD Tirol,Schlegeis,1795.0,14,2026-12-09 00:20
+2026-12-09,LWD Tirol-bd4a6606-6f78-78bd-5a23-3b9001b78b27,LWD Tirol,Imst-Obermarkter Alm,1564.0,11,2026-12-09 00:00
+2026-12-09,LWD Tirol-c0a88d28-211d-3258-5e4f-b38dfcbabd4c,LWD Tirol,Hintere Fundusalm,1960.0,21,2026-12-09 00:00
+2026-12-09,LWD Tirol-c171c088-3f7b-824d-7932-10071432374b,LWD Tirol,St Martin in Gnadenwald,875.0,1,2026-12-09 00:00
+2026-12-09,LWD Tirol-c4820567-57ce-c41f-78c6-7aae7ffcbaa0,LWD Tirol,Kaunertal Vergötschen,1269.0,9,2026-12-09 00:00
+2026-12-09,LWD Tirol-c73a2c8a-5d74-0933-e906-53c40e2fd6c5,LWD Tirol,Wilde Krimml,2123.6,17,2026-12-09 00:00
+2026-12-09,LWD Tirol-c9b477f0-c934-013d-99fc-5af9cc682f9b,LWD Tirol,Kartellboden-Damm,2019.0,22,2026-12-09 00:00
+2026-12-09,LWD Tirol-cfef49d8-13bf-e174-335c-4513c431424d,LWD Tirol,Ackernalm,1323.6,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-d7c3ba37-124e-b49d-cd05-de2a45958ee6,LWD Tirol,Plattkopf,2220.0,39,2026-12-09 00:20
+2026-12-09,LWD Tirol-d82537c4-be19-a0f7-204b-497c4ae094c3,LWD Tirol,Brentenjoch,1166.0,12,2026-12-09 00:00
+2026-12-09,LWD Tirol-df9b94ea-ef1a-3be4-1c72-8477183f3f27,LWD Tirol,Gossenkölle,2427.0,36,2026-12-09 00:00
+2026-12-09,LWD Tirol-e769cc3a-5396-dc5d-c350-ff15eaf1d326,LWD Tirol,Pitztaler Gletscher,2837.3,107,2026-12-09 00:15
+2026-12-09,LWD Tirol-ead7e6e4-57e8-e29f-598b-44dfad925f35,LWD Tirol,Latschbloder,2910.0,19,2026-12-09 00:10
+2026-12-09,LWD Tirol-f005bf02-7972-ef28-454f-aa6a15dd30cd,LWD Tirol,Arbeserkogel,2020.0,8,2026-12-09 00:00
+2026-12-09,LWD Tirol-fd2869c0-9370-7a92-55f3-b6c7e41df9e4,LWD Tirol,Gaudeamushütte,1265.0,0,2026-12-09 00:00
+2026-12-09,LWD Tirol-ffb0041e-a1d1-7426-483b-5107883b7868,LWD Tirol,Telfes im Stubai,920.0,0,2026-12-09 00:00
+2026-12-09,sbg-1009172,LWD Salzburg,Ernstalm Schneestation (1840m) – Ernstalm Windstation,1840.0,21,2026-12-09 00:10
+2026-12-09,sbg-1020856,LWD Salzburg,Graggaberalm Schneestation (1825m) – Graggaberalm Windstation,1825.0,13,2026-12-09 00:10
+2026-12-09,sbg-106536,LWD Salzburg,Sonnblick (GeoSphere Austria),3105.0,34,2026-12-09 00:00
+2026-12-09,sbg-106717,LWD Salzburg,Steinernes Meer In der Eul (1610m) – Hirsch Gipfel,1610.0,20,2026-12-09 00:00
+2026-12-09,sbg-106816,LWD Salzburg,Trischübel,1764.0,18,2026-12-09 00:00
+2026-12-09,sbg-106859,LWD Salzburg,Loferer Alm (1590m) – Schönbühel (GeoSphere Austria),1590.0,18,2026-12-09 00:00
+2026-12-09,sbg-106963,LWD Salzburg,Reiteralpe Plateau (1670m) – Wartsteinkopf Gipfel,1670.0,28,2026-12-09 00:00
+2026-12-09,sbg-107046,LWD Salzburg,Kastenspitz (1551m) – Kastenspitz Windstation,1551.0,15,2026-12-09 00:00
+2026-12-09,sbg-107049,LWD Salzburg,Schmittenhöhe Schneestation (1870m) – Schmittenhöhe,1870.0,21,2026-12-09 00:10
+2026-12-09,sbg-107621,LWD Salzburg,Gamskogelhütte Schneestation (1860m) – Tauernkar,1860.0,15,2026-12-09 00:00
+2026-12-09,sbg-107879,LWD Salzburg,Gletscherplateau (2920m) – Kitzlift,2920.0,48,2026-12-09 00:10
+2026-12-09,sbg-107989,LWD Salzburg,Obertauern - Seekar (2180m) – Obertauern - Seekar Windstation,2180.0,73,2026-12-09 00:10
+2026-12-09,sbg-108007,LWD Salzburg,Kühroint,1420.0,12,2026-12-09 00:00
+2026-12-09,sbg-108172,LWD Salzburg,Obertauern Pass,1746.0,24,2026-12-09 00:10
+2026-12-09,sbg-108243,LWD Salzburg,Obertauern - Gamskar (1987m) – Obertauern - Gamskar Windstation,1987.0,15,2026-12-09 00:10
+2026-12-09,sbg-108304,LWD Salzburg,Ahorngraben,1761.0,19,2026-12-09 00:10
+2026-12-09,sbg-108344,LWD Salzburg,Ofenloch Schneestation,1821.0,32,2026-12-09 00:00
+2026-12-09,sbg-108417,LWD Salzburg,Zwölferhorn (1485m) – Zwölferhorn Windstation,1485.0,19,2026-12-09 00:10
+2026-12-09,sbg-108617,LWD Salzburg,Weisssee (2266m) – Rudolfshütte (Alpinzentrum),2266.0,38,2026-12-09 00:10
+2026-12-09,sbg-108734,LWD Salzburg,Brunftbergtiefe,1240.0,9,2026-12-09 00:00
+2026-12-09,sbg-109261,LWD Salzburg,Mooserboden (2070m) – MooserbodenVerbund,2070.0,10,2026-12-09 00:00
+2026-12-09,sbg-109321,LWD Salzburg,Steinkar,2589.0,22,2026-12-09 00:00
+2026-12-09,sbg-109433,LWD Salzburg,Königsleiten Schneestation (2177m) – Königsleiten Windstation,2177.0,24,2026-12-09 00:10
+2026-12-09,sbg-109614,LWD Salzburg,Neukirchen - Wildkogel,2055.0,28,2026-12-09 00:10
+2026-12-09,sbg-109621,LWD Salzburg,Saalbach (GeoSphere Austria),975.0,4,2026-12-09 00:00
+2026-12-09,sbg-109671,LWD Salzburg,Katschberg (Passhöhe GeoSphere Austria),1635.0,18,2026-12-09 00:00
+2026-12-09,sbg-109715,LWD Salzburg,Bockhartsee (2243m) – Kreuzkogel Windstation,2243.0,3,2026-12-09 00:10
+2026-12-09,sbg-109760,LWD Salzburg,Kammerscharte,2550.0,21,2026-12-09 00:10
+2026-12-09,sbg-109774,LWD Salzburg,Schlunghorn Schneestation,2155.0,6,2026-12-09 00:00
+2026-12-09,sbg-109786,LWD Salzburg,Feuersang Hauptmessfeld (2033m) – Feuersang Wind,2033.0,9,2026-12-09 00:00
+2026-12-09,sbg-109816,LWD Salzburg,Feuersang Messfeld3 (1857m) – Feuersang Wind,1857.0,0,2026-12-09 00:00
+2026-12-09,sbg-109831,LWD Salzburg,Happischhaus,1925.0,25,2026-12-09 00:15
+2026-12-09,sbg-109867,LWD Salzburg,Aberg Schneestation (1811m) – Aberg Langegg Gipfel,1811.0,19,2026-12-09 00:00
+2026-12-09,sbg-110042,LWD Salzburg,Wasserfallboden,1570.0,4,2026-12-09 00:10
+2026-12-09,sbg-110668,LWD Salzburg,Hinterseeau,830.0,10,2026-12-09 00:00
+2026-12-09,sbg-110737,LWD Salzburg,Ackerschneid (1039m) – Ackerschneid Windstation,1039.0,7,2026-12-09 00:00
+2026-12-09,sbg-110767,LWD Salzburg,Sonnenalm (2178m) – Kreuzkogel Windstation,2178.0,18,2026-12-09 00:10
+2026-12-09,sbg-110814,LWD Salzburg,Tauernhaus,1640.0,3,2026-12-09 00:10
+2026-12-09,sbg-110843,LWD Salzburg,Vorderhorn,1895.0,1,2026-12-09 00:10
+2026-12-09,sbg-120220,LWD Salzburg,"Kleinarl (999,7m)",999.7,8,2026-12-09 00:15
+2026-12-09,sbg-1429283,LWD Salzburg,Gottschallalm Schneestation (1665m) – Scheckkopf Windstation,1665.0,12,2026-12-09 00:10
+2026-12-09,sbg-1429292,LWD Salzburg,Zepperkar Schneestation (2150m) – Kendlspitze Windstation,2150.0,10,2026-12-09 00:10
+2026-12-09,sbg-1704339,LWD Salzburg,"Bockhartsee_S-AG (1878,7m)",1878.7,17,2026-12-09 00:15
+2026-12-09,sbg-2157507,LWD Salzburg,Biedereralm Schneestation (1617m) – Steinwändhorn Windstation,1617.0,22,2026-12-09 00:00
+2026-12-09,sbg-3185947,LWD Salzburg,Hochkogel Schneestation (2145m) – Hochkogel Windstation,2145.0,5,2026-12-09 00:00
+2026-12-09,sbg-3185974,LWD Salzburg,Schlossalm Schnee (1952m) – Schlossalm Wind,1952.0,20,2026-12-09 00:00
+2026-12-09,sbg-3251937,LWD Salzburg,Sonntagskogel Schneestation (1785m) – Sonntagskogel Windstation,1785.0,13,2026-12-09 00:00
+2026-12-09,sbg-3328215,LWD Salzburg,Alpincenter Schneemessfeld (2510m) – Alpincenter,2510.0,52,2026-12-09 00:10
+2026-12-09,sbg-3455082,LWD Salzburg,Obertauern - Zehnerkar Mittelstation Schnee (1950m) – Obertauern - Gamsleitenplatte Windstation,1950.0,5,2026-12-09 00:00
+2026-12-09,sbg-452409,LWD Salzburg,Aineckstubn (1532m) – Aineck - Gipfel,1532.0,8,2026-12-09 00:10
+2026-12-09,sbg-485399,LWD Salzburg,Neukirchen - Wildkogel SMA,2099.0,6,2026-12-09 00:10
+2026-12-09,sbg-553836,LWD Salzburg,Hochhörndl (1769m) – Reckmoos,1769.0,22,2026-12-09 00:00
+2026-12-09,sbg-569062,LWD Salzburg,Alpelwand,913.0,8,2026-12-09 00:00
+2026-12-09,sbg-575873,LWD Salzburg,Thomaseck Schneestation (2014m) – Thomaseck Windstation,2014.0,27,2026-12-09 00:00
+2026-12-09,sbg-615406,LWD Salzburg,Lauskopf Schneestation (1887m) – Lauskopf Windstation,1887.0,0,2026-12-09 00:10
+2026-12-09,sbg-615416,LWD Salzburg,Gadenstätt  Schneestation (1708m) – Gadenstätt Windstation,1708.0,18,2026-12-09 00:10
+2026-12-09,sbg-615438,LWD Salzburg,Bruderhof Schneestation (1800m) – Bruderhof Windstation,1800.0,24,2026-12-09 00:10
+2026-12-09,sbg-615476,LWD Salzburg,Mankei Wirt (2267m) – Fuscher Törl,2267.0,20,2026-12-09 00:10
+2026-12-09,sbg-983464,LWD Salzburg,Marchkar Schneestation (2130m) – Marchkar Windstation,2130.0,10,2026-12-09 00:10
+2026-12-09,sbg-983505,LWD Salzburg,Hochgseng Schneestation (1460m) – Hochgseng Windstation,1460.0,7,2026-12-09 00:10
+2026-12-09,sbg-983534,LWD Salzburg,Hasseck Schneestation (1990m) – Hasseck Windstation,1990.0,12,2026-12-09 00:00
+2026-12-09,sbg-983581,LWD Salzburg,Schattberg Lahnkendl,1868.0,11,2026-12-09 00:10
