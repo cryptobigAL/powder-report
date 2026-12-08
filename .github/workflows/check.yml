@@ -1,9 +1,0 @@
-name: Check
-on: workflow_dispatch
-jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - run: |
-          curl -s -o /dev/null -w "pages %{http_code}\n" https://cryptobigal.github.io/powder-report/
-          for q in "" "?t=$(date +%s)" "?t=abc123"; do u="https://raw.githack.com/cryptobigAL/powder-report/main/docs/index.html$q"; echo "== $u"; curl -s "$u" | grep -oE '"generated": ?"[^"]+"' | head -1; done

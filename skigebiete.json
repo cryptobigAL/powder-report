@@ -105,11 +105,27 @@
  },
  {
   "id": "saalbach",
-  "name": "Saalbach Hinterglemm Leogang",
+  "name": "Saalbach (Schattberg/Zwölferkogel)",
   "region": "Salzburg",
-  "lat": 47.38,
-  "lon": 12.6,
-  "top": 2100
+  "lat": 47.385,
+  "lon": 12.64,
+  "top": 2096
+ },
+ {
+  "id": "hinterglemm",
+  "name": "Hinterglemm (Reiterkogel/Hochalm)",
+  "region": "Salzburg",
+  "lat": 47.37,
+  "lon": 12.57,
+  "top": 2000
+ },
+ {
+  "id": "leogang",
+  "name": "Leogang (Asitz)",
+  "region": "Salzburg",
+  "lat": 47.43,
+  "lon": 12.73,
+  "top": 1914
  },
  {
   "id": "schmitten",

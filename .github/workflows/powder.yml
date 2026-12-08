@@ -2,8 +2,7 @@ name: Powder Report
 
 on:
   schedule:
-    - cron: "20 5 * * *"    # 06:20 Wien (Winterzeit)
-    - cron: "20 14 * * *"   # 15:20 Wien, Update nach Tagesschneefall
+    - cron: "17 4-19/2 * * *"   # alle 2 Stunden, 05:17–19:17 Wien (Winterzeit)
   workflow_dispatch:
 
 permissions:

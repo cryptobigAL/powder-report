@@ -271,6 +271,14 @@ def update_daily(rows, stations):
             t = s.get("time")
             if t and (NOW - t) < timedelta(hours=30):
                 day = t.astimezone(TZ).date()
+                prev = rows.get((day.isoformat(), key))
+                if prev and prev.get("messzeit"):
+                    try:
+                        pt = datetime.strptime(prev["messzeit"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ).astimezone(timezone.utc)
+                        if abs((pt - morning(day)).total_seconds()) <= abs((t - morning(day)).total_seconds()):
+                            continue  # Morgenwert (07:00) behalten
+                    except ValueError:
+                        pass
                 rows[(day.isoformat(), key)] = dict(datum=day.isoformat(), station_key=key, quelle=s["source"],
                                                     station=s["name"], seehoehe=s["alt"] or "", hs_cm=round(s["hs"]),
                                                     messzeit=t.astimezone(TZ).strftime("%Y-%m-%d %H:%M"))
