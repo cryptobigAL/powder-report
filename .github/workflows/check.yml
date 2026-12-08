@@ -1,7 +1,0 @@
-name: Check
-on: workflow_dispatch
-jobs:
-  check:
-    runs-on: ubuntu-latest
-    steps:
-      - run: curl -s "https://raw.githack.com/cryptobigAL/powder-report/main/docs/index.html?t=$(date +%s)" | grep -oE '"generated": ?"[^"]+"|Hinterglemm \(|Sportgastein' | sort -u
