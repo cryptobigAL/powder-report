@@ -320,13 +320,16 @@ def assign(areas, stations):
     for a in areas:
         cands = []
         for key, s in stations.items():
+            if "laserscanner" in s["name"].lower():  # Hang-Scanner, kein Messfeld
+                continue
             dist = km(a["lat"], a["lon"], s["lat"], s["lon"])
             if dist <= 18:
                 cands.append((dist, key, s))
         berg = [c for c in cands if (c[2]["alt"] or 0) >= 1300 and (c[2]["alt"] or 0) <= a["top"] + 500 and c[0] <= 14]
         no_d24 = lambda st: st["source"] != "GeoSphere" and st.get("hsd24") is None
         tier = lambda d: 0 if d <= 5 else (1 if d <= 10 else 2)
-        berg.sort(key=lambda c: (no_d24(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
+        zero = lambda st: (st.get("hs") if st["source"] != "GeoSphere" else st["series"][-1][1]) == 0
+        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
         rest = sorted(cands, key=lambda c: c[0])
         chosen, seen = [], set()
         for c in berg[:2] + rest:
