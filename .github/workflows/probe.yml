@@ -1,0 +1,13 @@
+name: Probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          echo "=== STMK/OOE geojson"; curl -s -m 30 https://static.lawinen-warnung.eu/weather_stations/stations.geojson | python3 -c "
+          import json,sys,collections;d=json.load(sys.stdin);c=collections.Counter((f['properties'].get('date') or '')[:10] for f in d['features']);print(len(d['features']),c.most_common(5))"
+          echo "=== OOE xml dates"; curl -s -m 30 https://www.bogner-lehner.eu/content/stationen/weatherStationOoe.xml | grep -oE '<dateTimeReport>[^<]{0,10}' | sort | uniq -c | tail -3
+          echo "=== lawinen.report js"; curl -sL -m 30 https://lawinen.report/weather/stations -o /tmp/h; for js in $(grep -oE '(src|href)="[^"]+\.js"' /tmp/h | sed -E 's/.*="([^"]+)"/\1/' | head -8); do case $js in http*) u=$js;; *) u="https://lawinen.report/${js#/}";; esac; curl -sL -m 30 "$u" -o /tmp/j; echo "-- $u $(wc -c </tmp/j)"; grep -oE '.{0,90}(smet|weather_stations|timeseries|stationData|\.geojson).{0,90}' /tmp/j | sort -u | head -15; done
+          echo "=== salzburg lawine page"; curl -sL -m 30 https://www.salzburg.gv.at/lawine/ -o /tmp/s; grep -oE '(src|href)="[^"]+\.js[^"]*"' /tmp/s | head; for js in $(grep -oE 'src="[^"]+\.js[^"]*"' /tmp/s | sed -E 's/src="([^"]+)"/\1/' | head -8); do case $js in http*) u=$js;; /*) u="https://www.salzburg.gv.at$js";; *) u="https://www.salzburg.gv.at/lawine/$js";; esac; curl -sL -m 30 "$u" -o /tmp/j; echo "-- $u $(wc -c </tmp/j)"; grep -oE '.{0,80}(\.json|\.js|\.csv|\.txt|grafiken|daten)[^"]{0,60}' /tmp/j | grep -viE 'jquery|bootstrap' | sort -u | head -15; done
