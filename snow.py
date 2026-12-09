@@ -16,6 +16,7 @@ LWD_GEOJSON = [  # (url, quelle, link)
     ("https://static.avalanche.report/weather_stations/stations.geojson", "LWD Tirol", "https://lawinen.report/weather/stations"),
 ]
 SBG_JS = "https://www.salzburg.gv.at/lawine/Station.js"
+LINEA = "https://static.avalanche.report/eaws_weather_stations/linea.geojson"  # EAWS: alle Lawinenwarndienste
 OOE_XML = "https://www.bogner-lehner.eu/content/stationen/weatherStationOoe.xml"
 NOW = datetime.now(timezone.utc)
 LOG = []
@@ -42,6 +43,12 @@ def get_text(url, tries=3):
 
 def get_json(url):
     return json.loads(get_text(url))
+
+
+def get_bytes(url, timeout=60):
+    req = urllib.request.Request(url, headers={"User-Agent": "powder-tracker/1.0 (private snow log)"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
 
 
 def km(lat1, lon1, lat2, lon2):
@@ -207,11 +214,103 @@ def lwd_ooe():
     return out
 
 
+def short_src(op):
+    op = str(op or "")
+    for k, v in (("Oberösterreich", "LWD OÖ"), ("Steiermark", "LWD Steiermark"), ("Vorarlberg", "Vorarlberg"),
+                 ("LWD Salzburg", "LWD Salzburg"), ("WLV Salzburg", "WLV Salzburg"), ("LWD Tirol", "LWD Tirol"),
+                 ("HD Tirol", "Hydro Tirol"), ("Bayern", "LWD Bayern"), ("ÖBB", "ÖBB")):
+        if k in op:
+            return v
+    return op[:28] or "EAWS"
+
+
+def linea():
+    """EAWS-Stationsdatensatz (lawinen.report): aktuelle Schneehöhe aller Warndienste + Links zu Messreihen."""
+    out = {}
+    d = get_json(LINEA)
+    for f in d.get("features", []):
+        pr = f.get("properties", {})
+        g = (f.get("geometry") or {}).get("coordinates") or []
+        if len(g) < 2 or "GeoSphere" in str(pr.get("operator")):  # GeoSphere kommt mit 15-Tage-Reihe direkt
+            continue
+        hs = num(pr.get("HS"))
+        lat, lon = float(g[1]), float(g[0])
+        if hs is None or not in_bbox(lat, lon):
+            continue
+        alt = num(g[2]) if len(g) > 2 else None
+        src = short_src(pr.get("operator"))
+        key = f"eaws-{pr.get('name')}-{round(lat, 3)}-{round(lon, 3)}"
+        out[key] = dict(source=src, operator=pr.get("operator"), id=key, name=str(pr.get("name")), alt=alt, lat=lat, lon=lon,
+                        hs=max(0.0, hs * 100), hsd24=None, hsd48=None, hsd72=None, time=parse_ts(pr.get("date")),
+                        urls=pr.get("dataURLs") or [], link=pr.get("operatorLink") or "https://lawinen.report/weather/stations")
+    log("EAWS Stationen mit Schneehöhe im Gebiet:", len(out))
+    return out
+
+
+def smet_series(urls):
+    """Liest eine SMET-Messreihe (Schneehöhe HS in m) -> [(utc, cm)] der letzten 16 Tage."""
+    pick = None
+    for pat in ("/winter/", "/jahr/", "/all/", "/woche/"):
+        pick = next((u for u in urls if pat in u and "smet" in u), None)
+        if pick:
+            break
+    if not pick:
+        return None
+    raw = get_bytes(pick)
+    try:
+        import gzip
+        raw = gzip.decompress(raw)
+    except OSError:
+        pass
+    txt = raw.decode("utf-8", "replace")
+    fields, nodata, tz, data = [], -777.0, 0.0, False
+    cutoff = NOW - timedelta(days=16)
+    out = []
+    for line in txt.splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        if line.upper().startswith("[DATA]"):
+            data = True
+            continue
+        if not data:
+            if "=" in line:
+                k, v = [x.strip() for x in line.split("=", 1)]
+                if k.lower() == "fields":
+                    fields = v.split()
+                elif k.lower() == "nodata":
+                    nodata = num(v) or -777.0
+                elif k.lower() == "tz":
+                    tz = num(v) or 0.0
+            continue
+        if "HS" not in fields:
+            return None
+        parts = line.split()
+        if len(parts) != len(fields):
+            continue
+        ts = parts[fields.index("timestamp")]
+        try:
+            t = datetime.fromisoformat(ts)
+        except ValueError:
+            continue
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone(timedelta(hours=tz)))
+        t = t.astimezone(timezone.utc)
+        if t < cutoff:
+            continue
+        v = num(parts[fields.index("HS")])
+        if v is None or v == nodata or v < 0 or v > 15:
+            continue
+        out.append((t, v * 100))
+    return out or None
+
+
 def dedupe(stations):
     """Gleiche Station aus mehreren Quellen nur einmal: LWD vor GeoSphere."""
-    prio = {"LWD Salzburg": 0, "LWD Tirol": 1, "LWD Steiermark": 2, "LWD OÖ": 3, "GeoSphere": 4}
+    # EAWS-Einträge (mit Messreihe) zuerst, dann Salzburg (mit 24/48/72 h), Tirol, GeoSphere
+    rank = lambda kv: 0 if kv[0].startswith("eaws-") else {"LWD Salzburg": 1, "LWD Tirol": 2, "GeoSphere": 3}.get(kv[1]["source"], 4)
     keep = {}
-    for k, s in sorted(stations.items(), key=lambda kv: prio.get(kv[1]["source"], 9)):
+    for k, s in sorted(stations.items(), key=rank):
         dup = any(km(s["lat"], s["lon"], o["lat"], o["lon"]) < 0.4 and abs((s["alt"] or 0) - (o["alt"] or 0)) < 60
                   for o in keep.values())
         if not dup:
@@ -259,7 +358,7 @@ def morning(day):  # 07:00 Ortszeit als Tagesstichwert
 def update_daily(rows, stations):
     today = NOW.astimezone(TZ).date()
     for key, s in stations.items():
-        if s["source"] == "GeoSphere":
+        if s.get("series"):
             for back in range(0, 15):
                 day = today - timedelta(days=back)
                 hit = value_near(s["series"], morning(day))
@@ -296,22 +395,36 @@ def history(rows, key, days=14):
 
 
 # ---------------------------------------------------------------- Kennzahlen
+def cur_hs(s):
+    return s["series"][-1][1] if s.get("series") else s.get("hs")
+
+
+def new_sum(hist, n, now_hs):
+    """Summe der täglichen Zunahmen (07:00 -> 07:00) über n Tage, plus Zuwachs seit heute 07:00."""
+    vals = [v for _, v in hist[-(n + 1):]]
+    tot = sum(max(0, b - a) for a, b in zip(vals, vals[1:]) if a is not None and b is not None)
+    if vals and vals[-1] is not None and now_hs is not None:
+        tot += max(0, round(now_hs) - vals[-1])
+    known = sum(1 for v in vals if v is not None)
+    return round(tot), known
+
+
 def metrics(key, s, rows):
     hist = history(rows, key)
-    if s["source"] == "GeoSphere":
+    if s.get("series"):
         last_t, last_v = s["series"][-1]
 
         def delta(h):
-            hit = value_near(s["series"], last_t - timedelta(hours=h), 60)
+            hit = value_near(s["series"], last_t - timedelta(hours=h), 90)
             return None if not hit else round(last_v - hit[1])
         hs, d24, d48, d72, t = round(last_v), delta(24), delta(48), delta(72), last_t
     else:
         hs, t = round(s["hs"]), s.get("time")
         d24, d48, d72 = [None if s.get(k) is None else round(s[k]) for k in ("hsd24", "hsd48", "hsd72")]
-    vals = [v for _, v in hist[-8:]]
-    new7 = sum(max(0, b - a) for a, b in zip(vals, vals[1:]) if a is not None and b is not None)
+    new7, k7 = new_sum(hist, 7, hs)
+    new10, k10 = new_sum(hist, 10, hs)
     stale = t is None or (NOW - t) > timedelta(hours=12)
-    return dict(hs=hs, d24=d24, d48=d48, d72=d72, new7=new7, hist=hist,
+    return dict(hs=hs, d24=d24, d48=d48, d72=d72, new7=new7, new10=new10, days_known=k10, hist=hist,
                 time=t.astimezone(TZ).strftime("%d.%m. %H:%M") if t else "?", stale=stale)
 
 
@@ -326,9 +439,9 @@ def assign(areas, stations):
             if dist <= 18:
                 cands.append((dist, key, s))
         berg = [c for c in cands if (c[2]["alt"] or 0) >= 1300 and (c[2]["alt"] or 0) <= a["top"] + 500 and c[0] <= 14]
-        no_d24 = lambda st: st["source"] != "GeoSphere" and st.get("hsd24") is None
+        no_d24 = lambda st: not st.get("series") and not st.get("urls") and st.get("hsd24") is None
         tier = lambda d: 0 if d <= 5 else (1 if d <= 10 else 2)
-        zero = lambda st: (st.get("hs") if st["source"] != "GeoSphere" else st["series"][-1][1]) == 0
+        zero = lambda st: cur_hs(st) == 0
         berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
@@ -358,7 +471,7 @@ def build(areas, stations, rows):
         m = r["main"]
         if not m or m["stale"]:
             return (-1, -1, -1)
-        return (m["d24"] or 0, m["d72"] or 0, m["hs"] or 0)
+        return (m["d24"] or 0, m["new7"] or 0, m["hs"] or 0)
     report.sort(key=score, reverse=True)
     return report
 
@@ -386,7 +499,7 @@ if __name__ == "__main__":
     with open(os.path.join(ROOT, "skigebiete.json"), encoding="utf-8") as fh:
         AREAS = json.load(fh)
     stations = {}
-    for fn in (lwd_salzburg, lwd_geojson, geosphere):
+    for fn in (linea, lwd_salzburg, lwd_geojson, geosphere):
         try:
             stations.update(fn())
         except Exception as e:  # noqa
@@ -401,6 +514,20 @@ if __name__ == "__main__":
             fresh[k] = s
     log("Aktuelle Stationen (<36 h):", len(fresh), "von", len(stations))
     stations = dedupe(fresh)
+    # Messreihen (SMET) für die Stationen laden, die einem Skigebiet zugeordnet sind
+    used = {key for _, chosen in assign(AREAS, stations) for _, key, _ in chosen}
+    ok = 0
+    for key in used:
+        st = stations[key]
+        if st.get("urls") and not st.get("series"):
+            try:
+                ser = smet_series(st["urls"])
+                if ser:
+                    st["series"] = ser
+                    ok += 1
+            except Exception as e:  # noqa
+                log("Messreihe Fehler:", st["name"], e)
+    log("Messreihen geladen:", ok, "von", sum(1 for k in used if stations[k].get("urls")))
     ROWS = update_daily(load_daily(), stations)
     save_daily(ROWS)
     write_outputs(build(AREAS, stations, ROWS), stations)

@@ -30,6 +30,7 @@ header h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:6px 0 8px;text-
 .tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ice);color:#06202a;border-color:var(--ice)}
 .tabs button:focus-visible{outline:2px solid var(--top);outline-offset:2px}
+.sort{margin-top:0}.sort button{min-height:40px;font-size:14px}.sort button[aria-pressed=true]{background:var(--top);border-color:var(--top);color:#1b1a06}
 </style>
 <div class="wrap">
 <header>
@@ -39,6 +40,7 @@ header h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:6px 0 8px;text-
   <p class="find" id="find"></p>
 </header>
 <nav class="tabs" id="tabs" aria-label="Region"></nav>
+<nav class="tabs sort" id="sort" aria-label="Sortieren nach"></nav>
 
 <style>
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;margin:10px 0}
@@ -52,6 +54,12 @@ header h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:6px 0 8px;text-
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ice),var(--top))}
 .kpis{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut)}
 .kpis b{color:var(--ink);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:2px 0 4px}
+.tiles div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 4px;text-align:center}
+.tiles b{display:block;font:800 17px "Red Hat Display",sans-serif;white-space:nowrap}
+.tiles span{font-size:12px;color:var(--mut)}
+.tiles .on{border-color:var(--top)}
+@media(max-width:380px){.tiles b{font-size:15px}}
 .spark{display:block;width:100%;height:46px;margin-top:8px}
 .st{font-size:13px;color:var(--mut);margin-top:6px}
 .st a{color:var(--ice)}
@@ -79,7 +87,7 @@ pre{white-space:pre-wrap;font-size:12px;color:var(--mut)}
   <h2>So liest du den Report</h2>
   <ul>
     <li><b>Neuschnee 24 h</b> = Zunahme der gemessenen Schneehöhe an der Station. Frischer Schnee setzt sich, der echte Neuschnee liegt daher oft etwas höher.</li>
-    <li><b>7 Tage</b> = Summe der täglichen Zunahmen (07:00-Stichwert). Das ist dein Track-Record.</li>
+    <li><b>7 / 10 Tage</b> = Summe der täglichen Zunahmen der Schneehöhe (07:00 → 07:00) plus Zuwachs seit heute früh, aus der Messreihe der Station. Das ist dein Track-Record.</li>
     <li>Vorarlberg: Der Lawinenwarndienst Vorarlberg veröffentlicht keine offenen Messdaten. Dort zählen GeoSphere-Stationen und die nächsten Tiroler Stationen.</li>
     <li>Stationen messen windgeschützt im Flachfeld. Nordhänge haben meist mehr, Kämme und Südhänge weniger.</li>
     <li>Viel Neuschnee + Wind = Lawinengefahr. Vor jedem Freeride-Tag: <a href="https://lawinen.report">lawinen.report</a> (Tirol), <a href="https://lawine.salzburg.at">lawine.salzburg.at</a>, <a href="https://oberoesterreich.avalanche-warnings.eu">LWD Oberösterreich</a>, <a href="https://www.lawine-steiermark.at">LWD Steiermark</a>, <a href="https://warndienste.cnv.at/dibos/lawine/index.html">LWD Vorarlberg</a>.</li>
@@ -96,6 +104,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const cm=v=>v==null?'–':(v>0?'+':'')+v+' cm';
 const regions=['Alle','Salzkammergut','Salzburg','Tirol Ost','Tirol West','Vorarlberg'];
 let cur='Alle';
+const SORTS=[['d24','24 h'],['d72','72 h'],['new7','7 Tage'],['new10','10 Tage'],['hs','Schneehöhe']];
+let sk='d24';try{const v=localStorage.getItem('powderSort');if(SORTS.some(s=>s[0]===v))sk=v}catch(e){}
+const lbl=k=>SORTS.find(s=>s[0]===k)[1];
+const val=(m,k)=>m?(m[k]??null):null;
+const fmt=(v,k)=>k==='hs'?(v==null?'–':v+' cm'):cm(v);
 try{const h=location.hash.slice(1);const f=regions.find(r=>r.toLowerCase().replace(' ','-')===h);if(f)cur=f}catch(e){}
 
 function spark(hist){
@@ -111,12 +124,15 @@ function render(){
   if(!D){document.getElementById('stamp').textContent='Noch keine Daten.';return}
   document.getElementById('stamp').textContent='Stand '+D.generated+' Uhr';
   const areas=D.areas.filter(a=>cur==='Alle'||a.area.region===cur);
-  const live=D.areas.filter(a=>a.main&&!a.main.stale);
+  const rank=a=>a.main&&!a.main.stale?(val(a.main,sk)??-1):-2;
+  areas.sort((x,y)=>rank(y)-rank(x));
+  const live=D.areas.filter(a=>a.main&&!a.main.stale).sort((x,y)=>rank(y)-rank(x));
   const best=live[0];
-  document.getElementById('title').textContent=best&&best.main.d24>0?`${best.area.name}: ${cm(best.main.d24)} in 24 h`:'Powder Report';
-  const top3=live.slice(0,3).map(a=>`<b>${esc(a.area.name)}</b> ${esc(cm(a.main.d24))}`).join(' · ');
-  document.getElementById('find').innerHTML=top3?'Am meisten Neuschnee: '+top3:'';
-  const mxd=Math.max(10,...live.map(a=>Math.max(a.main.d24||0,a.main.d72||0)));
+  const word=sk==='hs'?'Schneehöhe':'Neuschnee '+lbl(sk);
+  document.getElementById('title').textContent=best&&val(best.main,sk)>0?`${best.area.name}: ${sk==='hs'?val(best.main,sk)+' cm':cm(val(best.main,sk))} ${sk==='hs'?'Schnee':'in '+lbl(sk)}`:'Powder Report';
+  const top3=live.slice(0,3).map(a=>`<b>${esc(a.area.name)}</b> ${esc(fmt(val(a.main,sk),sk))}`).join(' · ');
+  document.getElementById('find').innerHTML=top3?(sk==='hs'?'Am meisten Schnee: ':'Am meisten '+esc(word)+': ')+top3:'';
+  const mxd=Math.max(10,...live.map(a=>val(a.main,sk)||0));
   document.getElementById('list').innerHTML=areas.map(a=>{
     const m=a.main;
     if(!m)return `<article class="card"><h2>${esc(a.area.name)}</h2><div class="st">Keine Messstation mit Schneehöhe im Umkreis gefunden.</div></article>`;
@@ -124,9 +140,10 @@ function render(){
     const rows=a.stations.map(s=>`<tr><td>${esc(s.name)} <span class="reg">${esc(s.source)}</span></td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'} cm</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');
     return `<article class="card${isBest?' best':''}">
       <div class="row"><div><h2>${esc(a.area.name)}</h2><div class="reg">${esc(a.area.region)} · Berg bis ${a.area.top} m</div></div>
-      <div class="big">${esc(cm(m.d24))}<small>Neuschnee 24 h</small></div></div>
-      <div class="bar"><i style="width:${Math.max(0,Math.min(100,(m.d24||0)/mxd*100))}%"></i></div>
-      <div class="kpis"><span>Schneehöhe <b>${m.hs} cm</b></span><span>48 h <b>${esc(cm(m.d48))}</b></span><span>72 h <b>${esc(cm(m.d72))}</b></span><span>7 Tage <b>${esc(cm(m.new7))}</b></span></div>
+      <div class="big">${esc(fmt(val(m,sk),sk))}<small>${esc(word)}</small></div></div>
+      <div class="bar"><i style="width:${Math.max(0,Math.min(100,(val(m,sk)||0)/mxd*100))}%"></i></div>
+      <div class="tiles">${SORTS.map(([k,l])=>`<div class="${k===sk?'on':''}"><b>${esc(fmt(val(m,k),k))}</b><span>${k==='hs'?'liegt':'Neu '+l}</span></div>`).join('')}</div>
+      ${m.days_known!=null&&m.days_known<11?`<div class="st">Erst ${m.days_known} von 11 Tageswerten vorhanden, 10-Tage-Summe noch unvollständig.</div>`:''}
       ${(()=>{const hs=a.stations.filter(s=>(s.alt||0)>=1300&&!s.stale&&s.hs!=null).map(s=>s.hs);return hs.length>1&&Math.max(...hs)!==Math.min(...hs)?`<div class="st">Bergstationen ringsum: ${Math.min(...hs)}–${Math.max(...hs)} cm</div>`:''})()}
       ${spark(m.hist)}
       <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=15/${+m.lat}/${+m.lon}">Karte</a> · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
@@ -138,7 +155,9 @@ function render(){
     D.all_stations.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.source)}</td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'}</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');
   document.getElementById('log').textContent=(D.log||[]).join('\n');
   document.getElementById('tabs').innerHTML=regions.map(r=>`<button type="button" data-r="${r}" aria-pressed="${r===cur}">${r}</button>`).join('');
+  document.getElementById('sort').innerHTML='<span class="reg" style="align-self:center">Sortieren:</span>'+SORTS.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k===sk}">${l}</button>`).join('');
 }
+document.getElementById('sort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sk=b.dataset.k;try{localStorage.setItem('powderSort',sk)}catch(x){}render()});
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.r;try{history.replaceState(null,'','#'+cur.toLowerCase().replace(' ','-'))}catch(x){}render()});
 render();
 }
