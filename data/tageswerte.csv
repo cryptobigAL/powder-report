@@ -126,6 +126,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-11-25,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,20,2026-11-25 07:00
 2026-11-25,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,18,2026-11-25 07:00
 2026-11-25,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-11-25 07:00
+2026-11-25,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,21,2026-11-25 07:00
 2026-11-25,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,20,2026-11-25 07:00
 2026-11-25,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,47,2026-11-25 07:00
 2026-11-25,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,13,2026-11-25 07:00
@@ -266,6 +267,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-11-26,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,21,2026-11-26 07:00
 2026-11-26,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,24,2026-11-26 07:00
 2026-11-26,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,3,2026-11-26 07:00
+2026-11-26,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,20,2026-11-26 07:00
 2026-11-26,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,19,2026-11-26 07:00
 2026-11-26,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,57,2026-11-26 07:00
 2026-11-26,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,8,2026-11-26 07:00
@@ -685,6 +687,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-11-29,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,22,2026-11-29 07:00
 2026-11-29,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,29,2026-11-29 07:00
 2026-11-29,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,15,2026-11-29 07:00
+2026-11-29,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,23,2026-11-29 07:00
 2026-11-29,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,30,2026-11-29 07:00
 2026-11-29,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,64,2026-11-29 07:00
 2026-11-29,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,16,2026-11-29 07:00
@@ -824,6 +827,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-11-30,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,22,2026-11-30 07:00
 2026-11-30,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,29,2026-11-30 07:00
 2026-11-30,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,13,2026-11-30 07:00
+2026-11-30,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,22,2026-11-30 07:00
 2026-11-30,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,29,2026-11-30 07:00
 2026-11-30,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,61,2026-11-30 07:00
 2026-11-30,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,16,2026-11-30 07:00
@@ -963,6 +967,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-01,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,22,2026-12-01 07:00
 2026-12-01,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-01 07:00
 2026-12-01,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,12,2026-12-01 07:00
+2026-12-01,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,23,2026-12-01 07:00
 2026-12-01,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-01 07:00
 2026-12-01,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,60,2026-12-01 07:00
 2026-12-01,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,19,2026-12-01 07:00
@@ -1102,6 +1107,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-02,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,21,2026-12-02 07:00
 2026-12-02,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-02 07:00
 2026-12-02,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,8,2026-12-02 07:00
+2026-12-02,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,22,2026-12-02 07:00
 2026-12-02,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,27,2026-12-02 07:00
 2026-12-02,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,57,2026-12-02 07:00
 2026-12-02,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,12,2026-12-02 07:00
@@ -1241,6 +1247,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-03,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,20,2026-12-03 07:00
 2026-12-03,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-03 07:00
 2026-12-03,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,8,2026-12-03 07:00
+2026-12-03,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,22,2026-12-03 07:00
 2026-12-03,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-03 07:00
 2026-12-03,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,56,2026-12-03 07:00
 2026-12-03,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,18,2026-12-03 07:00
@@ -1383,6 +1390,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-04,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,18,2026-12-04 07:00
 2026-12-04,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-04 07:00
 2026-12-04,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,9,2026-12-04 07:00
+2026-12-04,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-04 07:00
 2026-12-04,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-04 07:00
 2026-12-04,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,55,2026-12-04 07:00
 2026-12-04,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,18,2026-12-04 07:00
@@ -1525,6 +1533,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-05,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,19,2026-12-05 07:00
 2026-12-05,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-05 07:00
 2026-12-05,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,9,2026-12-05 07:00
+2026-12-05,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-05 07:00
 2026-12-05,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,27,2026-12-05 07:00
 2026-12-05,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,53,2026-12-05 07:00
 2026-12-05,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,17,2026-12-05 07:00
@@ -1667,6 +1676,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-06,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,20,2026-12-06 07:00
 2026-12-06,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-06 07:00
 2026-12-06,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,9,2026-12-06 07:00
+2026-12-06,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-06 07:00
 2026-12-06,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-06 07:00
 2026-12-06,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,52,2026-12-06 07:00
 2026-12-06,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,18,2026-12-06 07:00
@@ -1953,6 +1963,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-07,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,20,2026-12-07 07:00
 2026-12-07,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-07 07:00
 2026-12-07,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,9,2026-12-07 07:00
+2026-12-07,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,21,2026-12-07 07:00
 2026-12-07,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-07 07:00
 2026-12-07,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,51,2026-12-07 07:00
 2026-12-07,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,19,2026-12-07 07:00
@@ -2343,6 +2354,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-08,eaws-Altaussee Loser Schneemessstation-47.659-13.784,LWD Steiermark,Altaussee Loser Schneemessstation,1573.0,20,2026-12-08 07:00
 2026-12-08,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,25,2026-12-08 07:00
 2026-12-08,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,9,2026-12-08 07:00
+2026-12-08,eaws-Brandberg Kolmhaus-47.174-11.937,Hydro Tirol,Brandberg Kolmhaus,1845.0,20,2026-12-08 07:00
 2026-12-08,eaws-Bromberg - Ebensee-47.754-13.74,LWD OÖ,Bromberg - Ebensee,1400.0,28,2026-12-08 07:00
 2026-12-08,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,51,2026-12-08 07:00
 2026-12-08,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,19,2026-12-08 07:00
@@ -2698,7 +2710,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Arbeserkogel-47.321-11.747,"Universität Innsbruck, Insti",Arbeserkogel,2020.0,8,2026-12-09 00:30
 2026-12-09,eaws-Assling Compedal-46.799-12.614,Hydro Tirol,Assling Compedal,1918.0,7,2026-12-09 08:00
 2026-12-09,eaws-Auernigg-46.994-13.19,ÖBB,Auernigg,2313.0,17,2026-12-09 08:20
-2026-12-09,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-09 08:40
+2026-12-09,eaws-Bartiges Bödele-46.962-10.983,LWD Tirol,Bartiges Bödele,2104.0,26,2026-12-09 08:50
 2026-12-09,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,2,2026-12-09 07:00
 2026-12-09,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,1,2026-12-09 07:00
 2026-12-09,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,2,2026-12-09 07:00
@@ -2728,10 +2740,10 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Diedamskopf Schneemessfeld-47.338-10.025,Vorarlberg,Diedamskopf Schneemessfeld,1790.0,36,2026-12-09 08:20
 2026-12-09,eaws-Dresdner Hütte-46.997-11.14,Hydro Tirol,Dresdner Hütte,2290.0,51,2026-12-09 08:00
 2026-12-09,eaws-Duerrnbachhorn-47.669-12.617,LWD Bayern,Duerrnbachhorn,1580.0,18,2026-12-09 08:40
-2026-12-09,eaws-Durlaßboden-47.247-12.108,Verbund Hydro Power AG,Durlaßboden,1415.0,0,2026-12-09 08:40
+2026-12-09,eaws-Durlaßboden-47.247-12.108,Verbund Hydro Power AG,Durlaßboden,1415.0,0,2026-12-09 08:50
 2026-12-09,eaws-Dürrachsperre-47.507-11.591,Tiroler Wasserkraft AG,Dürrachsperre,946.0,12,2026-12-09 08:30
 2026-12-09,eaws-Ebnit Heumöser-47.344-9.743,Stadt Dornbirn,Ebnit Heumöser,1053.0,7,2026-12-09 08:20
-2026-12-09,eaws-Eissee-46.995-11.12,LWD Tirol,Eissee,2620.0,44,2026-12-09 08:40
+2026-12-09,eaws-Eissee-46.995-11.12,LWD Tirol,Eissee,2620.0,44,2026-12-09 08:50
 2026-12-09,eaws-Elferspitze Schneestation-47.073-11.291,LWD Tirol,Elferspitze Schneestation,2142.0,34,2026-12-09 08:40
 2026-12-09,eaws-Erfurter Hütte-47.442-11.762,LWD Tirol,Erfurter Hütte,1824.0,27,2026-12-09 08:40
 2026-12-09,eaws-Eselrücken-47.023-12.418,LWD Tirol,Eselrücken,2450.0,27,2026-12-09 08:40
@@ -2741,7 +2753,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Falkert-46.858-13.831,LWD Kärnten,Falkert,1886.0,30,2026-12-09 09:40
 2026-12-09,eaws-Faschina-47.272-9.908,Vorarlberg,Faschina,1487.0,15,2026-12-09 08:20
 2026-12-09,eaws-Fieberbrunn-Reckmoos-47.438-12.563,Hydro Tirol,Fieberbrunn-Reckmoos,1379.0,6,2026-12-09 08:00
-2026-12-09,eaws-Fiss Schneestation-47.065-10.585,LWD Tirol,Fiss Schneestation,2097.0,12,2026-12-09 08:30
+2026-12-09,eaws-Fiss Schneestation-47.065-10.585,LWD Tirol,Fiss Schneestation,2097.0,12,2026-12-09 08:50
 2026-12-09,eaws-Fiss Urgtal Schneestation-47.088-10.573,LWD Tirol,Fiss Urgtal Schneestation,1855.0,32,2026-12-09 08:40
 2026-12-09,eaws-Fiss-47.06-10.622,Hydro Tirol,Fiss,1506.0,5,2026-12-09 08:00
 2026-12-09,eaws-Flattach Resseck-46.962-13.125,LWD Kärnten,Flattach Resseck,2140.0,2,2026-12-09 09:30
@@ -2752,15 +2764,15 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Freschenhaus-47.299-9.777,Vorarlberg,Freschenhaus,1790.0,39,2026-12-09 08:20
 2026-12-09,eaws-Gallreideschrofen-47.052-11.335,LWD Tirol,Gallreideschrofen,2180.0,29,2026-12-09 08:40
 2026-12-09,eaws-Galsterberg Bottinghaus Schneemessstation-47.385-13.864,LWD Steiermark,Galsterberg Bottinghaus Schneemessstation,1686.0,17,2026-12-09 08:20
-2026-12-09,eaws-Gamoarbach-46.902-10.555,LWD Tirol,Gamoarbach,2581.0,43,2026-12-09 08:40
-2026-12-09,eaws-Gampberg Schneestation-47.112-10.271,LWD Tirol,Gampberg Schneestation,2153.0,36,2026-12-09 08:40
+2026-12-09,eaws-Gamoarbach-46.902-10.555,LWD Tirol,Gamoarbach,2581.0,43,2026-12-09 08:50
+2026-12-09,eaws-Gampberg Schneestation-47.112-10.271,LWD Tirol,Gampberg Schneestation,2153.0,36,2026-12-09 08:50
 2026-12-09,eaws-Gamsfeld-47.45-13.645,LWD Steiermark,Gamsfeld,2520.0,0,2026-12-09 08:20
 2026-12-09,eaws-Ganatschalm-47.138-10.397,ÖBB,Ganatschalm,1890.0,29,2026-12-09 08:00
 2026-12-09,eaws-Gargellen Schafberg-46.956-9.898,Vorarlberg,Gargellen Schafberg,2087.0,24,2026-12-09 08:40
 2026-12-09,eaws-Gatschiefer-46.841-9.932,SLF,Gatschiefer,2299.0,50,2026-12-09 08:30
 2026-12-09,eaws-Gaudeamushütte-47.549-12.324,Hydro Tirol,Gaudeamushütte,1265.0,2,2026-12-09 08:00
 2026-12-09,eaws-Gepatsch-Damm-46.96-10.738,Tiroler Wasserkraft AG,Gepatsch-Damm,1651.0,10,2026-12-09 08:30
-2026-12-09,eaws-Giggijoch-46.973-10.967,LWD Tirol,Giggijoch,2532.0,41,2026-12-09 08:40
+2026-12-09,eaws-Giggijoch-46.973-10.967,LWD Tirol,Giggijoch,2532.0,41,2026-12-09 08:50
 2026-12-09,eaws-Ginzling-47.1-11.81,Hydro Tirol,Ginzling,987.0,0,2026-12-09 08:00
 2026-12-09,eaws-Glatzbach-47.036-12.718,BOKU,Glatzbach,2600.0,0,2026-12-09 05:30
 2026-12-09,eaws-Goldeck Kaelberriegel-46.767-13.456,LWD Kärnten,Goldeck Kaelberriegel,1910.0,29,2026-12-09 09:40
@@ -2778,7 +2790,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Gschlössboden-47.121-12.431,Hydro Tirol,Gschlössboden,1729.6,21,2026-12-09 06:00
 2026-12-09,eaws-Guttenberghaus-47.451-13.684,LWD Steiermark,Guttenberghaus,2122.0,7,2026-12-09 08:20
 2026-12-09,eaws-Hahnenkamm (Reutte)-47.475-10.649,Hydro Tirol,Hahnenkamm (Reutte),1745.0,44,2026-12-09 08:30
-2026-12-09,eaws-Hairlachbach (Wasserfassung)-47.158-11.013,Tiroler Wasserkraft AG,Hairlachbach (Wasserfassung),1917.0,12,2026-12-09 08:30
+2026-12-09,eaws-Hairlachbach (Wasserfassung)-47.158-11.013,Tiroler Wasserkraft AG,Hairlachbach (Wasserfassung),1917.0,12,2026-12-09 08:45
 2026-12-09,eaws-Hanengretji-46.789-9.774,SLF,Hanengretji,2455.0,35,2026-12-09 08:30
 2026-12-09,eaws-Hasseck_Schnee-47.282-13.125,ÖBB,Hasseck_Schnee,1990.0,12,2026-12-09 08:40
 2026-12-09,eaws-Hauser Kaibling Schneemessstation-47.365-13.776,Hauser Kaibling Lift Ges.m b,Hauser Kaibling Schneemessstation,1782.0,9,2026-12-09 08:20
@@ -2786,7 +2798,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Hintere Fundusalm-47.115-10.891,Hydro Tirol,Hintere Fundusalm,1960.0,21,2026-12-09 08:00
 2026-12-09,eaws-Hinterriß-47.473-11.466,Hydro Tirol,Hinterriß,927.0,2,2026-12-09 08:00
 2026-12-09,eaws-Hochgasser Schneestation-47.148-12.518,LWD Tirol,Hochgasser Schneestation,2850.0,36,2026-12-09 08:40
-2026-12-09,eaws-Hochhörndl-47.425-12.559,LWD Tirol,Hochhörndl,1769.0,23,2026-12-09 08:40
+2026-12-09,eaws-Hochhörndl-47.425-12.559,LWD Tirol,Hochhörndl,1769.0,23,2026-12-09 08:50
 2026-12-09,eaws-Hoermoos-47.482-10.006,LWD Bayern,Hoermoos,1280.0,13,2026-12-09 08:20
 2026-12-09,eaws-Hoesskogel - Hinterstoder-47.667-14.176,LWD OÖ,Hoesskogel - Hinterstoder,1850.0,28,2026-12-09 08:20
 2026-12-09,eaws-Hohe Munde Gipfel-47.346-11.08,LWD Tirol,Hohe Munde Gipfel,2580.0,60,2026-12-09 08:40
@@ -2800,7 +2812,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Jöchelspitze-47.273-10.366,Hydro Tirol,Jöchelspitze,1697.0,26,2026-12-09 08:40
 2026-12-09,eaws-Kals am Großglockner-Figol-47.015-12.626,LWD Tirol,Kals am Großglockner-Figol,1742.73,20,2026-12-09 08:40
 2026-12-09,eaws-Kampenwand Schneestation-47.754-12.352,LWD Bayern,Kampenwand Schneestation,1450.0,10,2026-12-09 08:20
-2026-12-09,eaws-Kapall Schneestation-47.147-10.259,LWD Tirol,Kapall Schneestation,2098.0,40,2026-12-09 08:30
+2026-12-09,eaws-Kapall Schneestation-47.147-10.259,LWD Tirol,Kapall Schneestation,2098.0,40,2026-12-09 08:40
 2026-12-09,eaws-Kappl Sinsenergampen-47.061-10.34,LWD Tirol,Kappl Sinsenergampen,2012.0,42,2026-12-09 08:40
 2026-12-09,eaws-Kappl Spidur Alpe-47.092-10.412,LWD Tirol,Kappl Spidur Alpe,2205.0,36,2026-12-09 08:40
 2026-12-09,eaws-Karlsbader Hütte-46.766-12.791,Hydro Tirol,Karlsbader Hütte,2077.0,20,2026-12-09 08:00
@@ -2809,10 +2821,10 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Katrin - Bad Ischl-47.686-13.583,LWD OÖ,Katrin - Bad Ischl,1420.0,20,2026-12-09 08:40
 2026-12-09,eaws-Kaunertal Vergötschen-47.043-10.753,Hydro Tirol,Kaunertal Vergötschen,1269.0,9,2026-12-09 08:00
 2026-12-09,eaws-Kirchberg in Tirol-47.451-12.326,Hydro Tirol,Kirchberg in Tirol,799.0,2,2026-12-09 08:00
-2026-12-09,eaws-Kitzbüheler Horn Schneestation-47.465-12.437,LWD Tirol,Kitzbüheler Horn Schneestation,1710.0,25,2026-12-09 08:40
+2026-12-09,eaws-Kitzbüheler Horn Schneestation-47.465-12.437,LWD Tirol,Kitzbüheler Horn Schneestation,1710.0,25,2026-12-09 08:50
 2026-12-09,eaws-Kitzsteinhorn Alpincenter Schnee-47.209-12.684,LWD Salzburg,Kitzsteinhorn Alpincenter Schnee,2510.0,53,2026-12-09 08:40
 2026-12-09,eaws-Kitzsteinhorn Gletscherplateau-47.19-12.681,LWD Salzburg,Kitzsteinhorn Gletscherplateau,2885.0,51,2026-12-09 08:40
-2026-12-09,eaws-Kleiner Beil-47.351-12.016,LWD Tirol,Kleiner Beil,1880.0,34,2026-12-09 08:40
+2026-12-09,eaws-Kleiner Beil-47.351-12.016,LWD Tirol,Kleiner Beil,1880.0,34,2026-12-09 08:50
 2026-12-09,eaws-Kobalt Liftstation-47.421-10.348,LWD Bayern,Kobalt Liftstation,2070.0,61,2026-12-09 08:20
 2026-12-09,eaws-Koenigsleiten Schneemessfeld-47.261-12.093,LWD Salzburg,Koenigsleiten Schneemessfeld,2230.0,24,2026-12-09 08:40
 2026-12-09,eaws-Kogleralm - St. Pankraz-47.778-14.262,Nationalpark Kalkalpen und L,Kogleralm - St. Pankraz,1240.0,9,2026-12-09 08:20
@@ -2824,7 +2836,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Krinnenalpe Schneestation-47.48-10.589,LWD Tirol,Krinnenalpe Schneestation,1523.0,32,2026-12-09 08:40
 2026-12-09,eaws-Krippenstein - Obertraun-47.52-13.693,LWD OÖ,Krippenstein - Obertraun,1963.0,25,2026-12-09 08:40
 2026-12-09,eaws-Kuehroint-47.571-12.96,LWD Bayern,Kuehroint,1420.0,14,2026-12-09 08:20
-2026-12-09,eaws-Kühtai Längental-47.207-11.006,Tiroler Wasserkraft AG,Kühtai Längental,1917.6,28,2026-12-09 08:30
+2026-12-09,eaws-Kühtai Längental-47.207-11.006,Tiroler Wasserkraft AG,Kühtai Längental,1917.6,28,2026-12-09 08:45
 2026-12-09,eaws-Ladurns - Ladurns-46.935-11.366,LWD Bozen,Ladurns - Ladurns,1961.0,28,2026-12-09 08:30
 2026-12-09,eaws-Lampsenspitze Schneestation-47.153-11.121,LWD Tirol,Lampsenspitze Schneestation,2111.0,31,2026-12-09 08:40
 2026-12-09,eaws-Landeggalm-47.088-12.547,Hydro Tirol,Landeggalm,1705.0,17,2026-12-09 06:00
@@ -2840,7 +2852,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Lizumer Boden-47.167-11.642,Bundesforschungszentrum für ,Lizumer Boden,2040.0,18,2026-12-09 07:00
 2026-12-09,eaws-Loassattel-47.299-11.765,Hydro Tirol,Loassattel,1674.0,15,2026-12-09 08:00
 2026-12-09,eaws-Luksch Alp-46.783-9.891,SLF,Luksch Alp,2290.0,39,2026-12-09 08:30
-2026-12-09,eaws-Lämmerbichlalm-47.181-11.752,LWD Tirol,Lämmerbichlalm,2020.0,40,2026-12-09 08:40
+2026-12-09,eaws-Lämmerbichlalm-47.181-11.752,LWD Tirol,Lämmerbichlalm,2020.0,40,2026-12-09 08:50
 2026-12-09,eaws-Madrisa-46.909-9.874,SLF,Madrisa,2147.0,28,2026-12-09 08:30
 2026-12-09,eaws-Magdeburger Hütte-47.288-11.296,ÖBB,Magdeburger Hütte,1646.0,20,2026-12-09 08:30
 2026-12-09,eaws-Mallnitz Ankogel Hintere Lucke-47.037-13.203,LWD Kärnten,Mallnitz Ankogel Hintere Lucke,2317.0,37,2026-12-09 09:30
@@ -2861,9 +2873,9 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Mooserboden Bergstation-47.167-12.714,Verbund AHP Salzburg,Mooserboden Bergstation,2070.0,12,2026-12-09 08:20
 2026-12-09,eaws-Mosesgipfel Schneestation-46.818-12.323,LWD Tirol,Mosesgipfel Schneestation,2235.0,28,2026-12-09 08:40
 2026-12-09,eaws-Mölsjoch-47.166-11.59,Bundesforschungszentrum für ,Mölsjoch,2270.0,35,2026-12-09 07:10
-2026-12-09,eaws-Nachtweide-46.983-10.306,LWD Tirol,Nachtweide,2030.0,36,2026-12-09 08:30
+2026-12-09,eaws-Nachtweide-46.983-10.306,LWD Tirol,Nachtweide,2030.0,36,2026-12-09 08:40
 2026-12-09,eaws-Nassereither Alm-47.344-10.85,LWD Tirol,Nassereither Alm,1750.0,20,2026-12-09 08:40
-2026-12-09,eaws-Nauders Ganderbild-46.863-10.544,LWD Tirol,Nauders Ganderbild,2150.0,36,2026-12-09 08:40
+2026-12-09,eaws-Nauders Ganderbild-46.863-10.544,LWD Tirol,Nauders Ganderbild,2150.0,36,2026-12-09 08:50
 2026-12-09,eaws-Navis Kerschbaumsiedlung-47.13-11.506,Hydro Tirol,Navis Kerschbaumsiedlung,1473.0,0,2026-12-09 08:00
 2026-12-09,eaws-Nenzinger Himmel-47.095-9.648,Vorarlberg,Nenzinger Himmel,1305.0,11,2026-12-09 08:20
 2026-12-09,eaws-Neukirchen/Wildkogel Windstation-47.283-12.292,LWD Salzburg,Neukirchen/Wildkogel Windstation,2094.0,29,2026-12-09 08:20
@@ -2877,16 +2889,16 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Osterfelder-47.435-11.062,LWD Bayern,Osterfelder,1800.0,44,2026-12-09 08:20
 2026-12-09,eaws-Pass Lueg-47.567-13.2,ÖBB,Pass Lueg,552.0,18,2026-12-09 08:30
 2026-12-09,eaws-Penk Mölltal-46.914-13.255,ÖBB,Penk Mölltal,910.0,16,2026-12-09 08:30
-2026-12-09,eaws-Penken-47.175-11.833,Verbund Hydro Power AG,Penken,1785.0,1,2026-12-09 08:40
+2026-12-09,eaws-Penken-47.175-11.833,Verbund Hydro Power AG,Penken,1785.0,0,2026-12-09 08:50
 2026-12-09,eaws-Pfinnalm - Malga Pfinn-46.842-12.21,LWD Bozen,Pfinnalm - Malga Pfinn,2152.0,22,2026-12-09 08:30
-2026-12-09,eaws-Pischgraben-47.018-10.268,LWD Tirol,Pischgraben,2292.0,28,2026-12-09 08:40
-2026-12-09,eaws-Pitztaler Gletscher-46.927-10.881,Tiroler Wasserkraft AG,Pitztaler Gletscher,2837.3,107,2026-12-09 08:30
+2026-12-09,eaws-Pischgraben-47.018-10.268,LWD Tirol,Pischgraben,2292.0,28,2026-12-09 08:50
+2026-12-09,eaws-Pitztaler Gletscher-46.927-10.881,Tiroler Wasserkraft AG,Pitztaler Gletscher,2837.3,106,2026-12-09 08:45
 2026-12-09,eaws-Planneralm Loipe Schneemessstation-47.401-14.193,LWD Steiermark,Planneralm Loipe Schneemessstation,1707.0,27,2026-12-09 08:20
 2026-12-09,eaws-Plattkopf-47.127-12.066,Verbund Hydro Power AG,Plattkopf,2220.0,41,2026-12-09 08:40
-2026-12-09,eaws-Plojen-47.041-10.559,LWD Tirol,Plojen,2065.0,26,2026-12-09 08:40
+2026-12-09,eaws-Plojen-47.041-10.559,LWD Tirol,Plojen,2065.0,26,2026-12-09 08:50
 2026-12-09,eaws-Pratznerberg - Monte Pratzen-46.847-10.625,LWD Bozen,Pratznerberg - Monte Pratzen,2465.0,35,2026-12-09 08:30
 2026-12-09,eaws-Predigberg Schneestation-46.963-10.216,LWD Tirol,Predigberg Schneestation,2354.0,26,2026-12-09 08:40
-2026-12-09,eaws-Proviantdepot-46.83-10.823,"Universität Innsbruck, Insti",Proviantdepot,2737.0,40,2026-12-09 08:00
+2026-12-09,eaws-Proviantdepot-46.83-10.823,"Universität Innsbruck, Insti",Proviantdepot,2737.0,40,2026-12-09 08:40
 2026-12-09,eaws-Puerschling-47.596-10.994,LWD Bayern,Puerschling,1370.0,16,2026-12-09 08:20
 2026-12-09,eaws-Puitegg-47.395-11.153,LWD Tirol,Puitegg,1539.0,19,2026-12-09 08:40
 2026-12-09,eaws-Raucheggen Schneestation-46.806-12.472,LWD Tirol,Raucheggen Schneestation,2217.0,13,2026-12-09 08:40
@@ -2894,13 +2906,13 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Ravaischer Salaas-46.956-10.338,SLF,Ravaischer Salaas,2512.0,33,2026-12-09 08:30
 2026-12-09,eaws-Reiteralpe Schneestation-47.649-12.81,LWD Bayern,Reiteralpe Schneestation,1670.0,29,2026-12-09 08:20
 2026-12-09,eaws-Rendl Riffel 1-47.078-10.266,LWD Tirol,Rendl Riffel 1,1895.0,52,2026-12-09 08:40
-2026-12-09,eaws-Rettenbachferner-46.933-10.937,LWD Tirol,Rettenbachferner,2970.0,83,2026-12-09 08:30
-2026-12-09,eaws-Rifflsee Talstation Grubenkopf-46.963-10.852,LWD Tirol,Rifflsee Talstation Grubenkopf,2227.0,26,2026-12-09 08:30
-2026-12-09,eaws-Rosskar-46.86-11.044,LWD Tirol,Rosskar,2680.0,44,2026-12-09 08:40
+2026-12-09,eaws-Rettenbachferner-46.933-10.937,LWD Tirol,Rettenbachferner,2970.0,83,2026-12-09 08:40
+2026-12-09,eaws-Rifflsee Talstation Grubenkopf-46.963-10.852,LWD Tirol,Rifflsee Talstation Grubenkopf,2227.0,26,2026-12-09 08:40
+2026-12-09,eaws-Rosskar-46.86-11.044,LWD Tirol,Rosskar,2680.0,44,2026-12-09 08:50
 2026-12-09,eaws-Sarstein-47.594-13.699,ÖBB,Sarstein,1545.0,3,2026-12-09 08:40
 2026-12-09,eaws-Sattelalm - Hallstatt-47.579-13.616,LWD OÖ,Sattelalm - Hallstatt,1630.0,0,2026-12-09 08:40
-2026-12-09,eaws-Schlegeis-47.032-11.697,Verbund Hydro Power AG,Schlegeis,1795.0,15,2026-12-09 08:40
-2026-12-09,eaws-Schlicker Alm-47.154-11.303,LWD Tirol,Schlicker Alm,1645.0,27,2026-12-09 08:40
+2026-12-09,eaws-Schlegeis-47.032-11.697,Verbund Hydro Power AG,Schlegeis,1795.0,14,2026-12-09 08:50
+2026-12-09,eaws-Schlicker Alm-47.154-11.303,LWD Tirol,Schlicker Alm,1645.0,27,2026-12-09 08:50
 2026-12-09,eaws-Schlivèra-46.815-10.255,SLF,Schlivèra,2350.0,40,2026-12-09 08:30
 2026-12-09,eaws-Schlossalm Bergstation-47.155-13.061,LWD Salzburg,Schlossalm Bergstation,2059.0,0,2026-12-09 08:20
 2026-12-09,eaws-Schmittenhoehe Schneemessfeld-47.324-12.736,LWD Salzburg,Schmittenhoehe Schneemessfeld,1677.0,24,2026-12-09 08:40
@@ -2910,14 +2922,14 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Schöckbichl-47.027-11.178,LWD Tirol,Schöckbichl,2520.0,42,2026-12-09 08:40
 2026-12-09,eaws-Schöneben - Belpiano-46.807-10.498,LWD Bozen,Schöneben - Belpiano,2035.0,20,2026-12-09 08:30
 2026-12-09,eaws-See im Paznaun-47.086-10.47,Hydro Tirol,See im Paznaun,1027.0,1,2026-12-09 08:00
-2026-12-09,eaws-Seegrube-47.306-11.378,LWD Tirol,Seegrube,1921.0,29,2026-12-09 08:30
+2026-12-09,eaws-Seegrube-47.306-11.378,LWD Tirol,Seegrube,1921.0,29,2026-12-09 08:40
 2026-12-09,eaws-Serfaus Masner-47.02-10.488,LWD Tirol,Serfaus Masner,2491.0,57,2026-12-09 08:40
 2026-12-09,eaws-Sibratsgfäll Rindberg-47.428-10.068,Vorarlberg,Sibratsgfäll Rindberg,1316.0,15,2026-12-09 08:20
 2026-12-09,eaws-Silberspitze Schneemessung-47.185-10.566,LWD Tirol,Silberspitze Schneemessung,1941.0,42,2026-12-09 08:40
 2026-12-09,eaws-Silvretta Nova-46.982-9.991,Silvretta Montafon,Silvretta Nova,1960.0,35,2026-12-09 08:40
-2026-12-09,eaws-Sonnbergalm-46.874-11.01,LWD Tirol,Sonnbergalm,2529.0,43,2026-12-09 08:40
+2026-12-09,eaws-Sonnbergalm-46.874-11.01,LWD Tirol,Sonnbergalm,2529.0,43,2026-12-09 08:50
 2026-12-09,eaws-Sonntagsköpfl-47.275-11.752,LWD Tirol,Sonntagsköpfl,2060.0,23,2026-12-09 08:40
-2026-12-09,eaws-Speicherteich Axamer Lizum-47.18-11.288,LWD Tirol,Speicherteich Axamer Lizum,2103.0,41,2026-12-09 08:30
+2026-12-09,eaws-Speicherteich Axamer Lizum-47.18-11.288,LWD Tirol,Speicherteich Axamer Lizum,2103.0,41,2026-12-09 08:40
 2026-12-09,eaws-Speicherteich Panorama-46.919-10.938,LWD Tirol,Speicherteich Panorama,2898.0,50,2026-12-09 08:40
 2026-12-09,eaws-Spiss-46.96-10.427,Hydro Tirol,Spiss,1674.6,0,2026-12-09 08:00
 2026-12-09,eaws-Spitzingsee Feuerwehrhaus-47.662-11.889,LWD Bayern,Spitzingsee Feuerwehrhaus,1100.0,13,2026-12-09 08:20
@@ -2928,7 +2940,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-St Ulrich am Pillersee-47.51-12.593,Hydro Tirol,St Ulrich am Pillersee,868.3,8,2026-12-09 08:00
 2026-12-09,eaws-St Veit Zischke-46.937-12.422,LWD Tirol,St Veit Zischke,2115.0,20,2026-12-09 08:40
 2026-12-09,eaws-Stillup-47.109-11.889,Verbund Hydro Power AG,Stillup,1130.0,0,2026-12-09 08:40
-2026-12-09,eaws-Stubaier Wildspitze Daunferner-46.983-11.104,LWD Tirol,Stubaier Wildspitze Daunferner,3120.0,54,2026-12-09 08:40
+2026-12-09,eaws-Stubaier Wildspitze Daunferner-46.983-11.104,LWD Tirol,Stubaier Wildspitze Daunferner,3120.0,54,2026-12-09 08:50
 2026-12-09,eaws-Stutzenalm - Malga Senta-46.925-11.688,LWD Bozen,Stutzenalm - Malga Senta,2046.0,19,2026-12-09 08:30
 2026-12-09,eaws-Sölden-46.961-11.013,Hydro Tirol,Sölden,1382.0,3,2026-12-09 08:00
 2026-12-09,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,32,2026-12-09 07:00
@@ -2945,8 +2957,8 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Traminalm - Malga Tramin-46.795-11.477,LWD Bozen,Traminalm - Malga Tramin,2128.0,23,2026-12-09 08:30
 2026-12-09,eaws-Tristenboden - Tristenboden-46.921-12.107,LWD Bozen,Tristenboden - Tristenboden,2450.0,36,2026-12-09 08:30
 2026-12-09,eaws-Turracherhoehe-46.919-13.873,LWD Kärnten,Turracherhoehe,1795.0,28,2026-12-09 09:30
-2026-12-09,eaws-Tuxerjoch Schneestation-47.093-11.648,LWD Tirol,Tuxerjoch Schneestation,2380.0,26,2026-12-09 08:40
-2026-12-09,eaws-Ulmerhütte-47.147-10.212,LWD Tirol,Ulmerhütte,2205.0,62,2026-12-09 08:40
+2026-12-09,eaws-Tuxerjoch Schneestation-47.093-11.648,LWD Tirol,Tuxerjoch Schneestation,2380.0,26,2026-12-09 08:50
+2026-12-09,eaws-Ulmerhütte-47.147-10.212,LWD Tirol,Ulmerhütte,2205.0,62,2026-12-09 08:50
 2026-12-09,eaws-Valdafur-46.892-10.566,LWD Tirol,Valdafur,2500.0,25,2026-12-09 08:40
 2026-12-09,eaws-Vermunt-46.938-10.061,illwerke vkw AG,Vermunt,1736.0,19,2026-12-09 08:20
 2026-12-09,eaws-Vorderegg-46.874-10.921,LWD Tirol,Vorderegg,2200.0,18,2026-12-09 08:30
@@ -2956,7 +2968,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,eaws-Wasserfaller Alm - Malga Wasserfaller-46.846-11.299,LWD Bozen,Wasserfaller Alm - Malga Wasserfaller,1905.0,24,2026-12-09 08:30
 2026-12-09,eaws-Wattener Lizum-47.171-11.639,Hydro Tirol,Wattener Lizum,1970.0,19,2026-12-09 08:00
 2026-12-09,eaws-Weissfluhjoch-46.83-9.809,SLF,Weissfluhjoch,2536.0,47,2026-12-09 08:30
-2026-12-09,eaws-Weisssee LWD-46.873-10.714,LWD Tirol,Weisssee LWD,2480.0,37,2026-12-09 08:30
+2026-12-09,eaws-Weisssee LWD-46.873-10.714,LWD Tirol,Weisssee LWD,2480.0,37,2026-12-09 08:40
 2026-12-09,eaws-Wendelstein-47.704-12.024,LWD Bayern,Wendelstein,1580.0,28,2026-12-09 08:20
 2026-12-09,eaws-Wiesjoch-47.435-10.829,ÖBB,Wiesjoch,1760.0,31,2026-12-09 08:40
 2026-12-09,eaws-Wilde Krimml-47.263-11.995,Hydro Tirol,Wilde Krimml,2123.6,18,2026-12-09 08:00
