@@ -342,7 +342,7 @@ def save_daily(rows):
             w.writerow(rows[k])
 
 
-def value_near(series, target, tol_min=90):
+def value_near(series, target, tol_min=150):
     best = None
     for t, v in series:
         dt = abs((t - target).total_seconds()) / 60
@@ -391,6 +391,12 @@ def history(rows, key, days=14):
         day = (today - timedelta(days=back)).isoformat()
         r = rows.get((day, key))
         out.append([day, int(float(r["hs_cm"])) if r and r["hs_cm"] != "" else None])
+    # Sensor-Ausreißer glätten: einzelner Einbruch/Sprung, den der Folgetag wieder zurücknimmt
+    v = [x[1] for x in out]
+    for i in range(1, len(v) - 1):
+        a, b, c = v[i - 1], v[i], v[i + 1]
+        if None not in (a, b, c) and abs(a - c) <= 5 and abs(b - (a + c) / 2) > 5:
+            out[i][1] = round((a + c) / 2)
     return out
 
 
@@ -442,7 +448,8 @@ def assign(areas, stations):
         no_d24 = lambda st: not st.get("series") and not st.get("urls") and st.get("hsd24") is None
         tier = lambda d: 0 if d <= 2 else (1 if d <= 5 else (2 if d <= 10 else 3))
         zero = lambda st: cur_hs(st) == 0
-        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
+        plot = lambda st: any(w in st["name"].lower() for w in ("schneemess", "messfeld", "schneestation", "schnee"))
+        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), c[0] > 5, not plot(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
             berg = pref + [c for c in berg if c not in pref]
