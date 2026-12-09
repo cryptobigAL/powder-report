@@ -143,7 +143,7 @@ function render(){
       <div class="big">${esc(fmt(val(m,sk),sk))}<small>${esc(word)}</small></div></div>
       <div class="bar"><i style="width:${Math.max(0,Math.min(100,(val(m,sk)||0)/mxd*100))}%"></i></div>
       <div class="tiles">${SORTS.map(([k,l])=>`<div class="${k===sk?'on':''}"><b>${esc(fmt(val(m,k),k))}</b><span>${k==='hs'?'liegt':'Neu '+l}</span></div>`).join('')}</div>
-      ${m.days_known!=null&&m.days_known<11?`<div class="st">Erst ${m.days_known} von 11 Tageswerten vorhanden, 10-Tage-Summe noch unvollständig.</div>`:''}
+      ${m.days_known!=null&&m.days_known<10?`<div class="st">Erst ${m.days_known} von 11 Tageswerten vorhanden, 10-Tage-Summe noch unvollständig.</div>`:''}
       ${(()=>{const hs=a.stations.filter(s=>(s.alt||0)>=1300&&!s.stale&&s.hs!=null).map(s=>s.hs);return hs.length>1&&Math.max(...hs)!==Math.min(...hs)?`<div class="st">Bergstationen ringsum: ${Math.min(...hs)}–${Math.max(...hs)} cm</div>`:''})()}
       ${spark(m.hist)}
       <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=15/${+m.lat}/${+m.lon}">Karte</a> · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>

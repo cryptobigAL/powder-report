@@ -440,7 +440,7 @@ def assign(areas, stations):
                 cands.append((dist, key, s))
         berg = [c for c in cands if (c[2]["alt"] or 0) >= 1300 and (c[2]["alt"] or 0) <= a["top"] + 500 and c[0] <= 14]
         no_d24 = lambda st: not st.get("series") and not st.get("urls") and st.get("hsd24") is None
-        tier = lambda d: 0 if d <= 5 else (1 if d <= 10 else 2)
+        tier = lambda d: 0 if d <= 2 else (1 if d <= 5 else (2 if d <= 10 else 3))
         zero = lambda st: cur_hs(st) == 0
         berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), -(c[2]["alt"] or 0), c[0]))
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
@@ -523,6 +523,9 @@ if __name__ == "__main__":
             try:
                 ser = smet_series(st["urls"])
                 if ser:
+                    # aktuellen Live-Wert anhängen, falls die Messreihe hinterherhinkt
+                    if st.get("time") and st.get("hs") is not None and st["time"] > ser[-1][0] + timedelta(minutes=30):
+                        ser.append((st["time"], st["hs"]))
                     st["series"] = ser
                     ok += 1
             except Exception as e:  # noqa
