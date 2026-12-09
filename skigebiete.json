@@ -61,7 +61,8 @@
   "region": "Salzburg",
   "lat": 47.25,
   "lon": 13.56,
-  "top": 2300
+  "top": 2300,
+  "prefer": "Seekar Schneemess"
  },
  {
   "id": "snowspace",
