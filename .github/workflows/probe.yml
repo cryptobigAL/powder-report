@@ -6,8 +6,22 @@ jobs:
     steps:
       - run: |
           set +e
-          curl -sL -m 30 https://lawinen.report/assets/main-BYiTiUkC.js -o /tmp/m
-          echo "=== LR urls"; grep -oE '"https?://[^"]{5,120}"|`https?://[^`]{5,160}`' /tmp/m | sort -u | head -40
-          grep -oE '.{0,100}(HSD24|\.smet|weather_stations).{0,100}' /tmp/m | head -10
-          for js in $(grep -oE '\./[A-Za-z0-9_-]+\.js' /tmp/m | sort -u | head -60); do curl -sL -m 20 "https://lawinen.report/assets/${js#./}" -o /tmp/c; if grep -qE 'smet|HSD24|timeseries|weather_stations' /tmp/c; then echo "-- $js"; grep -oE '.{0,120}(smet|timeseries|weather_stations).{0,120}' /tmp/c | head -8; fi; done
-          echo "=== SBG stations chunk"; curl -sL -m 30 https://www.salzburg.gv.at/lawine/assets/f_AAqYlkeVC3rDYbKXc.js -o /tmp/f; wc -c </tmp/f; grep -oE '.{0,100}(fetch|\.json|\.csv|grafiken|/lawine/).{0,100}' /tmp/f | head -15
+          for h in https://static.avalanche.report https://lawinen.report https://avalanche.report; do u="$h/eaws_weather_stations/linea.geojson"; curl -s -m 40 -o /tmp/l -w "$u -> %{http_code} %{size_download}\n" "$u"; done
+          curl -s -m 60 https://static.avalanche.report/eaws_weather_stations/linea.geojson -o /tmp/l
+          python3 - <<'PY'
+          import json,collections
+          try:
+              d=json.load(open('/tmp/l'))
+          except Exception as e:
+              print('ERR',e, open('/tmp/l','rb').read(200)); raise SystemExit
+          f=d['features'];print('features',len(f)); print('props',sorted(f[0]['properties'].keys())[:60])
+          c=collections.Counter(); dates=collections.Counter()
+          for x in f:
+              p=x['properties']; c[str(p.get('operator') or p.get('dataProviderID') or p.get('microRegionID','')[:5])]+=1; dates[str(p.get('date') or p.get('dateTime') or '')[:10]]+=1
+          print(c.most_common(30)); print(dates.most_common(5))
+          for x in f:
+              p=x['properties'];n=str(p.get('name',''))
+              if any(k in n for k in ['Krippenstein','Feuerkogel','Loser','Tauplitz','Zwieselalm','Lech','Zürs','Montafon','Hochjoch','Gargellen','Katrin','Planai','Warth']): print(' ',n,{k:p.get(k) for k in ['HS','HSD24','date','operator','microRegionID']}, x['geometry']['coordinates'])
+          PY
+          echo "=== smet"; curl -s -m 40 https://wiski.tirol.gv.at/lawine/grafiken/smet/all/2201.smet.gz -o /tmp/s.gz -w "%{http_code} %{size_download}\n"; zcat /tmp/s.gz 2>/dev/null | head -30; zcat /tmp/s.gz | tail -3
+          curl -s -m 30 https://static.avalanche.report/weather_stations/stations.geojson | python3 -c "import json,sys;d=json.load(sys.stdin);p=d['features'][0]['properties'];print({k:p[k] for k in list(p)[:12]})"
