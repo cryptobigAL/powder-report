@@ -6,22 +6,13 @@ jobs:
     steps:
       - run: |
           set +e
-          for h in https://static.avalanche.report https://lawinen.report https://avalanche.report; do u="$h/eaws_weather_stations/linea.geojson"; curl -s -m 40 -o /tmp/l -w "$u -> %{http_code} %{size_download}\n" "$u"; done
           curl -s -m 60 https://static.avalanche.report/eaws_weather_stations/linea.geojson -o /tmp/l
           python3 - <<'PY'
-          import json,collections
-          try:
-              d=json.load(open('/tmp/l'))
-          except Exception as e:
-              print('ERR',e, open('/tmp/l','rb').read(200)); raise SystemExit
-          f=d['features'];print('features',len(f)); print('props',sorted(f[0]['properties'].keys())[:60])
-          c=collections.Counter(); dates=collections.Counter()
-          for x in f:
-              p=x['properties']; c[str(p.get('operator') or p.get('dataProviderID') or p.get('microRegionID','')[:5])]+=1; dates[str(p.get('date') or p.get('dateTime') or '')[:10]]+=1
-          print(c.most_common(30)); print(dates.most_common(5))
-          for x in f:
-              p=x['properties'];n=str(p.get('name',''))
-              if any(k in n for k in ['Krippenstein','Feuerkogel','Loser','Tauplitz','Zwieselalm','Lech','Zürs','Montafon','Hochjoch','Gargellen','Katrin','Planai','Warth']): print(' ',n,{k:p.get(k) for k in ['HS','HSD24','date','operator','microRegionID']}, x['geometry']['coordinates'])
+          import json
+          d=json.load(open('/tmp/l'))
+          for x in d['features']:
+              p=x['properties']
+              if p.get('name') in ('Krippenstein - Obertraun','Zürs Hexenboden','Altaussee Loser Schneemessstation','Kitzsteinhorn','Seegrube','Lech Kriegerhorn') or 'Schmittenh' in str(p.get('name')):
+                  print(p['name'],'|',p.get('operator'),'|',p.get('dataURLs'),'|',p.get('plot'), '| HS',p.get('HS'))
           PY
-          echo "=== smet"; curl -s -m 40 https://wiski.tirol.gv.at/lawine/grafiken/smet/all/2201.smet.gz -o /tmp/s.gz -w "%{http_code} %{size_download}\n"; zcat /tmp/s.gz 2>/dev/null | head -30; zcat /tmp/s.gz | tail -3
-          curl -s -m 30 https://static.avalanche.report/weather_stations/stations.geojson | python3 -c "import json,sys;d=json.load(sys.stdin);p=d['features'][0]['properties'];print({k:p[k] for k in list(p)[:12]})"
+          curl -sL -m 30 https://lawinen.report/assets/CAbKq_qQOhHNr1oeuMg.js -o /tmp/c; grep -oE '.{0,200}stationsDateTime.{0,300}' /tmp/c | head -3; grep -oE '.{0,150}dateTime.{0,150}' /tmp/c | head -8
