@@ -130,7 +130,7 @@ function render(){
   const live=D.areas.filter(a=>a.main&&!a.main.stale).sort((x,y)=>rank(y)-rank(x));
   const best=live[0];
   const word=sk==='hs'?'Schneehöhe':'Neuschnee '+lbl(sk);
-  document.getElementById('title').textContent=best&&val(best.main,sk)>0?`${best.area.name}: ${sk==='hs'?val(best.main,sk)+' cm':cm(val(best.main,sk))} ${sk==='hs'?'Schnee':'in '+lbl(sk)}`:'Powder Report';
+  document.getElementById('title').textContent=best&&val(best.main,sk)>0?`${best.area.name}: ${sk==='hs'?val(best.main,sk)+' cm':cm(val(best.main,sk))} ${sk==='hs'?'Schnee':'in '+lbl(sk).replace('Tage','Tagen')}`:'Powder Report';
   const top3=live.slice(0,3).map(a=>`<b>${esc(a.area.name)}</b> ${esc(fmt(val(a.main,sk),sk))}`).join(' · ');
   document.getElementById('find').innerHTML=top3?(sk==='hs'?'Am meisten Schnee: ':'Am meisten '+esc(word)+': ')+top3:'';
   const mxd=Math.max(10,...live.map(a=>val(a.main,sk)||0));
