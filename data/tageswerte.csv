@@ -1757,6 +1757,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-04,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-04 07:00
 2026-12-04,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-04 07:00
 2026-12-04,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-04 07:00
+2026-12-04,gs-11187,GeoSphere,Mittelberg,1204.0,7,2026-12-04 07:00
 2026-12-04,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-04 07:00
 2026-12-04,gs-11204,GeoSphere,Lienz,661.0,3,2026-12-04 07:00
 2026-12-04,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-04 07:00
@@ -1933,6 +1934,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-05,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,11,2026-12-05 07:00
 2026-12-05,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-05 07:00
 2026-12-05,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-05 07:00
+2026-12-05,gs-11187,GeoSphere,Mittelberg,1204.0,7,2026-12-05 07:00
 2026-12-05,gs-11200,GeoSphere,Kals,1352.0,6,2026-12-05 07:00
 2026-12-05,gs-11204,GeoSphere,Lienz,661.0,3,2026-12-05 07:00
 2026-12-05,gs-11206,GeoSphere,Doellach,1071.0,3,2026-12-05 07:00
