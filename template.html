@@ -149,6 +149,7 @@ function render(){
       ${(()=>{const hs=a.stations.filter(s=>(s.alt||0)>=1300&&!s.stale&&s.hs!=null).map(s=>s.hs);return hs.length>1&&Math.max(...hs)!==Math.min(...hs)?`<div class="st">Bergstationen ringsum: ${Math.min(...hs)}–${Math.max(...hs)} cm</div>`:''})()}
       ${spark(m.hist)}
       <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=15/${+m.lat}/${+m.lon}">Karte</a> · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
+      ${a.area.hinweis?`<div class="st"><b>Hinweis:</b> ${esc(a.area.hinweis)}</div>`:''}
       ${m.dist>10&&(m.alt||0)>=1300?'<div class="st stale">Nächste Bergstation ist '+m.dist+' km entfernt – nur grober Richtwert.</div>':''}
       ${(m.alt||0)<1300?'<div class="st stale">Keine Bergstation mit aktuellen Daten in der Nähe. Wert stammt aus dem Tal, am Berg liegt mehr.</div>':''}
       <details><summary>Alle Stationen im Umkreis</summary><table class="mini">${rows}</table></details>

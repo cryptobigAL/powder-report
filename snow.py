@@ -454,8 +454,20 @@ def assign(areas, stations):
         zero = lambda st: cur_hs(st) == 0
         plot = lambda st: any(w in st["name"].lower() for w in ("schneemess", "messfeld", "schneestation", "schnee"))
         # ÖBB/WLV-Stationen liegen in Lawinen-Anrissgebieten über Bahn/Straße -> nicht repräsentativ fürs Skigebiet
+        windy = lambda st: "wind" in re.split(r"\s[–-]\s", st["name"])[0].lower()
         special = lambda st: st["source"] in ("ÖBB", "WLV Salzburg") or "lawine" in st["name"].lower() or st["name"].lower().startswith(("oebb", "wlv"))
-        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), special(c[2]), tier(c[0]), not plot(c[2]), -(c[2]["alt"] or 0), c[0]))
+        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), special(c[2]) or windy(c[2]), tier(c[0]), not plot(c[2]), -(c[2]["alt"] or 0), c[0]))
+        # Ausreißer-Prüfung: weicht die gewählte Station stark vom Median der glaubwürdigen
+        # Stationen im Umkreis (<= 8 km) ab, nimm die glaubwürdige Station, die dem Median am nächsten liegt.
+        cred = [c for c in berg if c[0] <= 8 and not special(c[2]) and not windy(c[2]) and cur_hs(c[2]) is not None]
+        if berg and len(cred) >= 3 and not a.get("prefer"):
+            hs_list = sorted(cur_hs(c[2]) for c in cred)
+            med = hs_list[len(hs_list) // 2]
+            top_hs = cur_hs(berg[0][2]) or 0
+            if med > 10 and abs(top_hs - med) / med > 0.45:
+                best = min(cred, key=lambda c: (abs(cur_hs(c[2]) - med), c[0]))
+                log("Ausreißer:", a["name"], "|", berg[0][2]["name"], round(top_hs), "cm vs. Median", round(med), "->", best[2]["name"])
+                berg = [best] + [c for c in berg if c is not best]
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
             berg = pref + [c for c in berg if c not in pref]

@@ -5,7 +5,8 @@
   "region": "Salzkammergut",
   "lat": 47.815,
   "lon": 13.725,
-  "top": 1625
+  "top": 1625,
+  "hinweis": "Kein aktuelles Messfeld am Feuerkogel. Gezeigt wird Bromberg (Ebensee) des LWD OÖ."
  },
  {
   "id": "krippenstein",
@@ -21,7 +22,8 @@
   "region": "Salzkammergut",
   "lat": 47.56,
   "lon": 13.47,
-  "top": 1600
+  "top": 1600,
+  "hinweis": "Die Station Törleckbahn (Gosau) meldet 0 cm und ist vermutlich defekt. Gezeigt wird die nächste LWD-Station."
  },
  {
   "id": "katrin",
@@ -53,7 +55,8 @@
   "region": "Salzkammergut",
   "lat": 47.57,
   "lon": 14.0,
-  "top": 2000
+  "top": 2000,
+  "prefer": "Tauplitzalm Großsee"
  },
  {
   "id": "obertauern",
@@ -71,7 +74,8 @@
   "lat": 47.32,
   "lon": 13.42,
   "top": 2190,
-  "prefer": "Benzeck"
+  "prefer": "Benzeck",
+  "hinweis": "Zauchensee Gamskogelhütte meldet 0 cm (defekt). Benzeck liefert keinen 72-h-Wert."
  },
  {
   "id": "badgastein",
@@ -112,7 +116,9 @@
   "region": "Salzburg",
   "lat": 47.385,
   "lon": 12.64,
-  "top": 2096
+  "top": 2096,
+  "prefer": "Hochhörndl",
+  "hinweis": "Kein eigenes Schneemessfeld in Saalbach. Die Station im Ort liegt auf 975 m, die am Schattberg in einem Lawinenhang. Gezeigt wird Hochhörndl (Skicircus, Fieberbrunner Seite)."
  },
  {
   "id": "hinterglemm",
@@ -120,7 +126,9 @@
   "region": "Salzburg",
   "lat": 47.37,
   "lon": 12.57,
-  "top": 2000
+  "top": 2000,
+  "prefer": "Hochhörndl",
+  "hinweis": "Kein eigenes Schneemessfeld in Hinterglemm. Gezeigt wird Hochhörndl (Skicircus, Fieberbrunner Seite)."
  },
  {
   "id": "leogang",
@@ -128,7 +136,8 @@
   "region": "Salzburg",
   "lat": 47.43,
   "lon": 12.73,
-  "top": 1914
+  "top": 1914,
+  "hinweis": "Kein Messfeld am Asitz. Gezeigt wird die nächste Schneestation des LWD Salzburg."
  },
  {
   "id": "schmitten",
@@ -160,7 +169,9 @@
   "region": "Tirol Ost",
   "lat": 47.62,
   "lon": 12.57,
-  "top": 1860
+  "top": 1860,
+  "prefer": "Duerrnbachhorn",
+  "hinweis": "Dürrnbachhorn liegt direkt an der Winklmoosalm, die mit der Steinplatte verbunden ist."
  },
  {
   "id": "fieberbrunn",
@@ -184,7 +195,8 @@
   "region": "Tirol Ost",
   "lat": 47.49,
   "lon": 12.24,
-  "top": 1950
+  "top": 1950,
+  "hinweis": "Kein Messfeld in der SkiWelt. Die nächste Bergstation ist weit entfernt."
  },
  {
   "id": "skijuwel",
@@ -320,7 +332,8 @@
   "region": "Vorarlberg",
   "lat": 47.21,
   "lon": 10.15,
-  "top": 2450
+  "top": 2450,
+  "hinweis": "Lech Kriegerhorn meldet 0 cm (defekt). Gezeigt wird Zürs Hexenboden."
  },
  {
   "id": "warth",
@@ -328,7 +341,8 @@
   "region": "Vorarlberg",
   "lat": 47.255,
   "lon": 10.18,
-  "top": 2050
+  "top": 2050,
+  "hinweis": "Die Station Warth liegt im Ort (1.478 m), Lech Kriegerhorn ist defekt. Am Berg liegt mehr."
  },
  {
   "id": "montafon",
