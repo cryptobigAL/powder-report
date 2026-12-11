@@ -228,7 +228,8 @@
   "region": "Tirol West",
   "lat": 47.17,
   "lon": 11.84,
-  "top": 2500
+  "top": 2500,
+  "hinweis": "Die Penken-Station (im Skigebiet) misst auffällig weniger als die Stationen in den Nachbartälern (Brandberg 57 cm, Lämmerbichlalm 60 cm). Vermutlich windexponiert, am Berg liegt eher mehr."
  },
  {
   "id": "nordkette",
