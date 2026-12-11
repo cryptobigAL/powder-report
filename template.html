@@ -138,7 +138,7 @@ function render(){
     const m=a.main;
     if(!m)return `<article class="card"><h2>${esc(a.area.name)}</h2><div class="st">Keine Messstation mit Schneehöhe im Umkreis gefunden.</div></article>`;
     const isBest=best&&a===best;
-    const rows=a.stations.map(s=>`<tr><td>${esc(s.name)} <span class="reg">${esc(s.source)}</span></td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'} cm</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');
+    const rows='<tr><td></td><td class="n">Höhe</td><td class="n">km</td><td class="n">liegt</td><td class="n">72 h</td></tr>'+a.stations.map(s=>`<tr${s.key===m.key?' style="color:var(--top)"':''}><td>${esc(s.name)} <span class="reg">${esc(s.source)}</span></td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.dist}</td><td class="n">${s.hs??'–'} cm</td><td class="n">${esc(cm(s.d72))}</td></tr>`).join('');
     return `<article class="card${isBest?' best':''}">
       <div class="row"><div><h2>${esc(a.area.name)}</h2><div class="reg">${esc(a.area.region)} · Berg bis ${a.area.top} m</div></div>
       <div class="big">${esc(fmt(val(m,sk),sk))}<small>${esc(word)}</small></div></div>
@@ -151,7 +151,7 @@ function render(){
       <div class="st">${esc(m.name)}, ${m.alt?Math.round(m.alt)+' m':''}, ${m.dist} km entfernt · <a href="https://www.openstreetmap.org/?mlat=${+m.lat}&mlon=${+m.lon}#map=15/${+m.lat}/${+m.lon}">Karte</a> · <a href="${esc(m.link)}">${esc(m.source)}</a> · ${esc(m.time)}${m.stale?' · <span class="stale">Messwert veraltet</span>':''}</div>
       ${m.dist>10&&(m.alt||0)>=1300?'<div class="st stale">Nächste Bergstation ist '+m.dist+' km entfernt – nur grober Richtwert.</div>':''}
       ${(m.alt||0)<1300?'<div class="st stale">Keine Bergstation mit aktuellen Daten in der Nähe. Wert stammt aus dem Tal, am Berg liegt mehr.</div>':''}
-      <details><summary>Alle Stationen hier</summary><table class="mini">${rows}</table></details>
+      <details><summary>Alle Stationen im Umkreis</summary><table class="mini">${rows}</table></details>
     </article>`}).join('');
   document.getElementById('all').innerHTML='<tr><th>Station</th><th>Quelle</th><th class="n">Höhe</th><th class="n">HS</th><th class="n">24 h</th></tr>'+
     D.all_stations.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.source)}</td><td class="n">${s.alt?Math.round(s.alt)+' m':''}</td><td class="n">${s.hs??'–'}</td><td class="n">${esc(cm(s.d24))}</td></tr>`).join('');

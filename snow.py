@@ -463,6 +463,11 @@ def assign(areas, stations):
             if c[1] not in seen and len(chosen) < 3:
                 chosen.append(c)
                 seen.add(c[1])
+        # alle Bergstationen im Umkreis von 10 km (für die Detailtabelle)
+        for c in sorted(cands, key=lambda c: c[0]):
+            if c[1] not in seen and c[0] <= 10 and (c[2]["alt"] or 0) >= 1300 and len(chosen) < 10:
+                chosen.append(c)
+                seen.add(c[1])
         res.append((a, chosen))
     return res
 
@@ -477,6 +482,7 @@ def build(areas, stations, rows):
             sts.append(dict(key=key, name=s["name"], alt=s["alt"], source=s["source"], link=s["link"],
                             dist=round(dist, 1), lat=round(s["lat"], 5), lon=round(s["lon"], 5), **m))
         main = next((x for x in sts if not x["stale"] and (x["alt"] or 0) >= 1300), sts[0] if sts else None)
+        sts.sort(key=lambda x: x["dist"])
         report.append(dict(area=a, main=main, stations=sts))
     def score(r):
         m = r["main"]
