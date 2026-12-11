@@ -453,7 +453,9 @@ def assign(areas, stations):
         tier = lambda d: 0 if d <= 2 else (1 if d <= 5 else (2 if d <= 10 else 3))
         zero = lambda st: cur_hs(st) == 0
         plot = lambda st: any(w in st["name"].lower() for w in ("schneemess", "messfeld", "schneestation", "schnee"))
-        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), tier(c[0]), not plot(c[2]), -(c[2]["alt"] or 0), c[0]))
+        # ÖBB/WLV-Stationen liegen in Lawinen-Anrissgebieten über Bahn/Straße -> nicht repräsentativ fürs Skigebiet
+        special = lambda st: st["source"] in ("ÖBB", "WLV Salzburg") or "lawine" in st["name"].lower() or st["name"].lower().startswith(("oebb", "wlv"))
+        berg.sort(key=lambda c: (no_d24(c[2]), zero(c[2]), special(c[2]), tier(c[0]), not plot(c[2]), -(c[2]["alt"] or 0), c[0]))
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
             berg = pref + [c for c in berg if c not in pref]
