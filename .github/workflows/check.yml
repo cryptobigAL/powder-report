@@ -1,0 +1,11 @@
+name: Check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for q in "" "?t=$(date +%s%N)"; do curl -sI "https://raw.githack.com/cryptobigAL/powder-report/main/docs/index.html$q" | grep -iE 'cache|age:|x-' ; curl -s "https://raw.githack.com/cryptobigAL/powder-report/main/docs/index.html$q" | grep -oE '"generated": ?"[^"]+"' | head -1; done
+          curl -s "https://cdn.jsdelivr.net/gh/cryptobigAL/powder-report@main/docs/data.json" | head -c 80; echo
+          curl -sI "https://cdn.jsdelivr.net/gh/cryptobigAL/powder-report@main/docs/data.json" | grep -iE 'access-control|content-type|age'
+          curl -s "https://purge.jsdelivr.net/gh/cryptobigAL/powder-report@main/docs/data.json" | head -c 300; echo
