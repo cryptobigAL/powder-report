@@ -70,7 +70,8 @@
   "region": "Salzburg",
   "lat": 47.32,
   "lon": 13.42,
-  "top": 2190
+  "top": 2190,
+  "prefer": "Benzeck"
  },
  {
   "id": "badgastein",

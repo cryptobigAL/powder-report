@@ -408,9 +408,10 @@ def cur_hs(s):
 def new_sum(hist, n, now_hs):
     """Summe der täglichen Zunahmen (07:00 -> 07:00) über n Tage, plus Zuwachs seit heute 07:00."""
     vals = [v for _, v in hist[-(n + 1):]]
-    tot = sum(max(0, b - a) for a, b in zip(vals, vals[1:]) if a is not None and b is not None)
-    if vals and vals[-1] is not None and now_hs is not None:
-        tot += max(0, round(now_hs) - vals[-1])
+    known_vals = [v for v in vals if v is not None]
+    tot = sum(max(0, b - a) for a, b in zip(known_vals, known_vals[1:]))  # Lücken überbrücken
+    if known_vals and now_hs is not None:
+        tot += max(0, round(now_hs) - known_vals[-1])  # Zuwachs seit letztem Tageswert
     known = sum(1 for v in vals if v is not None)
     return round(tot), known
 
@@ -429,6 +430,9 @@ def metrics(key, s, rows):
         d24, d48, d72 = [None if s.get(k) is None else round(s[k]) for k in ("hsd24", "hsd48", "hsd72")]
     new7, k7 = new_sum(hist, 7, hs)
     new10, k10 = new_sum(hist, 10, hs)
+    # Plausibilität: 7 Tage enthalten die letzten 72 h, 10 Tage enthalten 7 Tage
+    new7 = max(new7, d72 or 0, d48 or 0, d24 or 0)
+    new10 = max(new10, new7)
     stale = t is None or (NOW - t) > timedelta(hours=12)
     return dict(hs=hs, d24=d24, d48=d48, d72=d72, new7=new7, new10=new10, days_known=k10, hist=hist,
                 time=t.astimezone(TZ).strftime("%d.%m. %H:%M") if t else "?", stale=stale)
