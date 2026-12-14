@@ -474,9 +474,9 @@ def assign(areas, stations):
                 berg = [best] + [c for c in berg if c is not best]
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
-            # Sicherheitsnetz: weicht die Wunschstation stark vom Median ab (z. B. Windverfrachtung),
+            # Sicherheitsnetz: zeigt die Wunschstation deutlich weniger als der Median (z. B. ausgeblasen),
             # gilt sie diesmal nicht als Hauptstation.
-            if pref and med is not None and med > 10 and abs((cur_hs(pref[0][2]) or 0) - med) / med > 0.45:
+            if pref and med is not None and med > 10 and (cur_hs(pref[0][2]) or 0) < med * 0.55:  # nur "zu wenig" (ausgeblasen)
                 best = min(cred, key=lambda c: (abs(cur_hs(c[2]) - med), c[0]))
                 log("Wunschstation weicht ab:", a["name"], "|", pref[0][2]["name"], round(cur_hs(pref[0][2]) or 0),
                     "cm vs. Median", round(med), "->", best[2]["name"])
