@@ -2,7 +2,9 @@ name: Powder Report
 
 on:
   schedule:
-    - cron: "17 4-19/2 * * *"   # alle 2 Stunden, 05:17–19:17 Wien (Winterzeit)
+    - cron: "7 1-21/4 * * *"   # alle 4 Stunden rund um die Uhr (02:07, 06:07, … Wien Winterzeit)
+    # GitHub lässt geplante Läufe oft ausfallen – ein Claude-Zeitplan startet den Lauf
+    # zusätzlich per workflow_dispatch, falls der letzte Lauf zu alt ist.
   workflow_dispatch:
 
 permissions:
@@ -28,5 +30,11 @@ jobs:
           git config user.name "powder-bot"
           git config user.email "powder-bot@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "Report $(TZ=Europe/Vienna date +'%Y-%m-%d %H:%M')"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Report $(TZ=Europe/Vienna date +'%Y-%m-%d %H:%M')"
+          # Falls inzwischen jemand anders gepusht hat: neu aufsetzen, eigene (neuere) Daten gewinnen
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
