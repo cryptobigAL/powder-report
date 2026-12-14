@@ -462,9 +462,11 @@ def assign(areas, stations):
         ref_alt = (berg[0][2]["alt"] or 0) if berg else 0
         cred = [c for c in berg if c[0] <= 6 and abs((c[2]["alt"] or 0) - ref_alt) <= 300
                 and not special(c[2]) and not windy(c[2]) and cur_hs(c[2]) is not None]
-        if berg and len(cred) >= 3 and not a.get("prefer"):
+        med = None
+        if berg and len(cred) >= 3:
             hs_list = sorted(cur_hs(c[2]) for c in cred)
             med = hs_list[len(hs_list) // 2]
+        if med is not None and not a.get("prefer"):
             top_hs = cur_hs(berg[0][2]) or 0
             if med > 10 and abs(top_hs - med) / med > 0.45:
                 best = min(cred, key=lambda c: (abs(cur_hs(c[2]) - med), c[0]))
@@ -472,7 +474,15 @@ def assign(areas, stations):
                 berg = [best] + [c for c in berg if c is not best]
         if a.get("prefer"):  # manuell gewählte Hauptstation (Name enthält ...)
             pref = [c for c in cands if a["prefer"].lower() in c[2]["name"].lower()]
-            berg = pref + [c for c in berg if c not in pref]
+            # Sicherheitsnetz: weicht die Wunschstation stark vom Median ab (z. B. Windverfrachtung),
+            # gilt sie diesmal nicht als Hauptstation.
+            if pref and med is not None and med > 10 and abs((cur_hs(pref[0][2]) or 0) - med) / med > 0.45:
+                best = min(cred, key=lambda c: (abs(cur_hs(c[2]) - med), c[0]))
+                log("Wunschstation weicht ab:", a["name"], "|", pref[0][2]["name"], round(cur_hs(pref[0][2]) or 0),
+                    "cm vs. Median", round(med), "->", best[2]["name"])
+                berg = [best] + [c for c in berg if c is not best]
+            else:
+                berg = pref + [c for c in berg if c not in pref]
         rest = sorted(cands, key=lambda c: c[0])
         chosen, seen = [], set()
         for c in berg[:2] + rest:
