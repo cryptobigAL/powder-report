@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 21:02",
+ "generated": "2026-12-14 21:07",
  "areas": [
   {
    "area": {
@@ -891,10 +891,10 @@
      "dist": 1.4,
      "lat": 47.19954,
      "lon": 12.70111,
-     "hs": 107,
+     "hs": 106,
      "d24": 25,
-     "d48": 26,
-     "d72": 36,
+     "d48": 25,
+     "d72": 35,
      "new7": 88,
      "new10": 88,
      "days_known": 8,
@@ -956,7 +956,7 @@
        107
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -1110,7 +1110,7 @@
        50
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -1493,6 +1493,712 @@
       [
        "2026-12-14",
        109
+      ]
+     ],
+     "time": "14.12. 20:50",
+     "stale": false
+    }
+   ]
+  },
+  {
+   "area": {
+    "id": "obertauern",
+    "name": "Obertauern",
+    "region": "Salzburg",
+    "lat": 47.25,
+    "lon": 13.56,
+    "top": 2300,
+    "prefer": "Seekar Schneemess"
+   },
+   "main": {
+    "key": "eaws-Obertauern/Seekar Schneemessfeld-47.271-13.548",
+    "name": "Obertauern/Seekar Schneemessfeld",
+    "alt": 2178.0,
+    "source": "LWD Salzburg",
+    "link": "https://lawinen.report/weather/stations",
+    "dist": 2.4,
+    "lat": 47.27056,
+    "lon": 13.54833,
+    "hs": 161,
+    "d24": 32,
+    "d48": 43,
+    "d72": 36,
+    "new7": 94,
+    "new10": 95,
+    "days_known": 11,
+    "hist": [
+     [
+      "2026-12-01",
+      79
+     ],
+     [
+      "2026-12-02",
+      74
+     ],
+     [
+      "2026-12-03",
+      73
+     ],
+     [
+      "2026-12-04",
+      73
+     ],
+     [
+      "2026-12-05",
+      74
+     ],
+     [
+      "2026-12-06",
+      74
+     ],
+     [
+      "2026-12-07",
+      74
+     ],
+     [
+      "2026-12-08",
+      74
+     ],
+     [
+      "2026-12-09",
+      73
+     ],
+     [
+      "2026-12-10",
+      108
+     ],
+     [
+      "2026-12-11",
+      125
+     ],
+     [
+      "2026-12-12",
+      121
+     ],
+     [
+      "2026-12-13",
+      119
+     ],
+     [
+      "2026-12-14",
+      134
+     ]
+    ],
+    "time": "14.12. 20:40",
+    "stale": false
+   },
+   "stations": [
+    {
+     "key": "eaws-Obertauern Seekar/Tal-47.249-13.561",
+     "name": "Obertauern Seekar/Tal",
+     "alt": 1738.0,
+     "source": "LWD Salzburg",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 0.1,
+     "lat": 47.24944,
+     "lon": 13.56083,
+     "hs": 94,
+     "d24": 12,
+     "d48": 10,
+     "d72": 20,
+     "new7": 75,
+     "new10": 77,
+     "days_known": 11,
+     "hist": [
+      [
+       "2026-12-01",
+       26
+      ],
+      [
+       "2026-12-02",
+       22
+      ],
+      [
+       "2026-12-03",
+       22
+      ],
+      [
+       "2026-12-04",
+       22
+      ],
+      [
+       "2026-12-05",
+       23
+      ],
+      [
+       "2026-12-06",
+       22
+      ],
+      [
+       "2026-12-07",
+       23
+      ],
+      [
+       "2026-12-08",
+       24
+      ],
+      [
+       "2026-12-09",
+       21
+      ],
+      [
+       "2026-12-10",
+       52
+      ],
+      [
+       "2026-12-11",
+       61
+      ],
+      [
+       "2026-12-12",
+       89
+      ],
+      [
+       "2026-12-13",
+       88
+      ],
+      [
+       "2026-12-14",
+       88
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "sbg-3455082",
+     "name": "Obertauern - Zehnerkar Mittelstation Schnee (1950m) – Obertauern - Gamsleitenplatte Windstation",
+     "alt": 1950.0,
+     "source": "LWD Salzburg",
+     "link": "https://www.salzburg.gv.at/lawine/#/table",
+     "dist": 1.3,
+     "lat": 47.24515,
+     "lon": 13.54389,
+     "hs": 31,
+     "d24": 5,
+     "d48": 7,
+     "d72": 12,
+     "new7": 30,
+     "new10": 30,
+     "days_known": 8,
+     "hist": [
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       4
+      ],
+      [
+       "2026-12-08",
+       3
+      ],
+      [
+       "2026-12-09",
+       6
+      ],
+      [
+       "2026-12-10",
+       22
+      ],
+      [
+       "2026-12-11",
+       22
+      ],
+      [
+       "2026-12-12",
+       23
+      ],
+      [
+       "2026-12-13",
+       21
+      ],
+      [
+       "2026-12-14",
+       31
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "eaws-Obertauern/Schaidberg Schneemessf-47.245-13.579",
+     "name": "Obertauern/Schaidberg Schneemessf",
+     "alt": 1986.0,
+     "source": "LWD Salzburg",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 1.5,
+     "lat": 47.24528,
+     "lon": 13.57917,
+     "hs": 95,
+     "d24": 7,
+     "d48": 2,
+     "d72": 0,
+     "new7": 125,
+     "new10": 142,
+     "days_known": 10,
+     "hist": [
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       21
+      ],
+      [
+       "2026-12-04",
+       23
+      ],
+      [
+       "2026-12-05",
+       27
+      ],
+      [
+       "2026-12-06",
+       39
+      ],
+      [
+       "2026-12-07",
+       40
+      ],
+      [
+       "2026-12-08",
+       45
+      ],
+      [
+       "2026-12-09",
+       94
+      ],
+      [
+       "2026-12-10",
+       94
+      ],
+      [
+       "2026-12-11",
+       94
+      ],
+      [
+       "2026-12-12",
+       93
+      ],
+      [
+       "2026-12-13",
+       24
+      ],
+      [
+       "2026-12-14",
+       null
+      ]
+     ],
+     "time": "13.12. 20:50",
+     "stale": true
+    },
+    {
+     "key": "eaws-Obertauern/Seekar Schneemessfeld-47.271-13.548",
+     "name": "Obertauern/Seekar Schneemessfeld",
+     "alt": 2178.0,
+     "source": "LWD Salzburg",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 2.4,
+     "lat": 47.27056,
+     "lon": 13.54833,
+     "hs": 161,
+     "d24": 32,
+     "d48": 43,
+     "d72": 36,
+     "new7": 94,
+     "new10": 95,
+     "days_known": 11,
+     "hist": [
+      [
+       "2026-12-01",
+       79
+      ],
+      [
+       "2026-12-02",
+       74
+      ],
+      [
+       "2026-12-03",
+       73
+      ],
+      [
+       "2026-12-04",
+       73
+      ],
+      [
+       "2026-12-05",
+       74
+      ],
+      [
+       "2026-12-06",
+       74
+      ],
+      [
+       "2026-12-07",
+       74
+      ],
+      [
+       "2026-12-08",
+       74
+      ],
+      [
+       "2026-12-09",
+       73
+      ],
+      [
+       "2026-12-10",
+       108
+      ],
+      [
+       "2026-12-11",
+       125
+      ],
+      [
+       "2026-12-12",
+       121
+      ],
+      [
+       "2026-12-13",
+       119
+      ],
+      [
+       "2026-12-14",
+       134
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "eaws-Wlv Ernstalm Schneestation-47.229-13.585",
+     "name": "Wlv Ernstalm Schneestation",
+     "alt": 1840.0,
+     "source": "WLV Salzburg",
+     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
+     "dist": 3.0,
+     "lat": 47.22917,
+     "lon": 13.585,
+     "hs": 76,
+     "d24": 10,
+     "d48": 12,
+     "d72": 17,
+     "new7": 55,
+     "new10": 56,
+     "days_known": 11,
+     "hist": [
+      [
+       "2026-12-01",
+       24
+      ],
+      [
+       "2026-12-02",
+       22
+      ],
+      [
+       "2026-12-03",
+       21
+      ],
+      [
+       "2026-12-04",
+       21
+      ],
+      [
+       "2026-12-05",
+       20
+      ],
+      [
+       "2026-12-06",
+       21
+      ],
+      [
+       "2026-12-07",
+       21
+      ],
+      [
+       "2026-12-08",
+       21
+      ],
+      [
+       "2026-12-09",
+       21
+      ],
+      [
+       "2026-12-10",
+       42
+      ],
+      [
+       "2026-12-11",
+       48
+      ],
+      [
+       "2026-12-12",
+       67
+      ],
+      [
+       "2026-12-13",
+       69
+      ],
+      [
+       "2026-12-14",
+       71
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "eaws-Wlv Gottschallalm Schnee-47.256-13.518",
+     "name": "Wlv Gottschallalm Schnee",
+     "alt": 1670.0,
+     "source": "WLV Salzburg",
+     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
+     "dist": 3.3,
+     "lat": 47.25639,
+     "lon": 13.5175,
+     "hs": 83,
+     "d24": 18,
+     "d48": 14,
+     "d72": 15,
+     "new7": 71,
+     "new10": 72,
+     "days_known": 11,
+     "hist": [
+      [
+       "2026-12-01",
+       13
+      ],
+      [
+       "2026-12-02",
+       11
+      ],
+      [
+       "2026-12-03",
+       11
+      ],
+      [
+       "2026-12-04",
+       12
+      ],
+      [
+       "2026-12-05",
+       11
+      ],
+      [
+       "2026-12-06",
+       12
+      ],
+      [
+       "2026-12-07",
+       12
+      ],
+      [
+       "2026-12-08",
+       12
+      ],
+      [
+       "2026-12-09",
+       12
+      ],
+      [
+       "2026-12-10",
+       40
+      ],
+      [
+       "2026-12-11",
+       44
+      ],
+      [
+       "2026-12-12",
+       71
+      ],
+      [
+       "2026-12-13",
+       74
+      ],
+      [
+       "2026-12-14",
+       76
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "eaws-Wlv Graggaberalm Schneemessfeld-47.193-13.616",
+     "name": "Wlv Graggaberalm Schneemessfeld",
+     "alt": 1835.0,
+     "source": "WLV Salzburg",
+     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
+     "dist": 7.6,
+     "lat": 47.19306,
+     "lon": 13.61556,
+     "hs": 39,
+     "d24": -4,
+     "d48": 22,
+     "d72": 24,
+     "new7": 34,
+     "new10": 37,
+     "days_known": 11,
+     "hist": [
+      [
+       "2026-12-01",
+       16
+      ],
+      [
+       "2026-12-02",
+       14
+      ],
+      [
+       "2026-12-03",
+       15
+      ],
+      [
+       "2026-12-04",
+       14
+      ],
+      [
+       "2026-12-05",
+       13
+      ],
+      [
+       "2026-12-06",
+       12
+      ],
+      [
+       "2026-12-07",
+       15
+      ],
+      [
+       "2026-12-08",
+       15
+      ],
+      [
+       "2026-12-09",
+       11
+      ],
+      [
+       "2026-12-10",
+       11
+      ],
+      [
+       "2026-12-11",
+       14
+      ],
+      [
+       "2026-12-12",
+       15
+      ],
+      [
+       "2026-12-13",
+       34
+      ],
+      [
+       "2026-12-14",
+       45
+      ]
+     ],
+     "time": "14.12. 20:40",
+     "stale": false
+    },
+    {
+     "key": "eaws-Zauchensee/Gamskogelhuette-47.281-13.444",
+     "name": "Zauchensee/Gamskogelhuette",
+     "alt": 1878.0,
+     "source": "LWD Salzburg",
+     "link": "https://lawinen.report/weather/stations",
+     "dist": 9.4,
+     "lat": 47.28111,
+     "lon": 13.44444,
+     "hs": 0,
+     "d24": null,
+     "d48": null,
+     "d72": null,
+     "new7": 0,
+     "new10": 0,
+     "days_known": 6,
+     "hist": [
+      [
+       "2026-12-01",
+       null
+      ],
+      [
+       "2026-12-02",
+       null
+      ],
+      [
+       "2026-12-03",
+       null
+      ],
+      [
+       "2026-12-04",
+       null
+      ],
+      [
+       "2026-12-05",
+       null
+      ],
+      [
+       "2026-12-06",
+       null
+      ],
+      [
+       "2026-12-07",
+       null
+      ],
+      [
+       "2026-12-08",
+       null
+      ],
+      [
+       "2026-12-09",
+       0
+      ],
+      [
+       "2026-12-10",
+       0
+      ],
+      [
+       "2026-12-11",
+       0
+      ],
+      [
+       "2026-12-12",
+       0
+      ],
+      [
+       "2026-12-13",
+       0
+      ],
+      [
+       "2026-12-14",
+       0
       ]
      ],
      "time": "14.12. 20:40",
@@ -2238,9 +2944,9 @@
     "lat": 47.0704,
     "lon": 13.05384,
     "hs": 77,
-    "d24": 30,
-    "d48": 30,
-    "d72": 42,
+    "d24": 29,
+    "d48": 29,
+    "d72": 41,
     "new7": 71,
     "new10": 71,
     "days_known": 8,
@@ -2302,7 +3008,7 @@
       77
      ]
     ],
-    "time": "14.12. 20:40",
+    "time": "14.12. 20:50",
     "stale": false
    },
    "stations": [
@@ -2393,9 +3099,9 @@
      "lat": 47.0704,
      "lon": 13.05384,
      "hs": 77,
-     "d24": 30,
-     "d48": 30,
-     "d72": 42,
+     "d24": 29,
+     "d48": 29,
+     "d72": 41,
      "new7": 71,
      "new10": 71,
      "days_known": 8,
@@ -2457,7 +3163,7 @@
        77
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -2469,7 +3175,7 @@
      "dist": 2.3,
      "lat": 47.0581,
      "lon": 13.07717,
-     "hs": 37,
+     "hs": 36,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -2534,7 +3240,7 @@
        37
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -3394,7 +4100,7 @@
        129
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     }
    ]
@@ -3802,7 +4508,7 @@
       129
      ]
     ],
-    "time": "14.12. 20:40",
+    "time": "14.12. 20:50",
     "stale": false
    },
    "stations": [
@@ -3880,7 +4586,7 @@
        129
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -4675,9 +5381,9 @@
      "lat": 47.0704,
      "lon": 13.05384,
      "hs": 77,
-     "d24": 30,
-     "d48": 30,
-     "d72": 42,
+     "d24": 29,
+     "d48": 29,
+     "d72": 41,
      "new7": 71,
      "new10": 71,
      "days_known": 8,
@@ -4739,7 +5445,7 @@
        77
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -4751,7 +5457,7 @@
      "dist": 7.3,
      "lat": 47.0581,
      "lon": 13.07717,
-     "hs": 37,
+     "hs": 36,
      "d24": 0,
      "d48": 0,
      "d72": 0,
@@ -4816,7 +5522,7 @@
        37
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -9534,7 +10240,7 @@
     "hs": 87,
     "d24": 9,
     "d48": 12,
-    "d72": 45,
+    "d72": 44,
     "new7": 87,
     "new10": 87,
     "days_known": 8,
@@ -9596,7 +10302,7 @@
       87
      ]
     ],
-    "time": "14.12. 20:40",
+    "time": "14.12. 20:50",
     "stale": false
    },
    "stations": [
@@ -9612,7 +10318,7 @@
      "hs": 87,
      "d24": 9,
      "d48": 12,
-     "d72": 45,
+     "d72": 44,
      "new7": 87,
      "new10": 87,
      "days_known": 8,
@@ -9674,7 +10380,7 @@
        87
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -11007,7 +11713,7 @@
        86
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 20:40",
      "stale": false
     },
     {
@@ -11019,12 +11725,12 @@
      "dist": 9.8,
      "lat": 46.7847,
      "lon": 10.76466,
-     "hs": 10,
+     "hs": 11,
      "d24": null,
      "d48": null,
      "d72": null,
-     "new7": 1,
-     "new10": 1,
+     "new7": 2,
+     "new10": 2,
      "days_known": 6,
      "hist": [
       [
@@ -11084,7 +11790,7 @@
        10
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 20:40",
      "stale": false
     },
     {
@@ -13931,12 +14637,12 @@
      "dist": 9.9,
      "lat": 46.91357,
      "lon": 11.14868,
-     "hs": 30,
+     "hs": 31,
      "d24": null,
      "d48": null,
      "d72": null,
-     "new7": 26,
-     "new10": 26,
+     "new7": 27,
+     "new10": 27,
      "days_known": 6,
      "hist": [
       [
@@ -13996,7 +14702,7 @@
        30
       ]
      ],
-     "time": "14.12. 20:35",
+     "time": "14.12. 20:45",
      "stale": false
     }
    ]
@@ -14554,712 +15260,6 @@
   },
   {
    "area": {
-    "id": "obertauern",
-    "name": "Obertauern",
-    "region": "Salzburg",
-    "lat": 47.25,
-    "lon": 13.56,
-    "top": 2300,
-    "prefer": "Seekar Schneemess"
-   },
-   "main": {
-    "key": "sbg-3455082",
-    "name": "Obertauern - Zehnerkar Mittelstation Schnee (1950m) – Obertauern - Gamsleitenplatte Windstation",
-    "alt": 1950.0,
-    "source": "LWD Salzburg",
-    "link": "https://www.salzburg.gv.at/lawine/#/table",
-    "dist": 1.3,
-    "lat": 47.24515,
-    "lon": 13.54389,
-    "hs": 31,
-    "d24": 5,
-    "d48": 6,
-    "d72": 11,
-    "new7": 30,
-    "new10": 30,
-    "days_known": 8,
-    "hist": [
-     [
-      "2026-12-01",
-      null
-     ],
-     [
-      "2026-12-02",
-      null
-     ],
-     [
-      "2026-12-03",
-      null
-     ],
-     [
-      "2026-12-04",
-      null
-     ],
-     [
-      "2026-12-05",
-      null
-     ],
-     [
-      "2026-12-06",
-      null
-     ],
-     [
-      "2026-12-07",
-      4
-     ],
-     [
-      "2026-12-08",
-      3
-     ],
-     [
-      "2026-12-09",
-      6
-     ],
-     [
-      "2026-12-10",
-      22
-     ],
-     [
-      "2026-12-11",
-      22
-     ],
-     [
-      "2026-12-12",
-      23
-     ],
-     [
-      "2026-12-13",
-      21
-     ],
-     [
-      "2026-12-14",
-      31
-     ]
-    ],
-    "time": "14.12. 20:30",
-    "stale": false
-   },
-   "stations": [
-    {
-     "key": "eaws-Obertauern Seekar/Tal-47.249-13.561",
-     "name": "Obertauern Seekar/Tal",
-     "alt": 1738.0,
-     "source": "LWD Salzburg",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 0.1,
-     "lat": 47.24944,
-     "lon": 13.56083,
-     "hs": 94,
-     "d24": 12,
-     "d48": 10,
-     "d72": 20,
-     "new7": 75,
-     "new10": 77,
-     "days_known": 11,
-     "hist": [
-      [
-       "2026-12-01",
-       26
-      ],
-      [
-       "2026-12-02",
-       22
-      ],
-      [
-       "2026-12-03",
-       22
-      ],
-      [
-       "2026-12-04",
-       22
-      ],
-      [
-       "2026-12-05",
-       23
-      ],
-      [
-       "2026-12-06",
-       22
-      ],
-      [
-       "2026-12-07",
-       23
-      ],
-      [
-       "2026-12-08",
-       24
-      ],
-      [
-       "2026-12-09",
-       21
-      ],
-      [
-       "2026-12-10",
-       52
-      ],
-      [
-       "2026-12-11",
-       61
-      ],
-      [
-       "2026-12-12",
-       89
-      ],
-      [
-       "2026-12-13",
-       88
-      ],
-      [
-       "2026-12-14",
-       88
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    },
-    {
-     "key": "sbg-3455082",
-     "name": "Obertauern - Zehnerkar Mittelstation Schnee (1950m) – Obertauern - Gamsleitenplatte Windstation",
-     "alt": 1950.0,
-     "source": "LWD Salzburg",
-     "link": "https://www.salzburg.gv.at/lawine/#/table",
-     "dist": 1.3,
-     "lat": 47.24515,
-     "lon": 13.54389,
-     "hs": 31,
-     "d24": 5,
-     "d48": 6,
-     "d72": 11,
-     "new7": 30,
-     "new10": 30,
-     "days_known": 8,
-     "hist": [
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       4
-      ],
-      [
-       "2026-12-08",
-       3
-      ],
-      [
-       "2026-12-09",
-       6
-      ],
-      [
-       "2026-12-10",
-       22
-      ],
-      [
-       "2026-12-11",
-       22
-      ],
-      [
-       "2026-12-12",
-       23
-      ],
-      [
-       "2026-12-13",
-       21
-      ],
-      [
-       "2026-12-14",
-       31
-      ]
-     ],
-     "time": "14.12. 20:30",
-     "stale": false
-    },
-    {
-     "key": "eaws-Obertauern/Schaidberg Schneemessf-47.245-13.579",
-     "name": "Obertauern/Schaidberg Schneemessf",
-     "alt": 1986.0,
-     "source": "LWD Salzburg",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 1.5,
-     "lat": 47.24528,
-     "lon": 13.57917,
-     "hs": 95,
-     "d24": 7,
-     "d48": 2,
-     "d72": 0,
-     "new7": 125,
-     "new10": 142,
-     "days_known": 10,
-     "hist": [
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       21
-      ],
-      [
-       "2026-12-04",
-       23
-      ],
-      [
-       "2026-12-05",
-       27
-      ],
-      [
-       "2026-12-06",
-       39
-      ],
-      [
-       "2026-12-07",
-       40
-      ],
-      [
-       "2026-12-08",
-       45
-      ],
-      [
-       "2026-12-09",
-       94
-      ],
-      [
-       "2026-12-10",
-       94
-      ],
-      [
-       "2026-12-11",
-       94
-      ],
-      [
-       "2026-12-12",
-       93
-      ],
-      [
-       "2026-12-13",
-       24
-      ],
-      [
-       "2026-12-14",
-       null
-      ]
-     ],
-     "time": "13.12. 20:50",
-     "stale": true
-    },
-    {
-     "key": "eaws-Obertauern/Seekar Schneemessfeld-47.271-13.548",
-     "name": "Obertauern/Seekar Schneemessfeld",
-     "alt": 2178.0,
-     "source": "LWD Salzburg",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 2.4,
-     "lat": 47.27056,
-     "lon": 13.54833,
-     "hs": 161,
-     "d24": 32,
-     "d48": 43,
-     "d72": 36,
-     "new7": 94,
-     "new10": 95,
-     "days_known": 11,
-     "hist": [
-      [
-       "2026-12-01",
-       79
-      ],
-      [
-       "2026-12-02",
-       74
-      ],
-      [
-       "2026-12-03",
-       73
-      ],
-      [
-       "2026-12-04",
-       73
-      ],
-      [
-       "2026-12-05",
-       74
-      ],
-      [
-       "2026-12-06",
-       74
-      ],
-      [
-       "2026-12-07",
-       74
-      ],
-      [
-       "2026-12-08",
-       74
-      ],
-      [
-       "2026-12-09",
-       73
-      ],
-      [
-       "2026-12-10",
-       108
-      ],
-      [
-       "2026-12-11",
-       125
-      ],
-      [
-       "2026-12-12",
-       121
-      ],
-      [
-       "2026-12-13",
-       119
-      ],
-      [
-       "2026-12-14",
-       134
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    },
-    {
-     "key": "eaws-Wlv Ernstalm Schneestation-47.229-13.585",
-     "name": "Wlv Ernstalm Schneestation",
-     "alt": 1840.0,
-     "source": "WLV Salzburg",
-     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
-     "dist": 3.0,
-     "lat": 47.22917,
-     "lon": 13.585,
-     "hs": 76,
-     "d24": 10,
-     "d48": 12,
-     "d72": 17,
-     "new7": 55,
-     "new10": 56,
-     "days_known": 11,
-     "hist": [
-      [
-       "2026-12-01",
-       24
-      ],
-      [
-       "2026-12-02",
-       22
-      ],
-      [
-       "2026-12-03",
-       21
-      ],
-      [
-       "2026-12-04",
-       21
-      ],
-      [
-       "2026-12-05",
-       20
-      ],
-      [
-       "2026-12-06",
-       21
-      ],
-      [
-       "2026-12-07",
-       21
-      ],
-      [
-       "2026-12-08",
-       21
-      ],
-      [
-       "2026-12-09",
-       21
-      ],
-      [
-       "2026-12-10",
-       42
-      ],
-      [
-       "2026-12-11",
-       48
-      ],
-      [
-       "2026-12-12",
-       67
-      ],
-      [
-       "2026-12-13",
-       69
-      ],
-      [
-       "2026-12-14",
-       71
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    },
-    {
-     "key": "eaws-Wlv Gottschallalm Schnee-47.256-13.518",
-     "name": "Wlv Gottschallalm Schnee",
-     "alt": 1670.0,
-     "source": "WLV Salzburg",
-     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
-     "dist": 3.3,
-     "lat": 47.25639,
-     "lon": 13.5175,
-     "hs": 83,
-     "d24": 18,
-     "d48": 14,
-     "d72": 15,
-     "new7": 71,
-     "new10": 72,
-     "days_known": 11,
-     "hist": [
-      [
-       "2026-12-01",
-       13
-      ],
-      [
-       "2026-12-02",
-       11
-      ],
-      [
-       "2026-12-03",
-       11
-      ],
-      [
-       "2026-12-04",
-       12
-      ],
-      [
-       "2026-12-05",
-       11
-      ],
-      [
-       "2026-12-06",
-       12
-      ],
-      [
-       "2026-12-07",
-       12
-      ],
-      [
-       "2026-12-08",
-       12
-      ],
-      [
-       "2026-12-09",
-       12
-      ],
-      [
-       "2026-12-10",
-       40
-      ],
-      [
-       "2026-12-11",
-       44
-      ],
-      [
-       "2026-12-12",
-       71
-      ],
-      [
-       "2026-12-13",
-       74
-      ],
-      [
-       "2026-12-14",
-       76
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    },
-    {
-     "key": "eaws-Wlv Graggaberalm Schneemessfeld-47.193-13.616",
-     "name": "Wlv Graggaberalm Schneemessfeld",
-     "alt": 1835.0,
-     "source": "WLV Salzburg",
-     "link": "https://www.schutzwald.at/service/kontakte/wlv_sektionen.html#/salzburg-sektion",
-     "dist": 7.6,
-     "lat": 47.19306,
-     "lon": 13.61556,
-     "hs": 39,
-     "d24": -4,
-     "d48": 22,
-     "d72": 24,
-     "new7": 34,
-     "new10": 37,
-     "days_known": 11,
-     "hist": [
-      [
-       "2026-12-01",
-       16
-      ],
-      [
-       "2026-12-02",
-       14
-      ],
-      [
-       "2026-12-03",
-       15
-      ],
-      [
-       "2026-12-04",
-       14
-      ],
-      [
-       "2026-12-05",
-       13
-      ],
-      [
-       "2026-12-06",
-       12
-      ],
-      [
-       "2026-12-07",
-       15
-      ],
-      [
-       "2026-12-08",
-       15
-      ],
-      [
-       "2026-12-09",
-       11
-      ],
-      [
-       "2026-12-10",
-       11
-      ],
-      [
-       "2026-12-11",
-       14
-      ],
-      [
-       "2026-12-12",
-       15
-      ],
-      [
-       "2026-12-13",
-       34
-      ],
-      [
-       "2026-12-14",
-       45
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    },
-    {
-     "key": "eaws-Zauchensee/Gamskogelhuette-47.281-13.444",
-     "name": "Zauchensee/Gamskogelhuette",
-     "alt": 1878.0,
-     "source": "LWD Salzburg",
-     "link": "https://lawinen.report/weather/stations",
-     "dist": 9.4,
-     "lat": 47.28111,
-     "lon": 13.44444,
-     "hs": 0,
-     "d24": null,
-     "d48": null,
-     "d72": null,
-     "new7": 0,
-     "new10": 0,
-     "days_known": 6,
-     "hist": [
-      [
-       "2026-12-01",
-       null
-      ],
-      [
-       "2026-12-02",
-       null
-      ],
-      [
-       "2026-12-03",
-       null
-      ],
-      [
-       "2026-12-04",
-       null
-      ],
-      [
-       "2026-12-05",
-       null
-      ],
-      [
-       "2026-12-06",
-       null
-      ],
-      [
-       "2026-12-07",
-       null
-      ],
-      [
-       "2026-12-08",
-       null
-      ],
-      [
-       "2026-12-09",
-       0
-      ],
-      [
-       "2026-12-10",
-       0
-      ],
-      [
-       "2026-12-11",
-       0
-      ],
-      [
-       "2026-12-12",
-       0
-      ],
-      [
-       "2026-12-13",
-       0
-      ],
-      [
-       "2026-12-14",
-       0
-      ]
-     ],
-     "time": "14.12. 20:40",
-     "stale": false
-    }
-   ]
-  },
-  {
-   "area": {
     "id": "nauders",
     "name": "Nauders",
     "region": "Tirol West",
@@ -15727,7 +15727,7 @@
        50
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 20:40",
      "stale": false
     },
     {
@@ -15881,7 +15881,7 @@
        86
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 20:40",
      "stale": false
     }
    ]
@@ -17394,7 +17394,7 @@
        32
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 20:40",
      "stale": false
     },
     {
@@ -17791,7 +17791,7 @@
        77
       ]
      ],
-     "time": "14.12. 20:30",
+     "time": "14.12. 21:00",
      "stale": false
     },
     {
@@ -18421,7 +18421,7 @@
        129
       ]
      ],
-     "time": "14.12. 20:40",
+     "time": "14.12. 20:50",
      "stale": false
     },
     {
@@ -20642,11 +20642,9 @@
   "GeoSphere Stationen mit Schneehöhe: 65",
   "Aktuelle Stationen (<36 h): 599 von 604",
   "Stationen nach Abgleich: 398 von 599",
-  "Wunschstation weicht ab: Obertauern | Obertauern/Seekar Schneemessfeld 161 cm vs. Median 95 -> Obertauern/Schaidberg Schneemessf",
-  "Wunschstation weicht ab: Sportgastein | Sonnenalm (2178m) – Kreuzkogel Windstation 37 cm vs. Median 77 -> Bockhartsee (2243m) – Kreuzkogel Windstation",
+  "Wunschstation weicht ab: Sportgastein | Sonnenalm (2178m) – Kreuzkogel Windstation 36 cm vs. Median 77 -> Bockhartsee (2243m) – Kreuzkogel Windstation",
   "Messreihen geladen: 114 von 126",
-  "Wunschstation weicht ab: Obertauern | Obertauern/Seekar Schneemessfeld 161 cm vs. Median 95 -> Obertauern/Schaidberg Schneemessf",
-  "Wunschstation weicht ab: Sportgastein | Sonnenalm (2178m) – Kreuzkogel Windstation 37 cm vs. Median 77 -> Bockhartsee (2243m) – Kreuzkogel Windstation"
+  "Wunschstation weicht ab: Sportgastein | Sonnenalm (2178m) – Kreuzkogel Windstation 36 cm vs. Median 77 -> Bockhartsee (2243m) – Kreuzkogel Windstation"
  ],
  "all_stations": [
   {
@@ -20667,7 +20665,7 @@
    "name": "Teufelsegg - Giovo del Diavolo",
    "alt": 3035.0,
    "source": "LWD Bozen",
-   "hs": 10,
+   "hs": 11,
    "d24": null
   },
   {
@@ -20807,7 +20805,7 @@
    "name": "Kammerscharte",
    "alt": 2550.0,
    "source": "LWD Salzburg",
-   "hs": 107,
+   "hs": 106,
    "d24": 25
   },
   {
@@ -20821,7 +20819,7 @@
    "name": "Weissfluhjoch",
    "alt": 2536.0,
    "source": "SLF",
-   "hs": 103,
+   "hs": 102,
    "d24": null
   },
   {
@@ -20919,7 +20917,7 @@
    "name": "Hanengretji",
    "alt": 2455.0,
    "source": "SLF",
-   "hs": 82,
+   "hs": 83,
    "d24": null
   },
   {
@@ -21010,7 +21008,7 @@
    "name": "Frauentobel",
    "alt": 2330.0,
    "source": "SLF",
-   "hs": 38,
+   "hs": 37,
    "d24": null
   },
   {
@@ -21073,7 +21071,7 @@
    "name": "Kreuzweg",
    "alt": 2290.0,
    "source": "SLF",
-   "hs": 87,
+   "hs": 98,
    "d24": null
   },
   {
@@ -21123,7 +21121,7 @@
    "alt": 2243.0,
    "source": "LWD Salzburg",
    "hs": 77,
-   "d24": 30
+   "d24": 29
   },
   {
    "name": "Mosesgipfel Schneestation",
@@ -21136,7 +21134,7 @@
    "name": "Timmelsalm - Alpe del Tumulo",
    "alt": 2230.0,
    "source": "LWD Bozen",
-   "hs": 30,
+   "hs": 31,
    "d24": null
   },
   {
@@ -21241,7 +21239,7 @@
    "name": "Sonnenalm (2178m) – Kreuzkogel Windstation",
    "alt": 2178.0,
    "source": "LWD Salzburg",
-   "hs": 37,
+   "hs": 36,
    "d24": 0
   },
   {
@@ -21333,7 +21331,7 @@
    "alt": 2130.0,
    "source": "LWD Salzburg",
    "hs": 30,
-   "d24": 17
+   "d24": 18
   },
   {
    "name": "Traminalm - Malga Tramin",
@@ -21402,8 +21400,8 @@
    "name": "Neukirchen - Wildkogel SMA",
    "alt": 2099.0,
    "source": "LWD Salzburg",
-   "hs": 33,
-   "d24": 8
+   "hs": 35,
+   "d24": 11
   },
   {
    "name": "Kapall Schneestation",
@@ -21668,7 +21666,7 @@
    "name": "Bärgtälli",
    "alt": 1974.0,
    "source": "SLF",
-   "hs": 66,
+   "hs": 67,
    "d24": null
   },
   {
@@ -21696,7 +21694,7 @@
    "name": "Ladurns - Ladurns",
    "alt": 1961.0,
    "source": "LWD Bozen",
-   "hs": 53,
+   "hs": 55,
    "d24": null
   },
   {
@@ -21850,7 +21848,7 @@
    "name": "Wasserfaller Alm - Malga Wasserfaller",
    "alt": 1905.0,
    "source": "LWD Bozen",
-   "hs": 24,
+   "hs": 23,
    "d24": null
   },
   {
@@ -22544,7 +22542,7 @@
    "alt": 1551.0,
    "source": "LWD Salzburg",
    "hs": 84,
-   "d24": 34
+   "d24": 33
   },
   {
    "name": "Sarstein",
