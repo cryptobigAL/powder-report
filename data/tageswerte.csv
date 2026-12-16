@@ -3946,7 +3946,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-11,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,10,2026-12-11 11:00
 2026-12-11,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,6,2026-12-11 11:00
 2026-12-11,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,0,2026-12-11 11:00
-2026-12-11,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,1,2026-12-11 12:00
+2026-12-11,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,1,2026-12-11 07:00
 2026-12-11,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,4,2026-12-11 11:00
 2026-12-11,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,0,2026-12-11 11:00
 2026-12-11,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-11 11:00
@@ -4344,7 +4344,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-12,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,28,2026-12-12 11:00
 2026-12-12,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,16,2026-12-12 11:00
 2026-12-12,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,1,2026-12-12 11:00
-2026-12-12,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-12 11:00
+2026-12-12,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,1,2026-12-12 07:00
 2026-12-12,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,4,2026-12-12 11:00
 2026-12-12,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,16,2026-12-12 11:00
 2026-12-12,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-12 11:00
@@ -4739,7 +4739,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-13,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,22,2026-12-13 16:00
 2026-12-13,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,11,2026-12-13 16:00
 2026-12-13,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,1,2026-12-13 16:00
-2026-12-13,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-13 16:00
+2026-12-13,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,1,2026-12-13 07:00
 2026-12-13,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,4,2026-12-13 16:00
 2026-12-13,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,7,2026-12-13 16:00
 2026-12-13,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-13 16:00
@@ -5137,7 +5137,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-14,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,27,2026-12-14 20:00
 2026-12-14,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,7,2026-12-14 20:00
 2026-12-14,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,1,2026-12-14 20:00
-2026-12-14,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-14 20:00
+2026-12-14,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-14 07:00
 2026-12-14,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,4,2026-12-14 20:00
 2026-12-14,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,0,2026-12-14 20:00
 2026-12-14,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-14 20:00
@@ -5533,7 +5533,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-15,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,30,2026-12-15 05:00
 2026-12-15,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,6,2026-12-15 05:00
 2026-12-15,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,0,2026-12-15 05:00
-2026-12-15,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-15 05:00
+2026-12-15,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-15 07:00
 2026-12-15,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,4,2026-12-15 05:00
 2026-12-15,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,0,2026-12-15 05:00
 2026-12-15,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-15 05:00
