@@ -8307,7 +8307,9 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-21,sbg-106816,LWD Salzburg,Trischübel,1764.0,39,2026-12-21 06:00
 2026-12-21,sbg-107046,LWD Salzburg,Kastenspitz (1551m) – Kastenspitz Windstation,1551.0,58,2026-12-21 06:10
 2026-12-21,sbg-107049,LWD Salzburg,Schmittenhöhe Schneestation (1870m) – Schmittenhöhe,1870.0,102,2026-12-21 06:20
+2026-12-21,sbg-108243,LWD Salzburg,Obertauern - Gamskar (1987m) – Obertauern - Gamskar Windstation,1987.0,29,2026-12-21 22:20
 2026-12-21,sbg-108304,LWD Salzburg,Ahorngraben,1761.0,45,2026-12-21 06:20
+2026-12-21,sbg-108344,LWD Salzburg,Ofenloch Schneestation,1821.0,130,2026-12-21 22:10
 2026-12-21,sbg-108617,LWD Salzburg,Weisssee (2266m) – Rudolfshütte (Alpinzentrum),2266.0,117,2026-12-21 06:20
 2026-12-21,sbg-108734,LWD Salzburg,Brunftbergtiefe,1240.0,33,2026-12-21 06:00
 2026-12-21,sbg-109321,LWD Salzburg,Steinkar,2589.0,54,2026-12-21 06:20
@@ -8328,6 +8330,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-21,sbg-1725181,LWD Salzburg,Strimskogel 1 Laserscanner Wyssen,2017.0,26,2026-12-21 04:00
 2026-12-21,sbg-1725436,LWD Salzburg,"Tauernmoossee OEBB (2045,6m)",2045.6,36,2026-12-21 06:15
 2026-12-21,sbg-1725438,LWD Salzburg,Enzinger Boden Krafthaus OEBB,1473.0,17,2026-12-21 06:15
+2026-12-21,sbg-3455082,LWD Salzburg,Obertauern - Zehnerkar Mittelstation Schnee (1950m) – Obertauern - Gamsleitenplatte Windstation,1950.0,25,2026-12-21 22:10
 2026-12-21,sbg-452409,LWD Salzburg,Aineckstubn (1532m) – Aineck - Gipfel,1532.0,13,2026-12-21 06:20
 2026-12-21,sbg-485399,LWD Salzburg,Neukirchen - Wildkogel SMA,2099.0,46,2026-12-21 06:20
 2026-12-21,sbg-569062,LWD Salzburg,Alpelwand,913.0,8,2026-12-21 06:00
