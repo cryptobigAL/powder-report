@@ -8762,7 +8762,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,3,2026-12-23 05:00
 2026-12-23,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,1,2026-12-23 05:00
 2026-12-23,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,1,2026-12-23 05:00
-2026-12-23,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-23 05:00
+2026-12-23,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-23 09:00
 2026-12-23,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,1,2026-12-23 05:00
 2026-12-23,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,0,2026-12-23 05:00
 2026-12-23,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-23 05:00
@@ -8797,6 +8797,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Elferspitze Schneestation-47.073-11.291,LWD Tirol,Elferspitze Schneestation,2142.0,64,2026-12-23 06:20
 2026-12-23,eaws-Erfurter Hütte-47.442-11.762,LWD Tirol,Erfurter Hütte,1824.0,59,2026-12-23 06:20
 2026-12-23,eaws-Eselrücken-47.023-12.418,LWD Tirol,Eselrücken,2450.0,93,2026-12-23 06:20
+2026-12-23,eaws-Eurac S3 Oberetteshütte - Eurac S3 Rifugio Oberettes-46.767-10.711,Eurac Research,Eurac S3 Oberetteshütte - Eurac S3 Rifugio Oberettes,2680.0,126,2026-12-23 09:00
 2026-12-23,eaws-Fadner Alm - Malga Fadner-46.926-11.861,LWD Bozen,Fadner Alm - Malga Fadner,2155.0,88,2026-12-23 06:10
 2026-12-23,eaws-Fahrenberg Schneestation-47.606-11.315,LWD Bayern,Fahrenberg Schneestation,1575.0,46,2026-12-23 06:20
 2026-12-23,eaws-Falkaunsalpe-47.071-10.763,LWD Tirol,Falkaunsalpe,2038.0,76,2026-12-23 06:20
@@ -8826,7 +8827,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Gepatsch-Damm-46.96-10.738,Tiroler Wasserkraft AG,Gepatsch-Damm,1651.0,36,2026-12-23 06:15
 2026-12-23,eaws-Giggijoch-46.973-10.967,LWD Tirol,Giggijoch,2532.0,78,2026-12-23 06:20
 2026-12-23,eaws-Ginzling-47.1-11.81,Hydro Tirol,Ginzling,987.0,0,2026-12-23 06:00
-2026-12-23,eaws-Glatzbach-47.036-12.718,BOKU,Glatzbach,2600.0,0,2026-12-23 02:10
+2026-12-23,eaws-Glatzbach-47.036-12.718,BOKU,Glatzbach,2600.0,0,2026-12-23 07:10
 2026-12-23,eaws-Goldeck Kaelberriegel-46.767-13.456,LWD Kärnten,Goldeck Kaelberriegel,1910.0,71,2026-12-23 07:30
 2026-12-23,eaws-Goldried Kessel-46.99-12.585,LWD Tirol,Goldried Kessel,2081.0,69,2026-12-23 06:20
 2026-12-23,eaws-Golm Grüneck-47.065-9.842,illwerke vkw AG,Golm Grüneck,1919.0,66,2026-12-23 06:20
@@ -9000,7 +9001,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Stubaier Wildspitze Daunferner-46.983-11.104,LWD Tirol,Stubaier Wildspitze Daunferner,3120.0,85,2026-12-23 06:20
 2026-12-23,eaws-Stutzenalm - Malga Senta-46.925-11.688,LWD Bozen,Stutzenalm - Malga Senta,2046.0,87,2026-12-23 06:10
 2026-12-23,eaws-Sölden-46.961-11.013,Hydro Tirol,Sölden,1382.0,19,2026-12-23 06:00
-2026-12-23,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,93,2026-12-23 05:00
+2026-12-23,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,92,2026-12-23 09:00
 2026-12-23,eaws-Tauplitzalm Großsee Schneemessstation-47.599-13.994,LWD Steiermark,Tauplitzalm Großsee Schneemessstation,1571.0,119,2026-12-23 06:20
 2026-12-23,eaws-Tauplitzalm Lawinenstein-47.597-13.954,LWD Steiermark,Tauplitzalm Lawinenstein,1959.0,53,2026-12-23 06:20
 2026-12-23,eaws-Tegelberg Schneestation-47.559-10.78,LWD Bayern,Tegelberg Schneestation,1710.0,43,2026-12-23 06:20
@@ -9044,67 +9045,67 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Zugspitzplatt Schneestation-47.406-10.984,LWD Bayern,Zugspitzplatt Schneestation,2250.0,126,2026-12-23 06:20
 2026-12-23,eaws-Zwoelferhorn/Bergstation Sessellif-47.742-13.354,LWD Salzburg,Zwoelferhorn/Bergstation Sessellif,1487.0,60,2026-12-23 06:20
 2026-12-23,eaws-Zürs Hexenboden-47.174-10.171,Vorarlberg,Zürs Hexenboden,1920.0,86,2026-12-23 06:20
-2026-12-23,eaws-Äußeres Hochebenkar-46.837-11.008,IGF/ÄAW (in Kooperation mit ,Äußeres Hochebenkar,2565.0,31,2026-12-23 05:10
-2026-12-23,gs-11069,GeoSphere,Soell,697.0,0,2026-12-23 06:40
-2026-12-23,gs-11073,GeoSphere,Mittersill,783.0,1,2026-12-23 06:30
-2026-12-23,gs-11100,GeoSphere,Sulzberg,1016.0,0,2026-12-23 06:40
-2026-12-23,gs-11104,GeoSphere,Fraxern,807.0,0,2026-12-23 06:30
-2026-12-23,gs-11108,GeoSphere,Gaschurn,985.0,18,2026-12-23 06:30
-2026-12-23,gs-11111,GeoSphere,Tannheim,1100.0,8,2026-12-23 06:40
-2026-12-23,gs-11112,GeoSphere,Landeck,796.0,0,2026-12-23 06:40
-2026-12-23,gs-11113,GeoSphere,Nauders,1330.0,17,2026-12-23 06:40
-2026-12-23,gs-11117,GeoSphere,Umhausen,1035.0,1,2026-12-23 06:40
-2026-12-23,gs-11119,GeoSphere,Seefeld,1182.0,18,2026-12-23 06:40
-2026-12-23,gs-11123,GeoSphere,Rinn,924.0,0,2026-12-23 06:40
-2026-12-23,gs-11125,GeoSphere,Alpbach,929.0,0,2026-12-23 06:30
-2026-12-23,gs-11129,GeoSphere,Brenner Neu,1412.0,37,2026-12-23 06:30
-2026-12-23,gs-11130,GeoSphere,Kufstein,490.0,0,2026-12-23 06:40
-2026-12-23,gs-11131,GeoSphere,Koessen,588.0,2,2026-12-23 06:30
-2026-12-23,gs-11136,GeoSphere,Krimml,1009.0,1,2026-12-23 06:30
-2026-12-23,gs-11140,GeoSphere,Lofer,622.0,0,2026-12-23 06:40
-2026-12-23,gs-11141,GeoSphere,Bischofshofen,550.0,0,2026-12-23 06:30
-2026-12-23,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,1,2026-12-23 06:40
-2026-12-23,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-23 06:30
-2026-12-23,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-23 06:40
-2026-12-23,gs-11200,GeoSphere,Kals,1352.0,18,2026-12-23 06:30
-2026-12-23,gs-11204,GeoSphere,Lienz,661.0,1,2026-12-23 06:40
-2026-12-23,gs-11206,GeoSphere,Doellach,1071.0,9,2026-12-23 06:40
-2026-12-23,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,1,2026-12-23 06:40
-2026-12-23,gs-11222,GeoSphere,Flattnitz,1437.0,18,2026-12-23 06:40
-2026-12-23,gs-11225,GeoSphere,Weitensfeld,704.0,0,2026-12-23 06:40
-2026-12-23,gs-11250,GeoSphere,Hintertux/Zillertal,1505.0,33,2026-12-23 06:40
-2026-12-23,gs-11251,GeoSphere,Laterns/Gapfohl,1559.0,78,2026-12-23 06:40
-2026-12-23,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-23 06:40
-2026-12-23,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,7,2026-12-23 06:40
-2026-12-23,gs-11262,GeoSphere,Obervellach,688.0,0,2026-12-23 06:40
-2026-12-23,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,0,2026-12-23 06:30
-2026-12-23,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,32,2026-12-23 06:40
-2026-12-23,gs-11272,GeoSphere,Spittal/Drau,542.0,0,2026-12-23 06:40
-2026-12-23,gs-11279,GeoSphere,Kitzbuehel,772.0,0,2026-12-23 06:30
-2026-12-23,gs-11300,GeoSphere,St.Jakob/Defereggen,1383.0,31,2026-12-23 06:40
-2026-12-23,gs-11301,GeoSphere,Alberschwende,715.0,0,2026-12-23 06:30
-2026-12-23,gs-11302,GeoSphere,Dornbirn,407.0,0,2026-12-23 06:40
-2026-12-23,gs-11303,GeoSphere,Schoppernau,839.0,12,2026-12-23 06:40
-2026-12-23,gs-11304,GeoSphere,Brand,1029.0,8,2026-12-23 06:40
-2026-12-23,gs-11306,GeoSphere,Schroecken,1244.0,42,2026-12-23 06:40
-2026-12-23,gs-11307,GeoSphere,Langen/Arlberg,1221.0,42,2026-12-23 06:40
-2026-12-23,gs-11308,GeoSphere,Warth,1478.0,48,2026-12-23 06:40
-2026-12-23,gs-11311,GeoSphere,St.Anton/Arlberg,1304.0,18,2026-12-23 06:40
-2026-12-23,gs-11314,GeoSphere,Reutte,841.0,0,2026-12-23 06:40
-2026-12-23,gs-11315,GeoSphere,Holzgau,1092.0,10,2026-12-23 06:30
-2026-12-23,gs-11324,GeoSphere,Neustift/Milders,1007.0,0,2026-12-23 06:40
-2026-12-23,gs-11325,GeoSphere,Jenbach,529.0,0,2026-12-23 06:40
-2026-12-23,gs-11326,GeoSphere,Schmirn,1464.0,27,2026-12-23 06:40
-2026-12-23,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-12-23 06:30
-2026-12-23,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-23 06:30
-2026-12-23,gs-11339,GeoSphere,Hochfilzen,962.0,36,2026-12-23 06:30
-2026-12-23,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,21,2026-12-23 06:40
-2026-12-23,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-23 06:30
-2026-12-23,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-23 06:30
-2026-12-23,gs-11363,GeoSphere,Stolzalpe,1291.0,0,2026-12-23 06:40
-2026-12-23,gs-11369,GeoSphere,Abtenau,709.0,0,2026-12-23 06:30
-2026-12-23,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,49,2026-12-23 06:40
-2026-12-23,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,68,2026-12-23 06:40
+2026-12-23,eaws-Äußeres Hochebenkar-46.837-11.008,IGF/ÄAW (in Kooperation mit ,Äußeres Hochebenkar,2565.0,30,2026-12-23 09:10
+2026-12-23,gs-11069,GeoSphere,Soell,697.0,0,2026-12-23 07:00
+2026-12-23,gs-11073,GeoSphere,Mittersill,783.0,1,2026-12-23 07:00
+2026-12-23,gs-11100,GeoSphere,Sulzberg,1016.0,0,2026-12-23 07:00
+2026-12-23,gs-11104,GeoSphere,Fraxern,807.0,0,2026-12-23 07:00
+2026-12-23,gs-11108,GeoSphere,Gaschurn,985.0,18,2026-12-23 07:00
+2026-12-23,gs-11111,GeoSphere,Tannheim,1100.0,8,2026-12-23 07:00
+2026-12-23,gs-11112,GeoSphere,Landeck,796.0,0,2026-12-23 07:00
+2026-12-23,gs-11113,GeoSphere,Nauders,1330.0,17,2026-12-23 07:00
+2026-12-23,gs-11117,GeoSphere,Umhausen,1035.0,1,2026-12-23 07:00
+2026-12-23,gs-11119,GeoSphere,Seefeld,1182.0,18,2026-12-23 07:00
+2026-12-23,gs-11123,GeoSphere,Rinn,924.0,0,2026-12-23 07:00
+2026-12-23,gs-11125,GeoSphere,Alpbach,929.0,0,2026-12-23 07:00
+2026-12-23,gs-11129,GeoSphere,Brenner Neu,1412.0,37,2026-12-23 07:00
+2026-12-23,gs-11130,GeoSphere,Kufstein,490.0,0,2026-12-23 07:00
+2026-12-23,gs-11131,GeoSphere,Koessen,588.0,2,2026-12-23 07:00
+2026-12-23,gs-11136,GeoSphere,Krimml,1009.0,1,2026-12-23 07:00
+2026-12-23,gs-11140,GeoSphere,Lofer,622.0,0,2026-12-23 07:00
+2026-12-23,gs-11141,GeoSphere,Bischofshofen,550.0,0,2026-12-23 07:00
+2026-12-23,gs-11148,GeoSphere,St.Michael/Lungau,1052.0,1,2026-12-23 07:00
+2026-12-23,gs-11150,GeoSphere,Salzburg-Flughafen,430.0,0,2026-12-23 07:00
+2026-12-23,gs-11153,GeoSphere,Mondsee,481.0,0,2026-12-23 07:00
+2026-12-23,gs-11200,GeoSphere,Kals,1352.0,18,2026-12-23 07:00
+2026-12-23,gs-11204,GeoSphere,Lienz,661.0,0,2026-12-23 07:00
+2026-12-23,gs-11206,GeoSphere,Doellach,1071.0,9,2026-12-23 07:00
+2026-12-23,gs-11208,GeoSphere,Radstadt-Tandalier,835.0,0,2026-12-23 07:00
+2026-12-23,gs-11222,GeoSphere,Flattnitz,1437.0,18,2026-12-23 07:00
+2026-12-23,gs-11225,GeoSphere,Weitensfeld,704.0,0,2026-12-23 07:00
+2026-12-23,gs-11250,GeoSphere,Hintertux/Zillertal,1505.0,33,2026-12-23 07:00
+2026-12-23,gs-11251,GeoSphere,Laterns/Gapfohl,1559.0,78,2026-12-23 07:00
+2026-12-23,gs-11254,GeoSphere,Altmuenster,438.0,0,2026-12-23 07:00
+2026-12-23,gs-11260,GeoSphere,Mallnitz-Bad,1197.0,7,2026-12-23 07:00
+2026-12-23,gs-11262,GeoSphere,Obervellach,688.0,0,2026-12-23 07:00
+2026-12-23,gs-11266,GeoSphere,Achenkirch Campingplatz,931.0,0,2026-12-23 07:00
+2026-12-23,gs-11268,GeoSphere,Dachstein-Schladminger Gletscher,2520.0,32,2026-12-23 07:00
+2026-12-23,gs-11272,GeoSphere,Spittal/Drau,542.0,0,2026-12-23 07:00
+2026-12-23,gs-11279,GeoSphere,Kitzbuehel,772.0,0,2026-12-23 07:00
+2026-12-23,gs-11300,GeoSphere,St.Jakob/Defereggen,1383.0,31,2026-12-23 07:00
+2026-12-23,gs-11301,GeoSphere,Alberschwende,715.0,0,2026-12-23 07:00
+2026-12-23,gs-11302,GeoSphere,Dornbirn,407.0,0,2026-12-23 07:00
+2026-12-23,gs-11303,GeoSphere,Schoppernau,839.0,12,2026-12-23 07:00
+2026-12-23,gs-11304,GeoSphere,Brand,1029.0,8,2026-12-23 07:00
+2026-12-23,gs-11306,GeoSphere,Schroecken,1244.0,42,2026-12-23 07:00
+2026-12-23,gs-11307,GeoSphere,Langen/Arlberg,1221.0,42,2026-12-23 07:00
+2026-12-23,gs-11308,GeoSphere,Warth,1478.0,48,2026-12-23 07:00
+2026-12-23,gs-11311,GeoSphere,St.Anton/Arlberg,1304.0,18,2026-12-23 07:00
+2026-12-23,gs-11314,GeoSphere,Reutte,841.0,0,2026-12-23 07:00
+2026-12-23,gs-11315,GeoSphere,Holzgau,1092.0,10,2026-12-23 07:00
+2026-12-23,gs-11324,GeoSphere,Neustift/Milders,1007.0,0,2026-12-23 07:00
+2026-12-23,gs-11325,GeoSphere,Jenbach,529.0,0,2026-12-23 07:00
+2026-12-23,gs-11326,GeoSphere,Schmirn,1464.0,27,2026-12-23 07:00
+2026-12-23,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-12-23 07:00
+2026-12-23,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-23 07:00
+2026-12-23,gs-11339,GeoSphere,Hochfilzen,962.0,35,2026-12-23 07:00
+2026-12-23,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,21,2026-12-23 07:00
+2026-12-23,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-23 07:00
+2026-12-23,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-23 07:00
+2026-12-23,gs-11363,GeoSphere,Stolzalpe,1291.0,0,2026-12-23 07:00
+2026-12-23,gs-11369,GeoSphere,Abtenau,709.0,0,2026-12-23 07:00
+2026-12-23,gs-8989044,GeoSphere,Hahnenkamm/Sonnenrast,1667.0,49,2026-12-23 07:00
+2026-12-23,gs-8989078,GeoSphere,Koelnbreinsperre,1916.0,69,2026-12-23 07:00
 2026-12-23,sbg-106424,LWD Salzburg,Blaueishütte,1650.0,86,2026-12-23 06:00
 2026-12-23,sbg-106717,LWD Salzburg,Steinernes Meer In der Eul (1610m) – Hirsch Gipfel,1610.0,91,2026-12-23 06:00
 2026-12-23,sbg-106816,LWD Salzburg,Trischübel,1764.0,40,2026-12-23 06:00
