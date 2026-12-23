@@ -3471,6 +3471,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-09,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-12-09 07:00
 2026-12-09,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-09 07:00
 2026-12-09,gs-11339,GeoSphere,Hochfilzen,962.0,8,2026-12-09 07:00
+2026-12-09,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-12-09 07:00
 2026-12-09,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,9,2026-12-09 07:00
 2026-12-09,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-09 07:00
 2026-12-09,gs-11361,GeoSphere,Bad Ischl,507.0,3,2026-12-09 07:00
@@ -3895,6 +3896,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-10,gs-11326,GeoSphere,Schmirn,1464.0,28,2026-12-10 07:00
 2026-12-10,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-10 07:00
 2026-12-10,gs-11339,GeoSphere,Hochfilzen,962.0,42,2026-12-10 07:00
+2026-12-10,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,46,2026-12-10 07:00
 2026-12-10,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,23,2026-12-10 07:00
 2026-12-10,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-10 07:00
 2026-12-10,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-10 07:00
@@ -4291,6 +4293,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-11,gs-11326,GeoSphere,Schmirn,1464.0,23,2026-12-11 07:00
 2026-12-11,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-11 07:00
 2026-12-11,gs-11339,GeoSphere,Hochfilzen,962.0,25,2026-12-11 07:00
+2026-12-11,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,50,2026-12-11 07:00
 2026-12-11,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,15,2026-12-11 07:00
 2026-12-11,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-11 07:00
 2026-12-11,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-11 07:00
@@ -4687,6 +4690,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-12,gs-11326,GeoSphere,Schmirn,1464.0,33,2026-12-12 07:00
 2026-12-12,gs-11330,GeoSphere,Mayrhofen,640.0,4,2026-12-12 07:00
 2026-12-12,gs-11339,GeoSphere,Hochfilzen,962.0,51,2026-12-12 07:00
+2026-12-12,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,39,2026-12-12 09:10
 2026-12-12,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,26,2026-12-12 07:00
 2026-12-12,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,10,2026-12-12 07:00
 2026-12-12,gs-11361,GeoSphere,Bad Ischl,507.0,7,2026-12-12 07:00
@@ -5086,6 +5090,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-13,gs-11326,GeoSphere,Schmirn,1464.0,27,2026-12-13 07:00
 2026-12-13,gs-11330,GeoSphere,Mayrhofen,640.0,1,2026-12-13 07:00
 2026-12-13,gs-11339,GeoSphere,Hochfilzen,962.0,45,2026-12-13 07:00
+2026-12-13,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,37,2026-12-13 07:00
 2026-12-13,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,24,2026-12-13 07:00
 2026-12-13,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,4,2026-12-13 07:00
 2026-12-13,gs-11361,GeoSphere,Bad Ischl,507.0,4,2026-12-13 07:00
@@ -5484,6 +5489,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-14,gs-11326,GeoSphere,Schmirn,1464.0,28,2026-12-14 07:00
 2026-12-14,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-14 07:00
 2026-12-14,gs-11339,GeoSphere,Hochfilzen,962.0,41,2026-12-14 07:00
+2026-12-14,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,59,2026-12-14 07:00
 2026-12-14,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,28,2026-12-14 07:00
 2026-12-14,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,1,2026-12-14 07:00
 2026-12-14,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-14 07:00
@@ -5883,6 +5889,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-15,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,2,2026-12-15 07:00
 2026-12-15,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-15 07:00
 2026-12-15,gs-11339,GeoSphere,Hochfilzen,962.0,57,2026-12-15 07:00
+2026-12-15,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,55,2026-12-15 07:20
 2026-12-15,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,36,2026-12-15 07:00
 2026-12-15,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-15 07:00
 2026-12-15,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-15 07:00
@@ -6285,6 +6292,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-16,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,2,2026-12-16 07:00
 2026-12-16,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-16 07:00
 2026-12-16,gs-11339,GeoSphere,Hochfilzen,962.0,46,2026-12-16 07:00
+2026-12-16,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-12-16 07:00
 2026-12-16,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,30,2026-12-16 07:00
 2026-12-16,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-16 07:00
 2026-12-16,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-16 07:00
@@ -6687,6 +6695,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-17,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,2,2026-12-17 07:00
 2026-12-17,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-17 07:00
 2026-12-17,gs-11339,GeoSphere,Hochfilzen,962.0,42,2026-12-17 07:00
+2026-12-17,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-12-17 07:00
 2026-12-17,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,28,2026-12-17 07:00
 2026-12-17,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-17 07:00
 2026-12-17,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-17 07:00
@@ -7093,6 +7102,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-18,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,2,2026-12-18 07:00
 2026-12-18,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-18 07:00
 2026-12-18,gs-11339,GeoSphere,Hochfilzen,962.0,40,2026-12-18 07:00
+2026-12-18,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,34,2026-12-18 07:00
 2026-12-18,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,27,2026-12-18 07:00
 2026-12-18,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-18 07:00
 2026-12-18,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-18 07:00
@@ -7499,6 +7509,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-19,gs-11327,GeoSphere,Kirchdorf/Tirol,637.0,1,2026-12-19 07:00
 2026-12-19,gs-11330,GeoSphere,Mayrhofen,640.0,0,2026-12-19 07:00
 2026-12-19,gs-11339,GeoSphere,Hochfilzen,962.0,37,2026-12-19 07:00
+2026-12-19,gs-11343,GeoSphere,Sonnblick - Autom.,3109.0,35,2026-12-19 07:00
 2026-12-19,gs-11351,GeoSphere,Ramsau/Dachstein,1207.0,24,2026-12-19 07:00
 2026-12-19,gs-11360,GeoSphere,Irdning/Gumpenstein,697.0,0,2026-12-19 07:00
 2026-12-19,gs-11361,GeoSphere,Bad Ischl,507.0,1,2026-12-19 07:00
@@ -9002,7 +9013,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Stutzenalm - Malga Senta-46.925-11.688,LWD Bozen,Stutzenalm - Malga Senta,2046.0,87,2026-12-23 06:10
 2026-12-23,eaws-Sölden-46.961-11.013,Hydro Tirol,Sölden,1382.0,19,2026-12-23 06:00
 2026-12-23,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,92,2026-12-23 09:00
-2026-12-23,eaws-Tauplitzalm Großsee Schneemessstation-47.599-13.994,LWD Steiermark,Tauplitzalm Großsee Schneemessstation,1571.0,119,2026-12-23 06:20
+2026-12-23,eaws-Tauplitzalm Großsee Schneemessstation-47.599-13.994,LWD Steiermark,Tauplitzalm Großsee Schneemessstation,1571.0,119,2026-12-23 07:00
 2026-12-23,eaws-Tauplitzalm Lawinenstein-47.597-13.954,LWD Steiermark,Tauplitzalm Lawinenstein,1959.0,53,2026-12-23 07:00
 2026-12-23,eaws-Tegelberg Schneestation-47.559-10.78,LWD Bayern,Tegelberg Schneestation,1710.0,43,2026-12-23 06:20
 2026-12-23,eaws-Telfes im Stubai-47.16-11.359,Hydro Tirol,Telfes im Stubai,920.0,0,2026-12-23 06:00
@@ -9021,7 +9032,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-23,eaws-Vermunt-46.938-10.061,illwerke vkw AG,Vermunt,1736.0,65,2026-12-23 07:00
 2026-12-23,eaws-Vorderegg-46.874-10.921,LWD Tirol,Vorderegg,2200.0,37,2026-12-23 06:10
 2026-12-23,eaws-Walchsee-Kaiserwinkl-47.648-12.312,Hydro Tirol,Walchsee-Kaiserwinkl,656.0,0,2026-12-23 06:00
-2026-12-23,eaws-Walmendinger Horn-47.321-10.122,Vorarlberg,Walmendinger Horn,1650.0,98,2026-12-23 06:20
+2026-12-23,eaws-Walmendinger Horn-47.321-10.122,Vorarlberg,Walmendinger Horn,1650.0,98,2026-12-23 07:00
 2026-12-23,eaws-Wandspitze Schneestation-47.122-11.662,LWD Tirol,Wandspitze Schneestation,2490.0,96,2026-12-23 06:20
 2026-12-23,eaws-Wasserfaller Alm - Malga Wasserfaller-46.846-11.299,LWD Bozen,Wasserfaller Alm - Malga Wasserfaller,1905.0,80,2026-12-23 06:10
 2026-12-23,eaws-Wattener Lizum-47.171-11.639,Hydro Tirol,Wattener Lizum,1970.0,59,2026-12-23 06:00
