@@ -10364,7 +10364,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-27,eaws-Basis Böckstein-47.079-13.134,ÖBB,Basis Böckstein,1175.0,8,2026-12-27 07:00
 2026-12-27,eaws-Basis Dalaas (Bhf)-47.128-9.99,ÖBB,Basis Dalaas (Bhf),930.0,1,2026-12-27 07:00
 2026-12-27,eaws-Basis Flirsch (Bahnhof)-47.142-10.414,ÖBB,Basis Flirsch (Bahnhof),1125.0,1,2026-12-27 07:00
-2026-12-27,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-27 07:00
+2026-12-27,eaws-Basis Hochzirl-47.281-11.25,ÖBB,Basis Hochzirl,923.0,0,2026-12-27 09:00
 2026-12-27,eaws-Basis Mittewald/Drau-46.77-12.596,ÖBB,Basis Mittewald/Drau,882.0,2,2026-12-27 07:00
 2026-12-27,eaws-Basis Pichl-47.39-13.597,ÖBB,Basis Pichl,782.0,0,2026-12-27 07:00
 2026-12-27,eaws-Basis Strengen (Bahnhof)-47.126-10.458,ÖBB,Basis Strengen (Bahnhof),1030.0,1,2026-12-27 07:00
@@ -10398,6 +10398,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-27,eaws-Elferspitze Schneestation-47.073-11.291,LWD Tirol,Elferspitze Schneestation,2142.0,85,2026-12-27 06:30
 2026-12-27,eaws-Erfurter Hütte-47.442-11.762,LWD Tirol,Erfurter Hütte,1824.0,81,2026-12-27 06:30
 2026-12-27,eaws-Eselrücken-47.023-12.418,LWD Tirol,Eselrücken,2450.0,143,2026-12-27 06:30
+2026-12-27,eaws-Eurac S3 Oberetteshütte - Eurac S3 Rifugio Oberettes-46.767-10.711,Eurac Research,Eurac S3 Oberetteshütte - Eurac S3 Rifugio Oberettes,2680.0,155,2026-12-27 09:00
 2026-12-27,eaws-Fadner Alm - Malga Fadner-46.926-11.861,LWD Bozen,Fadner Alm - Malga Fadner,2155.0,116,2026-12-27 07:30
 2026-12-27,eaws-Fahrenberg Schneestation-47.606-11.315,LWD Bayern,Fahrenberg Schneestation,1575.0,63,2026-12-27 06:20
 2026-12-27,eaws-Falkaunsalpe-47.071-10.763,LWD Tirol,Falkaunsalpe,2038.0,91,2026-12-27 06:30
@@ -10427,7 +10428,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-27,eaws-Gepatsch-Damm-46.96-10.738,Tiroler Wasserkraft AG,Gepatsch-Damm,1651.0,54,2026-12-27 06:30
 2026-12-27,eaws-Giggijoch-46.973-10.967,LWD Tirol,Giggijoch,2532.0,83,2026-12-27 07:50
 2026-12-27,eaws-Ginzling-47.1-11.81,Hydro Tirol,Ginzling,987.0,14,2026-12-27 07:00
-2026-12-27,eaws-Glatzbach-47.036-12.718,BOKU,Glatzbach,2600.0,0,2026-12-27 04:00
+2026-12-27,eaws-Glatzbach-47.036-12.718,BOKU,Glatzbach,2600.0,0,2026-12-27 07:00
 2026-12-27,eaws-Goldeck Kaelberriegel-46.767-13.456,LWD Kärnten,Goldeck Kaelberriegel,1910.0,70,2026-12-27 07:30
 2026-12-27,eaws-Goldried Kessel-46.99-12.585,LWD Tirol,Goldried Kessel,2081.0,109,2026-12-27 06:30
 2026-12-27,eaws-Golm Grüneck-47.065-9.842,illwerke vkw AG,Golm Grüneck,1919.0,74,2026-12-27 07:40
@@ -10599,7 +10600,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-27,eaws-Stubaier Wildspitze Daunferner-46.983-11.104,LWD Tirol,Stubaier Wildspitze Daunferner,3120.0,146,2026-12-27 07:50
 2026-12-27,eaws-Stutzenalm - Malga Senta-46.925-11.688,LWD Bozen,Stutzenalm - Malga Senta,2046.0,120,2026-12-27 07:30
 2026-12-27,eaws-Sölden-46.961-11.013,Hydro Tirol,Sölden,1382.0,24,2026-12-27 07:00
-2026-12-27,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,137,2026-12-27 06:00
+2026-12-27,eaws-Tarntalerboden-47.153-11.622,Bundesforschungszentrum für ,Tarntalerboden,2544.0,137,2026-12-27 09:00
 2026-12-27,eaws-Tauplitzalm Großsee Schneemessstation-47.599-13.994,LWD Steiermark,Tauplitzalm Großsee Schneemessstation,1571.0,166,2026-12-27 07:40
 2026-12-27,eaws-Tauplitzalm Lawinenstein-47.597-13.954,LWD Steiermark,Tauplitzalm Lawinenstein,1959.0,104,2026-12-27 07:40
 2026-12-27,eaws-Tegelberg Schneestation-47.559-10.78,LWD Bayern,Tegelberg Schneestation,1710.0,45,2026-12-27 06:20
@@ -10643,7 +10644,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-27,eaws-Zugspitzplatt Schneestation-47.406-10.984,LWD Bayern,Zugspitzplatt Schneestation,2250.0,158,2026-12-27 06:20
 2026-12-27,eaws-Zwoelferhorn/Bergstation Sessellif-47.742-13.354,LWD Salzburg,Zwoelferhorn/Bergstation Sessellif,1487.0,79,2026-12-27 07:40
 2026-12-27,eaws-Zürs Hexenboden-47.174-10.171,Vorarlberg,Zürs Hexenboden,1920.0,90,2026-12-27 07:40
-2026-12-27,eaws-Äußeres Hochebenkar-46.837-11.008,IGF/ÄAW (in Kooperation mit ,Äußeres Hochebenkar,2565.0,18,2026-12-27 06:10
+2026-12-27,eaws-Äußeres Hochebenkar-46.837-11.008,IGF/ÄAW (in Kooperation mit ,Äußeres Hochebenkar,2565.0,17,2026-12-27 09:10
 2026-12-27,gs-11069,GeoSphere,Soell,697.0,0,2026-12-27 07:00
 2026-12-27,gs-11073,GeoSphere,Mittersill,783.0,0,2026-12-27 07:00
 2026-12-27,gs-11100,GeoSphere,Sulzberg,1016.0,0,2026-12-27 07:00
