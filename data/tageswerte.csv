@@ -11927,3 +11927,7 @@ datum,station_key,quelle,station,seehoehe,hs_cm,messzeit
 2026-12-30,sbg-569062,LWD Salzburg,Alpelwand,913.0,6,2026-12-30 06:00
 2026-12-30,sbg-615406,LWD Salzburg,Lauskopf Schneestation (1887m) – Lauskopf Windstation,1887.0,158,2026-12-30 06:20
 2026-12-30,sbg-983464,LWD Salzburg,Marchkar Schneestation (2130m) – Marchkar Windstation,2130.0,39,2026-12-30 06:20
+2026-12-31,eaws-Falkert-46.858-13.831,LWD Kärnten,Falkert,1886.0,59,2026-12-31 00:30
+2026-12-31,eaws-Goldeck Kaelberriegel-46.767-13.456,LWD Kärnten,Goldeck Kaelberriegel,1910.0,67,2026-12-31 00:30
+2026-12-31,eaws-Heiligenblut Viebichl Hochtor-47.077-12.841,LWD Kärnten,Heiligenblut Viebichl Hochtor,2407.0,124,2026-12-31 00:30
+2026-12-31,eaws-Turracherhoehe-46.919-13.873,LWD Kärnten,Turracherhoehe,1795.0,45,2026-12-31 00:20
